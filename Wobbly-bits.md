@@ -19,7 +19,7 @@ G_FILTER=0                    ; temporal filter for G-forces
 DEFAULT_GRAVITY_INCLUDED_ALREADY=1 ; either `0` or `1`; set it to `1` if you don’t want gravity to skew your stuff when car is in neutral position
 ```
 
-As you can see, there is nothing physical about it. But, this way, it’s more flexible.
+As you can see, there is nothing physically accurate about it. But, this way, it’s more flexible.
 
 ### Features to add later:
 - Air affecting movement as well;
