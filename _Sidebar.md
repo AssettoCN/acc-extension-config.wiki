@@ -1,3 +1,3 @@
 ### Car configs
 
-- [Wobbly bits](Wobbly-bits).
+- [Wobbly bits](Wobbly-bits)
