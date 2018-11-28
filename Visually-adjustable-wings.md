@@ -18,8 +18,8 @@ About angle multiplier, of course logically you might want to set it to 1, but I
 ### Guessing:
 
 Patch would try and find rear wing using those conditions:
-- Node is called REAR_WING, WING_REAR, WING or Wing;
-- Its pivot is above 0.9 meters and behind Z=-1.0;
+- Node is called REAR_WING, WING_REAR, WING;
+- Its pivot is above 1.0 meters and behind Z=-1.0;
 - There is an aero wing called REAR.
 
 If found, it would turn into visually adjustable wing, with some mild settings. And if you want to disable that behavior, add any adjustable wing manually. For example, like so, if you don’t need them at all:
