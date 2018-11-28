@@ -2,6 +2,8 @@ Wobbly bits feature helps to move nodes according to G-forces and gravity direct
 
 You can think of it similar to how needles move with analog instruments. Set the name of node to move, specify a point it’s bound to, and it would start moving around.
 
+If you want your mesh to flex, it should be skinned. Bind one end to some bone, and then move that bone with WOBBLY_BIT_N section. And if there is no need for flexing — let’s say, it’s some toy hanging from rear view mirror — you can just wobble its parent node.
+
 ### Syntax:
 
 ```ini
@@ -19,8 +21,13 @@ G_FILTER=0                    ; temporal filter for G-forces
 DEFAULT_GRAVITY_INCLUDED_ALREADY=1 ; either `0` or `1`; set it to `1` if you don’t want gravity to skew your stuff when car is in neutral position
 ```
 
-As you can see, there is nothing physically accurate about it. But, this way, it’s more flexible.
+As you can see, there is nothing physically accurate about it. But it’s more flexible this way.
+
+### Guessing
+
+Can’t guess this stuff, at least not yet.
 
 ### Features to add later:
 - Air affecting movement as well;
+- Find a way to turn regular meshes to skinned for this to work;
 - Extra options, or new feature, to simulate ropes behavior (?).
