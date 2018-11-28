@@ -23,11 +23,12 @@ DEFAULT_GRAVITY_INCLUDED_ALREADY=1 ; either `0` or `1`; set it to `1` if you don
 
 As you can see, there is nothing physically accurate about it. But it’s more flexible this way.
 
-### Guessing
+### Guessing:
 
 Can’t guess this stuff, at least not yet.
 
 ### Features to add later:
+
 - Air affecting movement as well;
 - Find a way to turn regular meshes to skinned for this to work;
 - Extra options, or new feature, to simulate ropes behavior (?).
