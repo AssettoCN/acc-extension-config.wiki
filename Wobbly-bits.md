@@ -21,7 +21,20 @@ G_FILTER=0                    ; temporal filter for G-forces
 DEFAULT_GRAVITY_INCLUDED_ALREADY=1 ; either `0` or `1`; set it to `1` if you don’t want gravity to skew your stuff when car is in neutral position
 ```
 
-As you can see, there is nothing physically accurate about it. But it’s more flexible this way.
+As you can see, there is nothing physically accurate about it. But it’s more flexible this way. 
+
+If you want your piece to flap around as if there is no stiffness, you can start with something like that:
+
+```ini
+MAX_RANGE=1         ; to remove any boundaries
+DAMPENING_LAG=0.99  ; to reduce friction
+OFFSET_GAIN=0       ; actual zero stiffness
+G_GAIN=2
+GRAVITY_GAIN=3
+G_FILTER=0
+DEFAULT_GRAVITY_INCLUDED_ALREADY=0
+STIFF_AXIS_STIFFNESS=0
+```
 
 ### Guessing:
 
