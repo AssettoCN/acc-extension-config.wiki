@@ -48,7 +48,10 @@ MODULATION=0.2
   - `HUE` (parameters: `HUE`, number; `KEEP_LUMINANCE`, flag);
   - `HSB` (parameters: `HUE`, number; `SATURATION`, number; `BRIGHTNESS`, number; `KEEP_LUMINANCE`, flag).
 
-### Transformations under investigation (will be removed, or renamed, or parameters might be renamed, as soon as I figure out what’s the logic behind them):
+### Transformations under investigation:
+
+##### Will be removed, or renamed, or parameters might be renamed, as soon as I figure out what’s the logic behind them. Please, don’t use them until then if not for testing.
+
   - `MONOTONE_HUE` (parameters: `RGB`, not actual red, green and blue; `V`, flag);
   - `MONOTONE_HUE_X` (parameters: `RGB`, not actual red, green and blue; `X`, value; `V`, flag);
   - `BIAS_HSI_RGB` (parameters: `RGB`, for hue in radians, saturation and intensity (?); `VALUE`; appears to work as bias);
