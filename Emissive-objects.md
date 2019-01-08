@@ -1,0 +1,79 @@
+Originally, AC has `lights.ini` allowing you to make things glow depending on conditions (two conditions, in fact, headlights and brake lights). But if you’d like to set things in more details, now patch has more options.
+
+### Syntax:
+
+```ini
+[EMISSIVE_REVERSE_0]
+NAME=_ext_REVERSE_LIGHTS  ; name (one or more) of a mesh to glow
+COLOR=25, 25, 25          ; glowing color if condition is met
+OFF_COLOR=0, 0, 0         ; glowing color otherwise, default value is 0
+LAG=0.8                   ; with zero, turns on and off immediately
+SIMULATE_HEATING=0.3      ; adds heating effect, going through orange tint while turning on and off
+LOCATION=REAR             ; light location used for damage and light guessing, default value depends on type
+ACT_AS_HEADLIGHTS=0       ; if set to 1, emissiveness is raised when camera is caught in car’s headlights
+```
+
+### Supported types:
+
+- `EMISSIVE_LIGHT_N`: headlights, default location is FRONT;
+- `EMISSIVE_BRAKE_N`: brake lights, default location is REAR;
+- `EMISSIVE_REVERSE_N`: reverse lights (for reverse gear), default location is REAR;
+- `EMISSIVE_TURNSIGNAL_LEFT_N`: turning signal, left (don’t forget to split into front and rear so guessing would work);
+- `EMISSIVE_TURNSIGNAL_RIGHT_N`: turning signal, right;
+- `EMISSIVE_CORNERINGLAMP_LEFT_N`: cornering lamp, left, with `STEER_THRESHOLD` parameter in degress;
+- `EMISSIVE_CORNERINGLAMP_RIGHT_N`: cornering lamp, right, with `STEER_THRESHOLD` parameter.
+
+### Supported types for interior indicators (default location is NONE):
+
+- `EMISSIVE_HAZARD_N`: hazards (like that red button on dashboard);
+- `EMISSIVE_HANDBRAKE_N`: handbrake indicator;
+- `EMISSIVE_BATTERY_N`: battery indicator;
+- `EMISSIVE_TYRES_N`: indicator for flatten tyres, with `PRESSURE_THRESHOLD` parameter;
+- `EMISSIVE_ABS_N`: indicator for ABS, on if ABS is on;
+- `EMISSIVE_ABS_INACTION_N`: looks like you wouldn’t need it? if any car has it, please let me know;
+- `EMISSIVE_TRACTIONCONTROL_N`: indicator for traction control, on if TC is on (usually, it’s a warning signal for when TC is off, so, use `COLOR=0, 0, 0` and `OFF_COLOR=25, 0, 0`);
+- `EMISSIVE_TRACTIONCONTROL_INACTION_N`: triggered when TC is active and working;
+- `EMISSIVE_TURNSIGNAL_N`: joined turning lights indicator for dashboard, like the one in Ferrari F40;
+- `EMISSIVE_ENGINE_DAMAGE_N`: check engine lamp, with `ENGINE_LIFE_THRESHOLD` parameter;
+- `EMISSIVE_OPENDOORS_N`: triggered if doors are opened.
+
+### Extra parameters for turn signals:
+
+- `REPEAT_FREQENCY_HZ=2.4`: sets frequency for blinking;
+- `REPEAT_FREQENCY_HAZARDS_HZ=2`; if needed, different frequency for hazards;
+
+For animated turn signals, you can set a range of meshes to work (similar to how RPM series instrument works, just split your turn signal mesh into pieces). To specify them, use either:
+
+```
+RANGE_START_INDEX=0
+RANGE_END_INDEX=2
+RANGE_PREFIX=_ext_turnsig_left_
+```
+
+Which would search for `_ext_turnsig_left_0`, `_ext_turnsig_left_1`, `_ext_turnsig_left_2`, or:
+
+```
+RANGE_NAMES=_ext_turnsig_left_0, _ext_turnsig_left_1, _ext_turnsig_left_2
+```
+
+Which would search for same three meshes, but with `RANGE_NAMES`, you can use different order or even non-sequentially named meshes. Other parameters for animated turn signals:
+
+- `RANGE_DELAY=0.1`: delay in seconds between pieces flashing up;
+- `SMOOTH_IN=1`: turn on in animated fashion;
+- `SMOOTH_OUT=0`: turn off in animated fashion (cars usually don’t do that).
+
+### Other parameters:
+
+- `CAST_LIGHT=1`: for specific types of lights, patch can try and guess dynamic lights, same as with `lights.ini` (set this parameter to 0 to disable it if needed);
+- `CLUSTER_THRESHOLD=0.5`: how to guess dynamic lights based on model;
+- `BIND_AS=LICENSE_PLATE`: set this glowing mesh to control brightness of license plate dynamic light (which is guessed and set separately, that’s why it needs to be bound like that);
+- `FALLBACK_HEADLIGHTS_COLOR=10, 10, 10`: emissive color used if condition is not met and headlights are enabled, not used at all if parameter is not set;
+- `FALLBACK_BRAKES_COLOR=15, 0, 0`: emissive color used if condition is not met and brake lights are active, works before `FALLBACK_HEADLIGHTS_COLOR`;
+- `FALLBACK_BRAKES_COLOR_HIGHER=1`: with this parameter set to 1, `FALLBACK_BRAKES_COLOR` will be used before main `COLOR`.
+
+With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a single mesh to act as turning signal, brakes light and parking (rear) light. Or, with `FALLBACK_BRAKES_COLOR` and `FALLBACK_BRAKES_COLOR_HIGHER`, you can set a mesh to act as reverse light, but once brake pedal is pressed, reverse light would turn red.
+
+### Couple of small hints:
+
+- Each time patch parses color value, it checks for fourth number and multiplies color by it, so, if you want to make it brighter, just add fourth value different from 1;
+- You can find a lot of examples [here](/ac-custom-shaders-patch/acc-extension-config/tree/master/config/cars/kunos).
