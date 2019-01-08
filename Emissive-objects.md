@@ -42,6 +42,8 @@ ACT_AS_HEADLIGHTS=0       ; if set to 1, emissiveness is raised when camera is c
 - `BLINK_FREQENCY_HZ=2.4`: sets frequency for blinking;
 - `BLINK_FREQENCY_HAZARDS_HZ=2`; if needed, different frequency for hazards;
 
+(`REPEAT_FREQENCY_HZ` and `REPEAT_FREQENCY_HAZARDS_HZ` are wrong, patch accidentally divides their values by two, that behavior is kept for compatibility.)
+
 For animated turn signals, you can set a range of meshes to work (similar to how RPM series instrument works, just split your turn signal mesh into pieces). To specify them, use either:
 
 ```
