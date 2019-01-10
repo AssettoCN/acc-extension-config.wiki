@@ -11,7 +11,19 @@ METERING_AREA_OFFSET=0.0, 0.1  ; offset from center, same units
 METERING_AREA_DEBUG=0          ; set to 1 to see that area highlighted
 ```
 
-And here is how you can define color transformations in specified order:
+Color grading (aka color look up tables):
+
+```ini
+[EXT_COLOR_GRADING]
+ENABLED=1
+FILE=data:image/png;base64,iVBORw0KGgoAAAAN…
+```
+
+For `FILE`, you can either use file name of a PNG image located in system/cfg/ppfilters, or you can encode it in [base64](http://b64.io/) and use that base64 PNG URL. Image can be either in common CM-compatible format, [like so](http://api.unrealengine.com/udk/Three/rsrc/Three/ColorGrading/RGBTable16x1.png), or it could be a HaldCLUT image.
+
+### Extra color transformations
+
+Here is how you can define color transformations in specified order:
 
 ```ini
 [EXT_COLOR_CORRECTION_0]
