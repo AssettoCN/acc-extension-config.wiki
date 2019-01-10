@@ -7,3 +7,8 @@
 ### Track configs
 
 - [Dirt on tyres](Dirt-on-tyres)
+
+### Post-processing filters
+
+- [Extra options](Extra-options-for-post-processing-filters)
+- [More about color grading](More-about-color-grading)
