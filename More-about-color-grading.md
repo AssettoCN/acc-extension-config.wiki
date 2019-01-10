@@ -18,6 +18,8 @@ Then, carefully cut out your color grading image and save it separately, as PNG 
 
 ![Cutting carefully…](https://i.imgur.com/PvJ3KBk.png)
 
+*Please, be extra careful at this step. Color grading texture should have resolution like 16×256, or 32×1024 (in other words, N×N²), everything else won’t work.*
+
 Go [here](http://b64.io/) and drag’n’drop your newly created image onto that green area, and then, copy resulting [base64 link](https://en.wikipedia.org/wiki/Base64) containing all the image into the clipboard:
 
 ![Copying link](https://i.imgur.com/Pu8zadc.png)
