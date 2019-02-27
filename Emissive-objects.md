@@ -21,7 +21,10 @@ ACT_AS_HEADLIGHTS=0       ; if set to 1, emissiveness is raised when camera is c
 - `EMISSIVE_TURNSIGNAL_LEFT_N`: turning signal, left (don’t forget to split into front and rear so guessing would work);
 - `EMISSIVE_TURNSIGNAL_RIGHT_N`: turning signal, right;
 - `EMISSIVE_CORNERINGLAMP_LEFT_N`: cornering lamp, left, with `STEER_THRESHOLD` parameter in degress;
-- `EMISSIVE_CORNERINGLAMP_RIGHT_N`: cornering lamp, right, with `STEER_THRESHOLD` parameter.
+- `EMISSIVE_CORNERINGLAMP_RIGHT_N`: cornering lamp, right, with `STEER_THRESHOLD` parameter;
+- `EMISSIVE_LOWBEAM_N`: active only with lights in low beam state;
+- `EMISSIVE_HIGHBEAM_N`: active only with lights in low beam state (either of them added would automatically disable patch trying to tweak emissiveness of `lights.ini` lights for low/high beams);
+- `EMISSIVE_EXTRA_A_N`, `EMISSIVE_EXTRA_B_N`, `EMISSIVE_EXTRA_C_N`, `EMISSIVE_EXTRA_D_N`: four extra emissive objects for any custom need, each with its own shortcut to switch on an off, with replay and online support.
 
 ### Supported types for interior indicators (default location is NONE):
 
@@ -70,6 +73,8 @@ Which would search for same three meshes, but with `RANGE_NAMES`, you can use di
 - `CLUSTER_THRESHOLD=0.5`: how to guess dynamic lights based on model;
 - `BIND_AS=LICENSE_PLATE`: set this glowing mesh to control brightness of license plate dynamic light (which is guessed and set separately, that’s why it needs to be bound like that);
 - `FALLBACK_HEADLIGHTS_COLOR=10, 10, 10`: emissive color used if condition is not met and headlights are enabled, not used at all if parameter is not set;
+- `FALLBACK_HIGHBEAM_COLOR=20, 20, 20`: this one is used if condition is not met, after `FALLBACK_BRAKES_COLOR`, but before `FALLBACK_LOWBEAM_COLOR`;
+- `FALLBACK_LOWBEAM_COLOR=5, 5, 5`: and this one is after `FALLBACK_HEADLIGHTS_COLOR`, but before `FALLBACK_HEADLIGHTS_COLOR`;
 - `FALLBACK_BRAKES_COLOR=15, 0, 0`: emissive color used if condition is not met and brake lights are active, works before `FALLBACK_HEADLIGHTS_COLOR`;
 - `FALLBACK_BRAKES_COLOR_HIGHER=1`: with this parameter set to 1, `FALLBACK_BRAKES_COLOR` will be used before main `COLOR`.
 
