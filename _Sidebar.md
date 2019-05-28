@@ -4,6 +4,7 @@
 - [Emissive objects](Emissive-objects)
 - [Visually adjustable wings](Visually-adjustable-wings)
 - [Wobbly bits](Wobbly-bits)
+- [Audio options](Car-audio-options)
 
 ### Track configs
 
