@@ -1,13 +1,14 @@
 ### Car configs
 
+- [Audio](Car-audio-options)
 - [Deforming bonnets](Deforming-bonnets)
 - [Emissive objects](Emissive-objects)
 - [Visually adjustable wings](Visually-adjustable-wings)
 - [Wobbly bits](Wobbly-bits)
-- [Audio options](Car-audio-options)
 
 ### Track configs
 
+- [Audio](Tracks-audio)
 - [Dirt on tyres](Dirt-on-tyres)
 
 ### Post-processing filters
