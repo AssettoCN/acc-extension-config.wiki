@@ -1,6 +1,6 @@
 ### Car configs
 
-- [General settings](Cars／General-options.md)
+- [General settings](Cars̸General-options)
 - [Audio](car-audio-options)
 - [Deforming bonnets](car-deforming-bonnets)
 - [Emissive objects](car-emissive-objects)
