@@ -20,7 +20,3 @@
 
 - [Extra options](Post-processing-–-Extra-options)
 - [More about color grading](Post-processing-–-More-about-color-grading)
-
-### More
-
-- [Vertex-AO](Tracks-–-Vertex-AO)
