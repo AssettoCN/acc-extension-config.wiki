@@ -1,1 +1,1 @@
-Welcome to the acc-extension-config wiki!
+Seems like it’s a good place to keep Shader Patch docs. Look on the right side, there is a list of all the posts already prepared. It’s not much at the moment, everything is still quite WIP.

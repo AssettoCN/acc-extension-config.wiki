@@ -1,23 +1,23 @@
 ### Car configs
 
-- [General settings](Cars-→-General-options)
-- [Audio](car-audio-options)
-- [Deforming bonnets](car-deforming-bonnets)
-- [Emissive objects](car-emissive-objects)
-- [Impulse & custom tachometers](car-vintage-tachometers)
-- [Visually adjustable wings](car-visually-adjustable-wings)
-- [Wobbly bits](car-wobbly-bits)
-- [Wobbly wipers](car-wobbly-wipers)
+- [General settings](Cars-–-General-options)
+- [Audio](Cars-–-Audio-options)
+- [Deforming bonnets](Cars-–-Deforming-bonnets)
+- [Emissive objects](Cars-–-Emissive-objects)
+- [Impulse & custom tachometers](Cars-–-Vintage-tachometers)
+- [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
+- [Wobbly bits](Cars-–-Wobbly-bits)
+- [Wobbly wipers](Cars-–-Wobbly-wipers)
 
 ### Track configs
 
-- [Audio](Tracks-audio)
-- [Dirt on tyres](Dirt-on-tyres)
+- [Audio](Tracks-–-Audio)
+- [Dirt on tyres](Tracks-–-Dirt-on-tyres)
 
 ### Post-processing filters
 
-- [Extra options](Extra-options-for-post-processing-filters)
-- [More about color grading](More-about-color-grading)
+- [Extra options](Post-processing-–-Extra-options)
+- [More about color grading](Post-processing-–-More-about-color-grading)
 
 ### More
 
