@@ -1,0 +1,40 @@
+There are some general options for cars, allowing to tweak some things of how patch works with them.
+
+```ini
+[BASIC]
+OPEN_WHEELER = 0               ; patch uses info on if car is open wheeler or not a lot (for example, for how sparks or tyres would look, or even how car is rendered in rendering queue). it gets that info from “ui_car.json”, but it could be generally more reliable to set it explicitly
+RALLY_CAR = 0                  ; similar thing, although rally check is only used for switching headlights to rally mode if it’s a single car race
+BRAKES_THRESHOLD = 0.01        ; threshold for brake lights to turn on, of brake pedal
+LIGHT_DAMAGE_SPEED_MIN = 80    ; speed for lights to start breaking
+LIGHT_DAMAGE_SPEED_MAX = 120   ; speed for lights to fully break
+IS_LOW_BEAM_AVAILABLE = 1      ; are low beams an option (by default, they’re available on street cars only)
+HEADLIGHTS_ARE_HEADLIGHTS = 1  ; are headlights what they are (some rare racing cars use headlights as a way to animate dashboard or things like that instead)
+STOP_LODS_ADJUSTMENT = 0       ; prevents patch from adjusting LODs even if user prefers LODs to work differently (like, forcing LOD B for other cars)
+
+[LIGHTING]
+; parameters for fake shadow in the bottom half of the interior, for headlights of cars behind
+INTERIOR_FAKE_SHADOW_OPACITY = 0.9  ; opacity
+INTERIOR_FAKE_SHADOW_HEIGHT = 0.1   ; its height, or Y coordinate of its boundary
+INTERIOR_FAKE_SHADOW_FADE = 0.2     ; how smooth is transition of it
+
+; parameers for fake shadow up top, to stop track lights from lighting up things close to the ceiling 
+INTERIOR_FAKE_UPPER_SHADOW_HEIGHT = -0.1  ; its height, or Y coordinate of its boundary
+INTERIOR_FAKE_UPPER_SHADOW_FADE = 0.1     ; how smooth is transition of it
+
+; multipliers for emissive values in lights.ini, a way to fix for older cars with dimmer lights
+EMISSIVE_MULT = 1                ; general multiplier
+EMISSIVE_HEADLIGHTS_MULT = 1     ; multiplier for headlights
+EMISSIVE_BRAKELIGHTS_MULT = 1    ; multiplier for brake lights
+EMISSIVE_PARKINGLIGHTS_MULT = 1  ; multiplier for parking lights
+
+; other lighting parameters
+LIT_MULT = 1       ; how much car reacts to dynamic lights
+SPECULAR_MULT = 1  ; how bright are speculars on the car
+
+[DATA]
+DISABLE_LIGHTSINI = 1     ; disables “lights.ini” completely, so you could recreate it with custom emissives (generally, not recommended)
+LIGHT_ANIMATION_TIME = 1  ; time for headlights animation, in case you would want to make it more accurate
+
+[INSTRUMENTS]
+HAZARDS_G_THRESHOLD = -1  ; set G-force for hazards to turn on automatically on sudden braking
+```

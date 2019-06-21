@@ -8,14 +8,14 @@ To distinguish between grass and dirt surfaces, `WAV` parameter is used. If itâ€
 
 ```ini
 [DIRT]
-DIRT_COLOR_A=153, 136, 101, 0.004  ; first dirt color
-DIRT_COLOR_B=81, 72, 56, 0.004     ; second dirt color
-GRASS_COLOR_A=52, 80, 48, 0.006    ; first grass color
-GRASS_COLOR_B=42, 51, 34, 0.006    ; second grass color
-DIRT_GAIN=1.0                      ; how fast dirt would be accumulated
-DIRT_FADE_GAIN=1.0                 ; how fast dirt would fade
-GRASS_GAIN=1.0                     ; how fast grass would be accumulated
-GRASS_FADE_GAIN=1.0                 ; how fast grass would fade
+DIRT_COLOR_A = 153, 136, 101, 0.004  ; first dirt color
+DIRT_COLOR_B = 81, 72, 56, 0.004     ; second dirt color
+GRASS_COLOR_A = 52, 80, 48, 0.006    ; first grass color
+GRASS_COLOR_B = 42, 51, 34, 0.006    ; second grass color
+DIRT_GAIN = 1.0                      ; how fast dirt would be accumulated
+DIRT_FADE_GAIN = 1.0                 ; how fast dirt would fade
+GRASS_GAIN = 1.0                     ; how fast grass would be accumulated
+GRASS_FADE_GAIN = 1.0                 ; how fast grass would fade
 ```
 
 `DIRT_FADE_GAIN` and `GRASS_FADE_GAIN` would not have a lot of effect: when car returns on a track, itâ€™s its physical dirty level that is used to calculate dirt loss. But when you move from grass to dirt, or from dirt to grass, then those parameters specify how quickly other type of dirt would be vanished.

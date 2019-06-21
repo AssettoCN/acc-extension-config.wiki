@@ -1,10 +1,13 @@
 ### Car configs
 
-- [Audio](Car-audio-options)
-- [Deforming bonnets](Deforming-bonnets)
-- [Emissive objects](Emissive-objects)
-- [Visually adjustable wings](Visually-adjustable-wings)
-- [Wobbly bits](Wobbly-bits)
+- [General settings](cars/Car-general-options)
+- [Audio](cars/Car-audio-options)
+- [Deforming bonnets](cars/Deforming-bonnets)
+- [Emissive objects](cars/Emissive-objects)
+- [Impulse & custom tachometers](cars/Car-vintage-tachometers)
+- [Visually adjustable wings](cars/Visually-adjustable-wings)
+- [Wobbly bits](cars/Wobbly-bits)
+- [Wobbly wipers](cars/Wobbly-wipers)
 
 ### Track configs
 
