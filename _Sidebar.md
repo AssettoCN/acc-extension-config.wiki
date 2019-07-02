@@ -10,6 +10,11 @@
 - [Wobbly bits](Cars-–-Wobbly-bits)
 - [Wobbly wipers](Cars-–-Wobbly-wipers)
 
+### Car physics
+
+- [Enabling extended physics](Cars-–-Enabling-extended-physics)
+- [Extra turbo options](Cars-–-Extra-turbo-options)
+
 ### Track configs
 
 - [General options](Tracks-–-General-options)
