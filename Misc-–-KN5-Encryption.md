@@ -22,4 +22,4 @@ Please keep in mind that for now, even Content Manager can’t decrypt models, s
 
 - Prepare previews before encrypting model: again, CM doesn’t know how to decrypt those;
 
-- As I’m not an expert in field by any means, and it’s a cheap and dirty solution, so I can’t guarantee models won’t get hacked. So far, I haven’t heard of any models being decrypted, but the whole thing is quite new.
+- As I’m not an expert in field by any means, and it’s a cheap and dirty solution, so I can’t guarantee models at all that won’t get hacked. So far, I haven’t heard of any models being decrypted, but the whole thing is quite new.
