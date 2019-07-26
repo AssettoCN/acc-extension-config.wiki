@@ -32,8 +32,9 @@ LIT_MULT = 1       ; how much car reacts to dynamic lights
 SPECULAR_MULT = 1  ; how bright are speculars on the car
 
 [DATA]
-DISABLE_LIGHTSINI = 1     ; disables “lights.ini” completely, so you could recreate it with custom emissives (generally, not recommended)
-LIGHT_ANIMATION_TIME = 1  ; time for headlights animation, in case you would want to make it more accurate
+DISABLE_ANALOGINSTRUMENTSINI = 1  ; disables “analog_instruments.ini” completely, so you could recreate it with custom analog instruments
+DISABLE_LIGHTSINI = 1             ; disables “lights.ini” completely, so you could recreate it with custom emissives (generally, not recommended)
+LIGHT_ANIMATION_TIME = 1          ; time for headlights animation, in case you would want to make it more accurate
 
 ; these options allow to alter the way lights from “lights.ini” work
 LIGHT_SWITCH_LAG_mesh_name = 0.9  ; replace lag for “mesh_name” from “lights.ini”
@@ -41,9 +42,6 @@ LIGHT_HEATING_K_mesh_name = 0.9   ; replace heating coefficient for “mesh_name
 
 ; temporary and might be removed later on
 FAKE_HIGHBEAMS_INDICATOR_mesh_name = 0.9  ; change behavior of some green “mesh_name” dashboard indicator from “lights.ini”, to change its color to blue for high beams
-
-[INSTRUMENTS]
-HAZARDS_G_THRESHOLD = -1  ; set G-force for hazards to turn on automatically on sudden braking
 
 [DRIVER3D_MODEL]
 ; this section allows to replace driver model, could be handy in car skin config

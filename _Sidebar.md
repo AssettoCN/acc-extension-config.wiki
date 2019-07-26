@@ -1,11 +1,25 @@
+### General information
+
+- [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
+- [Filtering](General-–-Filtering)
+
 ### Car configs
 
 - [General options](Cars-–-General-options)
+
+##### Instruments:
+
+- [Instruments options](Cars-–-Instruments-options)
+- [Analog instruments](Cars-–-Analog-instruments)
+- [Emissive objects](Cars-–-Emissive-objects)
+- [Instruments inputs](Cars-–-Instruments-inputs)
+- [Vintage tachometers](Cars-–-Vintage-tachometers)
+
+##### Miscellaneous:
+
 - [Audio](Cars-–-Audio-options)
 - [Deforming bonnets](Cars-–-Deforming-bonnets)
-- [Emissive objects](Cars-–-Emissive-objects)
 - [Neck FX](Cars-–-Neck-FX)
-- [Vintage tachometers](Cars-–-Vintage-tachometers)
 - [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
 - [Wobbly bits](Cars-–-Wobbly-bits)
 - [Wobbly wipers](Cars-–-Wobbly-wipers)

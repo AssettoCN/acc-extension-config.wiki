@@ -1,0 +1,85 @@
+For defining light series, material adjustments or, for example, emissive objects, config needs to specify an entity to work with. In most those cases, you can set a list of objects as well:
+
+```ini
+[EMISSIVE_LIGHT_0]
+MESHES = mesh0, mesh1, mesh2
+...
+```
+
+### Masking:
+
+To make things simpler, you can also use simple masking. Maybe you noticed how Windows uses “*” for “any symbols in any quanity”? Patch uses “?” for the same purpose (for compatibilty reasons).
+
+```ini
+[EMISSIVE_LIGHT_0]
+MESHES = mesh?  ; would also include any other meshes starting with “mesh”, like mesh_99
+...
+```
+
+### Properties:
+
+Filtering by properties is supported as well, with masking if needed:
+
+```ini
+[SHADER_REPLACEMENT_0]
+MESHES = texture:cobbles_?.dds
+SHADER = nePerPixelMultiMap_parallax
+...
+```
+
+Please don’t add spaces before or after “:”, it’s not as flexible as CM’s filtering.
+
+##### Known properties & examples:
+
+- Nodes:
+  - `parent:COCKPIT_?R`: name of parent’s node;
+- Meshes:
+  - `material:Material #91`: material name;
+  - `shader:ksPerPixel?`: shader name;
+  - `texture:NULL.dds`: true if at least any used texture matches that name;
+  - `materialProperty:dirtyLevel`: checks if shader has a certain property or not;
+  - `materialResource:txBlur`: checks if shader has a certain resource or not;
+- Materials:
+  - `shader:ksPerPixel?`: shader name;
+  - `texture:NULL.dds`: true if at least any used texture matches that name;
+  - `materialProperty:dirtyLevel`: checks if shader has a certain property or not;
+  - `materialResource:txBlur`: checks if shader has a certain resource or not.
+
+### Extended filtering:
+
+Since **v0.1.25-preview183**, now extended filtering is supported, with logical expressions, grouping and all that. For that to work, first, wrap query in curly brackets, to point out it’s an extended filter. Everything else is pretty similar to filtering in CM:
+
+```ini
+[REFLECTIONS_FX]
+MASK_CUBEMAP_SKIP = MIRROR_GEO, { GEO_INT? & parent:COCKPIT_HR }  ; you can list regular queries in the same bit as before
+```
+
+I recommend to use quotes to separate extended query, and wrap separate keywords in different quotes inside if you would want to use any of special symbols:
+
+```ini
+[MESH_ADJUSTMENT_...]
+MESHES = ' { "some mesh^4" & !shader:ksPerPixel }'  ; spaces are optional, but they help
+...
+```
+
+Supported expressions from higher to lower priority (of course, you can use brackets “(” and “)” to change the order):
+
+- `! A`: for NOT, matches if A doesn’t match;
+- `A & B`: for AND, matches if both sides match;
+- `A ^ B`: for NOR, matches if either A or B matches, but not both at once;
+- `A | B`: for OR, matches if at least A or B matches, or both.
+
+I think in more than 99% percent of cases, that thing won’t be needed, but sometimes it could really help. For example, let’s take Highlands config, adding glowing windows via 165 MB replacement KN5. Sometimes it might get broken or failed to load, and without it, changing “ksEmissive” makes glow whole buildings rather than just windows. But extended filtering allows to rewrite it:
+
+```ini
+[MATERIAL_ADJUSTMENT_2]
+MATERIALS = '{ ( buildings_ext2, Gazebo_Tent ) & shader:ksPerPixelMultiMap_emissive }'
+KEY_0 = ksEmissive
+...
+```
+
+No more glowing buildings, as it’ll work only if shader is changed to “ksPerPixelMultiMap_emissive”.
+
+### Features to add later:
+
+- More properties to filter by.
