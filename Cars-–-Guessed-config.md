@@ -8,9 +8,9 @@ If you would want to check what was exactly was guessed:
 
 ### Very important tips:
 
-- Do not edit that file expecting any changes in game, patch doesn’t read anything in that folder, instead, it just dumps some data in there;
-- Do not copy the whole guessed config as your custom config. Instead, please, copy wrongly guessed values and change them. Guessing is constantly being updated and improved, and if you would copy something guessed like this, you would be stuck with older values;
-- In some cases, it might be better to poke me and tell me to fix guessing. If you think patch guesses something wrong or guessing could be improved, please let me know.
+- Do not edit that file expecting any changes in game, patch doesn’t read anything in that folder;
+- Do not copy the whole guessed config as your custom config. Instead, please, copy wrongly guessed values and change them. Guessing is constantly being revised and improved, and if you would copy something guessed like this, you would be stuck with older values;
+- In some cases, it might be better to poke me and tell me to fix guessing. If you think patch guesses something wrong, please let me know.
 
 ### Preparing for guessing:
 
@@ -26,8 +26,3 @@ If you would want to check what was exactly was guessed:
 - To create a config, make a new file in “Documents/Assetto Corsa/cfg/cars”, or in “assettocorsa/extension/config/cars”. Or, if you’re working on a new car, use “assettocorsa/content/cars/<carfolder>/extension/ext_config.ini”;
 - You can edit configs during the race to see the changes without restarting the game;
 - Thing in previous point only works for some settings. Most of them, but not all.
-
-
-## Editing the Guessed File
-* Move the file to your `extension/config/cars/` directory and place it where you see fit.
-* Edit and save the changes
