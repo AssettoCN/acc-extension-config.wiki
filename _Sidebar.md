@@ -39,3 +39,7 @@
 
 - [Extra options](Post-processing-–-Extra-options)
 - [More about color grading](Post-processing-–-More-about-color-grading)
+
+### Unrelated to Custom Shaders Patch
+
+- [Default names for Paint Shop in Custom Showroom](Unrelated-–-Default-names-for-Paint-Shop-in-Custom-Showroom)
