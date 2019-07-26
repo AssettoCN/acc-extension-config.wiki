@@ -6,6 +6,7 @@
 ### Car configs
 
 - [General options](Cars-–-General-options)
+- [Editing Guessed Configuration](Cars-–-Guessed-config)
 
 ##### Instruments:
 
