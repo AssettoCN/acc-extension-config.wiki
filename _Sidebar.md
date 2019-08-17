@@ -10,10 +10,11 @@
 
 ##### Instruments:
 
-- [Instruments options](Cars-–-Instruments-options)
+- [General options](Cars-–-Instruments-options)
 - [Analog instruments](Cars-–-Analog-instruments)
+- [Animations](Cars-–-Animations)
 - [Emissive objects](Cars-–-Emissive-objects)
-- [Instruments inputs](Cars-–-Instruments-inputs)
+- [Inputs](Cars-–-Instruments-inputs)
 - [Vintage tachometers](Cars-–-Vintage-tachometers)
 
 ##### Miscellaneous:
