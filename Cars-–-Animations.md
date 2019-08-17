@@ -18,12 +18,15 @@ INPUT = REVERSE             ; bind to reverse gear
 FILE = animation.ksanim     ; file name of new animation in “animations” folder
 TIME = 0.5                  ; animation time
 INPUT_AS_PROGRESS = 0       ; set to 1 to switch to that second input-as-progress mode
-LOOP_WHILE_ACTIVE = 0       ; if set to 0, animation would go to 0% if not triggered, and to 100% otherwise
-                            ; if set to 1, animation would play in a loop if triggered and stop otherwise
-LOOP_KEEP_UNTIL_DONE = 1    ; only for “LOOP_WHILE_ACTIVE”: set to 1 to make animation go to 0% after it’s stopped
-                            ; like wipers would do, for example
-TICK_TOCK_MODE = 0          ; only for “LOOP_WHILE_ACTIVE”: loop as 0% → 100% → 0% instead of jumping from 100% to 0%
-AFFECTS_INTERIOR_SHAPE = 0  ; force to update interior reflections mask if animation is playing (slower)
+LOOP_WHILE_ACTIVE = 0       ; if set to 0, animation would go to 0% if not triggered, and 
+                            ; to 100% otherwise; if set to 1, animation would play in 
+                            ; a loop if triggered and stop otherwise
+LOOP_KEEP_UNTIL_DONE = 1    ; only for “LOOP_WHILE_ACTIVE”: set to 1 to make animation 
+                            ; go to 0% if stopped (like wipers would do, for example)
+TICK_TOCK_MODE = 0          ; only for “LOOP_WHILE_ACTIVE”: loop as 0% → 100% → 0% instead 
+                            ; of jumping from 100% to 0%
+AFFECTS_INTERIOR_SHAPE = 0  ; force to update interior reflections mask if animation is 
+                            ; playing (slower)
 ```
 
 Default values are as listed above, so for minimum, you would only need `INPUT` and `FILE`. With `INPUT_AS_PROGRESS`, loop options won’t have any effect.
