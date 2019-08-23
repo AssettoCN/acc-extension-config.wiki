@@ -1,3 +1,7 @@
+**Warning:** please avoid encrypting other people’s models, or, if they would have a problem with that, your whole encryption tool might break and models might get decrypted. If it’s a part of your project, consider splitting model in two KN5s and encrypt only original meshes.
+
+**Note:** if your content was stolen and encrypted in this way, please contact me (links are down below).
+
 If you would want to protect your models from being edited or stolen, with Custom Shaders Patch, there is an option allowing you to encrypt them. Of course, it’s not going to work with original AC, in fact, it’ll look quite strange in it. Like so:
 
 ![Example of failed decryption](https://i.imgur.com/iOrMALP.jpg)
