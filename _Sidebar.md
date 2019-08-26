@@ -21,6 +21,7 @@
 
 - [Audio](Cars-–-Audio-options)
 - [Deforming bonnets](Cars-–-Deforming-bonnets)
+- [Local cubemaps](Cars-–-Local-cubemaps)
 - [Neck FX](Cars-–-Neck-FX)
 - [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
 - [Wobbly bits](Cars-–-Wobbly-bits)
