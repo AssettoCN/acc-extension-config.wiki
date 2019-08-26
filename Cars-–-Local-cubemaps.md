@@ -50,6 +50,8 @@ STATIC_FACES = TOP, BOTTOM, FRONT, LEFT  ; list of faces to stop from being upda
 EXCLUDE_NODES = COCKPIT_HR  ; list of nodes to exclude from reflections to speed things up
 ```
 
+If you would want to split mesh in two more manually, [here are some docs for it as well](Cars-–-Meshes-splitting).
+
 ### Features to add later:
 
 - Similar thing for tracks.
