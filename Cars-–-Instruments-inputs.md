@@ -75,7 +75,7 @@ INPUT_ROUND_MODE = FLOORING
 INPUT_STALLED_VALUE = 7.5
 INPUT_STALLED_LAG = 0.85
 
-[EMISSIVE_...]
+[EMISSIVE_...] ;here, the ... should correspond to INPUT
 INPUT = BODY_DAMAGE
 INPUT_THRESHOLD = 20
 INPUT_THRESHOLD_INVERSE = 1
@@ -156,6 +156,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `LAP_TIME_LAST`: last lap time, seconds;
 - `LAP_COUNT`: number of laps finished;
 - `HORN` (flag): is horn active?
+- `POSITION`: car leaderboard position
 
 ##### From emissives set:
 
