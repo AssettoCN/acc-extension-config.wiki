@@ -3,9 +3,10 @@ With **v0.1.25-preview183**, a better way of setting up instruments was created.
 Existing code for old extended instruments was rewritten to avoid having three separate systems running, but I tried to keep things compatible. Still, if you would notice anything breaking, please let me know.
 
 ### Syntax:
-"..." stands for INPUT type
+
 In order to keep things compatible, the way to pick an input might vary for different cases. For example:
 
+Note: "..." stands for INPUT type
 ```ini
 ; ANALOG INSTRUMENTS
 ; New approach:
@@ -75,7 +76,7 @@ INPUT_ROUND_MODE = FLOORING
 INPUT_STALLED_VALUE = 7.5
 INPUT_STALLED_LAG = 0.85
 
-[EMISSIVE_...] ;here, the ... should correspond to INPUT
+[EMISSIVE_...]
 INPUT = BODY_DAMAGE
 INPUT_THRESHOLD = 20
 INPUT_THRESHOLD_INVERSE = 1
