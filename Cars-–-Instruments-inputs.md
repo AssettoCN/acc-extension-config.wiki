@@ -3,7 +3,7 @@ With **v0.1.25-preview183**, a better way of setting up instruments was created.
 Existing code for old extended instruments was rewritten to avoid having three separate systems running, but I tried to keep things compatible. Still, if you would notice anything breaking, please let me know.
 
 ### Syntax:
-
+"..." stands for INPUT type
 In order to keep things compatible, the way to pick an input might vary for different cases. For example:
 
 ```ini
