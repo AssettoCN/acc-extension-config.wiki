@@ -30,4 +30,7 @@ DISALLOW_MESH_MORE_OPTIMIZATIONS = mesh1, mesh2
 [VAO]
 OPACITY = 0.9     ; override opacity of VAO patch if set
 MULTIPLIER = 1.0  ; override brightness multiplier of VAO patch if set
+
+[WIND]
+DYNAMIC_FLAGS = NONE  ; disable broken flags
 ```
