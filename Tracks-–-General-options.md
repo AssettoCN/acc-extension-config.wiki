@@ -32,5 +32,6 @@ OPACITY = 0.9     ; override opacity of VAO patch if set
 MULTIPLIER = 1.0  ; override brightness multiplier of VAO patch if set
 
 [WIND]
-DYNAMIC_FLAGS = NONE  ; disable broken flags
+DYNAMIC_FLAGS = NONE  ; disable all flags
+IGNORE = meshnames?   ; disable wind for certain meshes
 ```
