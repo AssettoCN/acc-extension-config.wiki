@@ -35,4 +35,5 @@ MULTIPLIER = 1.0  ; override brightness multiplier of VAO patch if set
 IGNORE = meshnames?           ; disable wind for certain meshes
 DYNAMIC_FLAGS = AUTO          ; Valid values: NONE, AUTO, or regular mesh filter
 TREES_NORMALIZATION = 0.8, 1  ; Stretch trees normalization area so original 0.9 would become 0
+GRASS_NORMALIZATION = 0.8, 1  ; Stretch grass normalization area so original 0.9 would become 0
 ```
