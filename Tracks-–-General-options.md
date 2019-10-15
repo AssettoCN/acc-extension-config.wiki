@@ -37,7 +37,8 @@ DYNAMIC_FLAGS = AUTO          ; Valid values: NONE, AUTO, or regular mesh filter
 TREES_NORMALIZATION = 0.8, 1  ; Stretch trees normalization area so original 0.9 would become 0
 GRASS_NORMALIZATION = 0.8, 1  ; Stretch grass normalization area so original 0.9 would become 0
 
-[AUDIO]
-DISPLAY_DUMMIES = 0           ; 1 to show some mesh inplace of audio-objects
-VOLUME = 1.0                  ; 0..1 for patch-sounds like rain and such
+; not per track-cfg, but in "extension\config\track_adjustments.ini" :
+; [AUDIO]
+; DISPLAY_DUMMIES = 0           ; 1 to show some mesh inplace of audio-objects
+; VOLUME = 1.0                  ; 0..1 for patch-sounds like rain and such
 ```
