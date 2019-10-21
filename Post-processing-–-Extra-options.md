@@ -21,6 +21,8 @@ FILE = data:image/png;base64,iVBORw0KGgoAAAAN…
 
 For `FILE`, you can either use file name of a PNG image located in “system/cfg/ppfilters”, or you can encode it in [base64](http://b64.io/) and use that base64 PNG URL. Image can be either in common CM-compatible format, [like so](http://api.unrealengine.com/udk/Three/rsrc/Three/ColorGrading/RGBTable16x1.png), or it could be a HaldCLUT image.
 
+note (leBluem): not sure if full image HaldCLUT images are supported ;) ;(
+
 ### Extra color transformations
 
 Here is how you can define color transformations in specified order:
