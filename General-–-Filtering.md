@@ -39,6 +39,7 @@ Please don’t add spaces before or after “:”, it’s not as flexible as CM�
   - `texture:NULL.dds`: true if at least any used texture matches that name;
   - `materialProperty:dirtyLevel`: checks if shader has a certain property or not;
   - `materialResource:txBlur`: checks if shader has a certain resource or not;
+  - `lod:A`: for cars, specify LODs (for use with extended filtering; see examples).
 - Materials:
   - `shader:ksPerPixel?`: shader name;
   - `texture:NULL.dds`: true if at least any used texture matches that name;
@@ -79,6 +80,14 @@ KEY_0 = ksEmissive
 ```
 
 No more glowing buildings, as it’ll work only if shader is changed to “ksPerPixelMultiMap_emissive”.
+
+### Examples:
+
+- Take mesh1 from LOD A and mesh2 from LOD B (in case there would be wrong mesh1 in LOD B and mesh2 in LOD A), for cars:
+
+  ```ini
+  MESHES = '{ lod:A & mesh1 }', '{ lod:B & mesh2 }'
+  ```
 
 ### Features to add later:
 
