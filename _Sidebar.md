@@ -7,6 +7,7 @@
 
 - [General options](Cars-–-General-options)
 - [About guessed configs](Cars-–-About-guessed-configs)
+- [Tips and tricks](Cars-–-Tips-and-tricks)
 
 ##### Instruments:
 
