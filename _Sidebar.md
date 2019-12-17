@@ -1,10 +1,10 @@
-### General information
+## General information
 
 - [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 - [Extra FX flags](General-–-Extra-FX-flags)
 
-### Car configs
+## Car configs
 
 - [General options](Cars-–-General-options)
 - [About guessed configs](Cars-–-About-guessed-configs)
@@ -30,22 +30,23 @@
 - [Wobbly bits](Cars-–-Wobbly-bits)
 - [Wobbly wipers](Cars-–-Wobbly-wipers)
 
-### Car physics
+## Car physics
 
 - [Enabling extended physics](Cars-–-Enabling-extended-physics)
 - [Extra turbo options](Cars-–-Extra-turbo-options)
 
-### Track configs
+## Track configs
 
 - [General options](Tracks-–-General-options)
 - [Audio](Tracks-–-Audio)
 - [Dirt on tyres](Tracks-–-Dirt-on-tyres)
+- [Local cubemaps](Tracks-–-Local-cubemaps)
 
-### Post-processing filters
+## Post-processing filters
 
 - [Extra options](Post-processing-–-Extra-options)
 - [More about color grading](Post-processing-–-More-about-color-grading)
 
-### Unrelated to Custom Shaders Patch
+## Unrelated to Custom Shaders Patch
 
 - [Default names for Paint Shop in Custom Showroom](Unrelated-–-Default-names-for-Paint-Shop-in-Custom-Showroom)
