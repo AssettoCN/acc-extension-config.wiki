@@ -39,6 +39,7 @@
 
 - [General options](Tracks-–-General-options)
 - [Audio](Tracks-–-Audio)
+- [Bounced light](Tracks-–-Bounced-light)
 - [Dirt on tyres](Tracks-–-Dirt-on-tyres)
 - [Local cubemaps](Tracks-–-Local-cubemaps)
 
