@@ -4,7 +4,7 @@
 
 Bounced light is a part of Extra FX adding a bit of extra lighting from horizontal lit surfaces to any walls or ceilings nearby. Here it is in action:
 
-<a href="https://i.imgur.com/6FEYdOf.jpg" target="_blank"><img src="https://i.imgur.com/6FEYdOf.jpg" title="Before" width="400"></a> <a href="https://i.imgur.com/Aha9f7r.jpg" target="_blank"><img src="https://i.imgur.com/Aha9f7r.jpg" title="After" width="400"></a>
+<a href="https://i.imgur.com/6FEYdOf.jpg" target="_blank"><img src="https://i.imgur.com/6FEYdOf.jpg" title="Before" width="280"></a> <a href="https://i.imgur.com/Aha9f7r.jpg" target="_blank"><img src="https://i.imgur.com/Aha9f7r.jpg" title="After" width="280"></a>
 
 Neat part is that it only takes about 0.3 ms for everything, it’s not a screen-space effect (so it would work even if lit up road wasn’t in the frame) and it doesn’t have any temporal lag, so it reacts to any change of lighting immediattely. However, there are a couple of drawbacks, because of which, it requires a track config to work.
 
