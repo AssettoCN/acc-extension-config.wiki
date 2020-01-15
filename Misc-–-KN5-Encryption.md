@@ -2,6 +2,8 @@
 
 **Warning #2:** this tool does not provide any reliable protection, but it stops common KN5-to-FBX converters. There are other ways to get textures and meshes, although without materials or model hierarchy. Protecting model from them would mean sacrificing a lot of performance.
 
+**Warning #3:** if you’re sharing your encryptor, it’s pretty much the same as sharing decrypted models with everybody.
+
 **Note:** if your content was stolen and encrypted in this way, please contact me (links are down below).
 
 If you would want to protect your models from being edited or stolen, with Custom Shaders Patch, there is an option allowing you to encrypt them. Of course, it’s not going to work with original AC, in fact, it’ll look quite strange in it. Like so:
