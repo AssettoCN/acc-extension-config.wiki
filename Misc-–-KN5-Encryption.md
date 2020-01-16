@@ -4,6 +4,8 @@
 
 **Warning #3:** if you’re sharing your encryptor, it’s pretty much the same as sharing decrypted models with everybody.
 
+**Warning #4:** if your meshes are huge and scaled down, regular KN5 unpackers could get the mesh which would only be a bit dented, although UV would still look messed up.
+
 **Note:** if your content was stolen and encrypted in this way, please contact me (links are down below).
 
 If you would want to protect your models from being edited or stolen, with Custom Shaders Patch, there is an option allowing you to encrypt them. Of course, it’s not going to work with original AC, in fact, it’ll look quite strange in it. Like so:
