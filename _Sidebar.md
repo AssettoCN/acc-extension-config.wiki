@@ -23,6 +23,7 @@
 
 - [Audio](Cars-–-Audio-options)
 - [Deforming bonnets](Cars-–-Deforming-bonnets)
+- [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local cubemaps](Cars-–-Local-cubemaps)
 - [Meshes splitting](Cars-–-Meshes-splitting)
 - [Neck FX](Cars-–-Neck-FX)
@@ -41,6 +42,7 @@
 - [Audio](Tracks-–-Audio)
 - [Bounced light](Tracks-–-Bounced-light)
 - [Dirt on tyres](Tracks-–-Dirt-on-tyres)
+- [Grass FX](Tracks-–-Grass-FX)
 - [Local cubemaps](Tracks-–-Local-cubemaps)
 
 ## Post-processing filters
