@@ -1,4 +1,10 @@
-**Warning:** please avoid encrypting other people’s models, or, if they would have a problem with that, your whole encryption tool might break and models might get decrypted. If it’s a part of your project, consider splitting model in two KN5s and encrypt only original meshes.
+**Warning #1:** please avoid encrypting other people’s models, or, if they would have a problem with that, your whole encryption tool might break and models might get decrypted. If it’s a part of your project, consider splitting model in two KN5s and encrypt only original meshes.
+
+**Warning #2:** this tool does not provide any reliable protection, but it stops common KN5-to-FBX converters. There are other ways to get textures and meshes, although without materials or model hierarchy. Protecting model from them would mean sacrificing a lot of performance.
+
+**Warning #3:** if you’re sharing your encryptor, it’s pretty much the same as sharing decrypted models with everybody.
+
+**Warning #4:** if your meshes are huge and scaled down, regular KN5 unpackers could get the mesh which would only be a bit dented, although UV would still look messed up.
 
 **Note:** if your content was stolen and encrypted in this way, please contact me (links are down below).
 

@@ -8,7 +8,7 @@ MESHES = mesh0, mesh1, mesh2
 
 ### Masking:
 
-To make things simpler, you can also use simple masking. Maybe you noticed how Windows uses “*” for “any symbols in any quanity”? Patch uses “?” for the same purpose (for compatibilty reasons).
+To make things simpler, you can also use simple masking. Maybe you noticed how Windows uses “*” for “any symbols in any quantity”? Patch uses “?” for the same purpose (for compatibility reasons).
 
 ```ini
 [EMISSIVE_LIGHT_0]
