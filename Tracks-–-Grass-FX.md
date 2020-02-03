@@ -168,7 +168,7 @@ It could make sense to set its `MAP` to something like all zeroes and then cover
 CENTER = X, Y, Z
 SIZE = X, Y, Z
 ANGLE = 0
-TEXTURE = texture_name.dds  ; located in trackfolder/extension, or next to config file
+TEXTURE = texture_name.dds  ; located next to config file
 TEXTURE_OFFSET = 0, 0       ; texture offset in UV coordinates
 TEXTURE_SCALE = 1, 1        ; texture scale
 ```
@@ -177,4 +177,44 @@ Red channel would set the share of A configuration, green — the share of B con
 
 ### Custom textures
 
-Coming soon.
+Grass FX uses a single texture atlas for the whole race track. The way it works, texture is sort of split into grid, default size: 16 columns and 1 row. Then, during generation, first row is used for regular basic and everywhere spawning grass. You can generate its textures using [this tool](https://github.com/ac-custom-shaders-patch/ac-grass-gen). And other rows could be mapped to other different grass pieces.
+
+![img](https://i.imgur.com/vFkd1m8.png)
+
+As you can see, one grass piece could take more than a single cell. Here is how config can load a new texture:
+
+```ini
+[GRASS_FX]
+TEXTURE = grass.dds  ; located next to config file; if not found there, patch would look in its textures folder
+TEXTURE_GRID = 8, 3  ; columns and rows
+```
+
+After loading a custom texture, you can define up to four custom texture groups. Each group can contain up to eight custom grass pieces, and those A/B/C/D grass configurations mentioned before, as well as base `[GRASS_FX]` configuration, all can set their own spawning chances for different grass groups.
+
+Here is an example of a group:
+
+```ini
+[GRASS_FX_TEXTURE_GROUP_0]
+PIECE_0 = 1, 1 ; first piece stars with cell at (1; 1), coordinates skip first row, so it would be that piece with a single yellow flower
+
+PIECE_1 = 2, 1 ; second piece, takes a single cell as well
+
+PIECE_2 = 1, 2, 2, 1 ; third piece, with yellow and white flower, taking 2×1 slots
+PIECE_2_CHANCE = 0.1 ; would appear 10 times less often then first two pieces
+
+PIECE_3 = 3, 1, 1, 2 ; piece taking 1×2 slots, the one with purple flowers
+PIECE_3_CHANCE = 0.01 ; would appear 100 times less often
+PIECE_3_SIZE_MULT = 1.2, 2 ; default size multiplier is based on size in cells, overriding
+PIECE_3_WIND = 0.5 ; less affected by wind (default value is 1)
+```
+
+And to assing a texture group to a configuration, use this:
+
+```ini
+[GRASS_FX_CONFIGURATION_A]
+TEXTURE_BASE_CHANCE = 1       ; chance of regular grass to spawn
+TEXTURE_GROUP_0_CHANCE = 0.2  ; chance of first group to spawn
+TEXTURE_GROUP_1_CHANCE = 0.1  ; chance of second group to spawn
+```
+
+Important note: custom types of grass only affect third generation pass onwards, so user would still see a lot of regular grass nearby. This way, some complex high grass or bushes won’t disappear after a few meters.
