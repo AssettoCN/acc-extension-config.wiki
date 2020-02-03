@@ -17,6 +17,7 @@
 - [Animations](Cars-–-Animations)
 - [Emissive objects](Cars-–-Emissive-objects)
 - [Inputs](Cars-–-Instruments-inputs)
+- [Multichannel emissives](Cars-–-Multichannel-emissives)
 - [Vintage tachometers](Cars-–-Vintage-tachometers)
 
 ##### Miscellaneous:
