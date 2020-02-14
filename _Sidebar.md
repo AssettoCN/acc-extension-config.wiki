@@ -23,11 +23,13 @@
 ##### Miscellaneous:
 
 - [Audio](Cars-–-Audio-options)
+- [Brake Disc FX](Cars-–-Brake-Disc-FX)
 - [Deforming bonnets](Cars-–-Deforming-bonnets)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local cubemaps](Cars-–-Local-cubemaps)
 - [Meshes splitting](Cars-–-Meshes-splitting)
 - [Neck FX](Cars-–-Neck-FX)
+- [Sparks](Cars-–-Sparks)
 - [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
 - [Wobbly bits](Cars-–-Wobbly-bits)
 - [Wobbly wipers](Cars-–-Wobbly-wipers)
