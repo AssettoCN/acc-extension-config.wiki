@@ -29,6 +29,7 @@
 - [Local cubemaps](Cars-–-Local-cubemaps)
 - [Meshes splitting](Cars-–-Meshes-splitting)
 - [Neck FX](Cars-–-Neck-FX)
+- [Particle FX](Cars-–-Particle-FX)
 - [Sparks](Cars-–-Sparks)
 - [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
 - [Wobbly bits](Cars-–-Wobbly-bits)
