@@ -1,7 +1,7 @@
 Exhaust smoke template (Incomplete, waiting for x4fab's documentation)
 
 Usable parameters:
-```SPREAD, GROW, STARTING_SIZE, SPAWN_OFFSET, LIFE, SPEED, INTENSITY```  
+```SPREAD, GROW, STARTING_SIZE, SPAWN_OFFSET, LIFE, SPEED, INTENSITY,  SPEED_THRESHOLD```  
 Use two values rather than one. First one is for coasting, and second is for gas fully pressed (after GAS_LAG is applied)
 
 ```ini
@@ -19,6 +19,7 @@ STARTING_SIZE = 0.04			; initial size of particles
 SPAWN_OFFSET = 0.02			; initial spawn point offset (length-wise)
 INTENSITY = 0.3, 0.5			; smoke intensity
 TEMPERATURE_LAG = 1 			; engine heating up (1 to disable)
+SPEED_THRESHOLD = 15, 100 		; speed at which the smoke disappears
 ```
 
 
