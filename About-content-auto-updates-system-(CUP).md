@@ -50,6 +50,7 @@ If you want users to be able to download updates automatically, I would like to 
 - Yandex.Disk (10 GB free): keep in mind it’s banned in Ukraine, but other than that, works very smootly, has some sort of API;
 - Dropbox (2 GB free): I think it’s easy to hit quota limit with it, but other than that, it’s pretty much perfect;
 - MediaFire: seems to work for now, but this one might not be very reliable;
+- ShareMods: same, works, but might break at any point;
 - Direct link: of course, that’s the best way, if possible.
 
 There are a few websites for hosting mods, but unfortunately they’re not compatible with Content Manager, so if reuploading is not an option, it might be better to set updates to work in limited mode. Still, I would highly recommend to reupload updates in such case.
