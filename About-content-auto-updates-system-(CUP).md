@@ -53,7 +53,7 @@ If you want users to be able to download updates automatically, I would like to 
 - ShareMods: same, works, but might break at any point;
 - Direct link: of course, that’s the best way, if possible.
 
-There are a few websites for hosting mods, but unfortunately they’re not compatible with Content Manager, so if reuploading is not an option, it might be better to set updates to work in limited mode. Still, I would highly recommend to reupload updates in such case.
+Of course, there are a few websites for hosting mods for Assetto Corsa, but unfortunately they’re not compatible with Content Manager, so if reuploading is not an option, it might be better to set updates to work in limited mode. But I would highly recommend to reupload updates in such case.
 
 ### Other tips:
 
