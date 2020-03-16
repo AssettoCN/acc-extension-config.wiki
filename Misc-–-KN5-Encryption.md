@@ -6,7 +6,9 @@
 
 **Warning #4:** if your meshes are huge and scaled down, regular KN5 unpackers could get the mesh which would only be a bit dented, although UV would still look messed up.
 
-**Note:** if your content was stolen and encrypted in this way, please contact me (links are down below).
+**Update #1:** if your content was stolen and encrypted in this way, please contact me (links are down below).
+
+**Update #2:** let me know if you want your cars to show properly in Content Manager, it’s possible now. Although it adds a second point of hacking into.
 
 If you would want to protect your models from being edited or stolen, with Custom Shaders Patch, there is an option allowing you to encrypt them. Of course, it’s not going to work with original AC, in fact, it’ll look quite strange in it. Like so:
 
