@@ -25,6 +25,7 @@
 - [Audio](Cars-–-Audio-options)
 - [Brake Disc FX](Cars-–-Brake-Disc-FX)
 - [Deforming bonnets](Cars-–-Deforming-bonnets)
+- [Exhaust smoke](Cars-–-Exhaust-smoke)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local cubemaps](Cars-–-Local-cubemaps)
 - [Meshes splitting](Cars-–-Meshes-splitting)
@@ -55,4 +56,5 @@
 
 ## Unrelated to Custom Shaders Patch
 
+- [Content updates project (CUP)](About-content-auto-updates-system-(CUP))
 - [Default names for Paint Shop in Custom Showroom](Unrelated-–-Default-names-for-Paint-Shop-in-Custom-Showroom)
