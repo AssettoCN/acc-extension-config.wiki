@@ -191,8 +191,8 @@ As you can see, one grass piece could take more than a single cell. Here is how 
 
 ```ini
 [GRASS_FX]
-TEXTURE = grass.dds  ; located next to config file; if not found there, patch would look in its textures folder
-TEXTURE_GRID = 8, 3  ; columns and rows
+TEXTURE = highlands.dds  ; located next to config file; if not found there, patch would look in its textures folder
+TEXTURE_GRID = 8, 3      ; columns and rows
 ```
 
 After loading a custom texture, you can define up to four custom texture groups. Each group can contain up to eight custom grass pieces, and those A/B/C/D grass configurations mentioned before, as well as base `[GRASS_FX]` configuration, all can set their own spawning chances for different grass groups.
