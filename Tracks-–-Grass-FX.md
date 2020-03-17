@@ -99,6 +99,10 @@ MASK_MAIN_THRESHOLD = 0.3 ; slightly lower threshold for grass to grow more
 TRIM_PERIOD = 365 ; grass slowly grows during the year
 SHAPE_SIZE = 4, 8
 SHAPE_TIDY = 0
+
+; only up to a D config is possible atm
+[GRASS_FX_CONFIGURATION_D]
+...
 ```
 
 And then, this is how it could be assigned to different meshes:
