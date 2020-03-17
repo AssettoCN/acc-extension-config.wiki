@@ -4,6 +4,7 @@ There are some general options for cars, allowing to tweak some things of how pa
 [BASIC]
 OPEN_WHEELER = 0               ; patch uses info on if car is open wheeler or not a lot (for example, for how sparks or tyres would look, or even how car is rendered in rendering queue). it gets that info from “ui_car.json”, but it could be generally more reliable to set it explicitly
 RALLY_CAR = 0                  ; similar thing, although rally check is only used for switching headlights to rally mode if it’s a single car race
+DIESEL_ENGINE = 0              ; if engine is diesel or not (used for exhaust smoke color)
 BRAKES_THRESHOLD = 0.01        ; threshold for brake lights to turn on, of brake pedal
 LIGHT_DAMAGE_SPEED_MIN = 80    ; speed for lights to start breaking
 LIGHT_DAMAGE_SPEED_MAX = 120   ; speed for lights to fully break
@@ -28,8 +29,9 @@ EMISSIVE_BRAKELIGHTS_MULT = 1    ; multiplier for brake lights
 EMISSIVE_PARKINGLIGHTS_MULT = 1  ; multiplier for parking lights
 
 ; other lighting parameters
-LIT_MULT = 1       ; how much car reacts to dynamic lights
-SPECULAR_MULT = 1  ; how bright are speculars on the car
+LIT_MULT = 1                 ; how much car reacts to dynamic lights
+SPECULAR_MULT = 1            ; how bright are speculars on the car
+FULLY_SHADOWED_INTERIOR = 1  ; if shadows are disabled, or in rear mirror, render interior fully shadowed
 
 [DATA]
 DISABLE_ANALOGINSTRUMENTSINI = 1  ; disables “analog_instruments.ini” completely, so you could recreate it with custom analog instruments
