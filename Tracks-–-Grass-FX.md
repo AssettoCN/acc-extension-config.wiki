@@ -191,7 +191,7 @@ As you can see, one grass piece could take more than a single cell. Here is how 
 
 ```ini
 [GRASS_FX]
-TEXTURE = highlands.dds  ; located next to config file; if not found there, patch would look in its textures folder
+TEXTURE =  grass_fx/highlands.dds  ; located next to config file; if not found there, patch would look in its textures folder
 TEXTURE_GRID = 8, 3      ; columns and rows
 ```
 
