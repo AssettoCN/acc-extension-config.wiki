@@ -181,6 +181,8 @@ Two more things before we dive in:
   ```ini
   @ = CustomEmissive_MirrorUV, Offset = 612, Direction = "-1, 0" ; this trick allows to set six dashboard indicators
   ```
+
+- `@ = AlphaFromTxDiffuse`: sets `emAlphaFromDiffuse` to 1, to use alpha-channel from txDiffuse.
   
 
 ### Procedural masks:
