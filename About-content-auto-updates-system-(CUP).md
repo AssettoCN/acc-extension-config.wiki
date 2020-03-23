@@ -1,0 +1,1 @@
+Moved [here](Unrelated-–-About-content-auto-updates-system-(CUP)).
