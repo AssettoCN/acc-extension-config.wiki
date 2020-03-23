@@ -57,5 +57,5 @@
 
 ## Unrelated to Custom Shaders Patch
 
-- [Content updates project (CUP)](About-content-auto-updates-system-(CUP))
+- [Content updates project (CUP)](Unrelated-–-About-content-auto-updates-system-(CUP))
 - [Default names for Paint Shop in Custom Showroom](Unrelated-–-Default-names-for-Paint-Shop-in-Custom-Showroom)
