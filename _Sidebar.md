@@ -1,5 +1,6 @@
 ## General information
 
+- [Troubleshooting](General-–-Troubleshooting)
 - [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 - [Extra FX flags](General-–-Extra-FX-flags)
