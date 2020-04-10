@@ -16,7 +16,7 @@ If you would want to protect your models from being edited or stolen, with Custo
 
 This is in fact how encrypted model is stored and how any unpackers would extract it. I believe there is little point in trying to fix such model by hand. Oh, and textures are encrypted too.
 
-There are two possible models for encrypter to work in: first simply encrypts model with your own key, but second also includes checksum of `data.acd` in encryption process as well. This way, if somebody would decide to “fix” physics by editing data, model would stop decrypting properly.
+There are two possible modes for encrypter to work in: first simply encrypts model with your own key, but second also includes checksum of `data.acd` in encryption process as well. This way, if somebody would decide to “fix” physics by editing data, model would stop decrypting properly.
 
 Whole process is very simple: just drag’n’drop KN5 to encrypt on EXE-file, and new encrypted file will be saved next to original KN5 (this way, the tool won’t overwrite any important files). After that, replace original model with encrypted one manually, but don’t forget to backup original model, as there are no specialized decryptors available yet.
 
