@@ -181,6 +181,24 @@ TEXTURE_SCALE = 1, 1        ; texture scale
 
 Red channel would set the share of A configuration, green — the share of B configuration and so on.
 
+### Multilayer local adjustments (new)
+
+For multilayer shaders with their txMask texture, you can bind different Grass FX adjustments to different channels of that mask, like so:
+
+```ini
+[GRASS_FX_ADJUSTMENT_...]
+MATERIALS = grass, top2
+USE_MULTILAYER_MASK = 1 ; use multilayer mask for adjustment
+MASK_R = A, 3  ; red channel for wilder grass
+MASK_G = -10   ; forcing base configuration for green channel
+MASK_B = B, 3  ; blue channel for wildest grass
+MASK_A = C     ; alpha channel for rare grass
+```
+
+This piece is taken from [Silverstone](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_silverstone.ini#L1345) config. In short, instead of single `MASK` value, you can set `MASK_BASE` for areas with mask being fully black, MASK_R for red channel and so on.
+
+Oh, and also, there is `USE_MULTIMAP_DETAIL_MASK` option to bind it to alpha of txDiffuse instead, for ksMultiMap… shaders. Same values too, although I think you would only need `MASK_BASE` and `MASK_A`.
+
 ### Custom textures
 
 Grass FX uses a single texture atlas for the whole race track. The way it works, texture is sort of split into grid, default size: 16 columns and 1 row. Then, during generation, first row is used for regular basic and everywhere spawning grass. You can generate its textures using [this tool](https://github.com/ac-custom-shaders-patch/ac-grass-gen). And other rows could be mapped to other different grass pieces.
