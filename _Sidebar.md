@@ -41,6 +41,7 @@
 
 - [Enabling extended physics](Cars-–-Enabling-extended-physics)
 - [Extra turbo options](Cars-–-Extra-turbo-options)
+- [Aerodynamics](Cars-–-Aerodynamics)
 
 ## Track configs
 
