@@ -23,6 +23,6 @@ If you would want to check what was exactly was guessed:
 - Of course, you can [define all those options by hand](Cars-–-General-options) instead of relying on guessing, but why add extra work?
 
 ### More pro tips:
-- To create a config, make a new file in “Documents/Assetto Corsa/cfg/cars”, or in “assettocorsa/extension/config/cars”. Or, if you’re working on a new car, use “assettocorsa/content/cars/<carfolder>/extension/ext_config.ini”;
+- To create a config, make a new file in “Documents/Assetto Corsa/cfg/cars”, or in “assettocorsa/extension/config/cars”. Or, if you’re working on a new car, use “assettocorsa/content/cars/\<carfolder\>/extension/ext_config.ini”;
 - You can edit configs during the race to see the changes without restarting the game;
 - Thing in previous point only works for some settings. Most of them, but not all.

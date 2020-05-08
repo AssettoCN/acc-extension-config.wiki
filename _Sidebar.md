@@ -1,5 +1,6 @@
 ## General information
 
+- [Troubleshooting](General-–-Troubleshooting)
 - [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 - [Extra FX flags](General-–-Extra-FX-flags)
@@ -40,6 +41,7 @@
 
 - [Enabling extended physics](Cars-–-Enabling-extended-physics)
 - [Extra turbo options](Cars-–-Extra-turbo-options)
+- [Aerodynamics](Cars-–-Aerodynamics)
 
 ## Track configs
 
