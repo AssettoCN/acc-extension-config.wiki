@@ -5,6 +5,12 @@
 - [Filtering](General-–-Filtering)
 - [Extra FX flags](General-–-Extra-FX-flags)
 
+## Car physics
+
+- [Enabling extended physics](Cars-–-Enabling-extended-physics)
+- [Extra turbo options](Cars-–-Extra-turbo-options)
+- [Aerodynamics](Cars-–-Aerodynamics)
+
 ## Car configs
 
 - [General options](Cars-–-General-options)
@@ -36,12 +42,6 @@
 - [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
 - [Wobbly bits](Cars-–-Wobbly-bits)
 - [Wobbly wipers](Cars-–-Wobbly-wipers)
-
-## Car physics
-
-- [Enabling extended physics](Cars-–-Enabling-extended-physics)
-- [Extra turbo options](Cars-–-Extra-turbo-options)
-- [Aerodynamics](Cars-–-Aerodynamics)
 
 ## Track configs
 
