@@ -1,37 +1,71 @@
-**Warning #1:** please avoid encrypting other people’s models, or, if they would have a problem with that, your whole encryption tool might break and models might get decrypted. If it’s a part of your project, consider splitting model in two KN5s and encrypt only original meshes.
-
-**Warning #2:** this tool does not provide any reliable protection, but it stops common KN5-to-FBX converters. There are other ways to get textures and meshes, although without materials or model hierarchy. Protecting model from them would mean sacrificing a lot of performance.
-
-**Warning #3:** if you’re sharing your encryptor, it’s pretty much the same as sharing decrypted models with everybody.
-
-**Warning #4:** if your meshes are huge and scaled down, regular KN5 unpackers could get the mesh which would only be a bit dented, although UV would still look messed up.
-
-**Update #1:** if your content was stolen and encrypted in this way, please contact me (links are down below).
-
-**Update #2:** let me know if you want your cars to show properly in Content Manager, it’s possible now. Although it adds a second point of hacking into.
-
-If you would want to protect your models from being edited or stolen, with Custom Shaders Patch, there is an option allowing you to encrypt them. Of course, it’s not going to work with original AC, in fact, it’ll look quite strange in it. Like so:
+If you need to protect your models from being edited or stolen, Custom Shaders Patch can encrypt them now. Encrypted models would only work with Assetto Corsa with Custom Shaders Patch installed, or, optionally, with Custom Showroom of Content Manager. In original Assetto Corsa models will look like this:
 
 ![Example of failed decryption](https://i.imgur.com/iOrMALP.jpg)
 
-This is in fact how encrypted model is stored and how any unpackers would extract it. I believe there is little point in trying to fix such model by hand. Oh, and textures are encrypted too.
+Encryption works for both cars and tracks. Please read these lists carefully, there are some important points:
 
-There are two possible models for encrypter to work in: first simply encrypts model with your own key, but second also includes checksum of `data.acd` in encryption process as well. This way, if somebody would decide to “fix” physics by editing data, model would stop decrypting properly.
+# What are the limitations?
 
-Whole process is very simple: just drag’n’drop KN5 to encrypt on EXE-file, and new encrypted file will be saved next to original KN5 (this way, the tool won’t overwrite any important files). After that, replace original model with encrypted one manually, but don’t forget to backup original model, as there are no specialized decryptors available yet.
+- By default, your cars won’t work in Custom Showroom.
+  - If you want for them to work, let me know and I’ll add a support for your encryption to the next Content Manager update.
+  - Please keep it mind it might make it easier to steal your models.
+- Anybody could still get original model with textures using tools like Ninja Ripper.
+- I’m not an expert by any means, there are most likely some major mistakes I made that make it easy to decrypt things.
+- Make sure your car or track folder doesn’t have upper case characters.
+- Whole thing won’t work if you have several meshes named the same.
+- Names of meshes and textures should be no longer than 200 characters.
 
-Please keep in mind that for now, even Content Manager can’t decrypt models, so showroom won’t be available. Possibly, later on, it’ll be able to decrypt some models, but not all of them.
+# How to keep things safe?
 
-### Tips:
+- Do not share your encrypters! That is pretty much as releasing all your content decrypted, if some people would want to reverse engineer it.
+- Avoid meshes that are scaled too much, they would appear much less dented.
+- If you’re encrypting someone’s content without permission, they can get a decrypter for your models and do whatever they want with it.
 
-- First of all, I’d like to ask, think twice before encrypting your models. For example, looking closer into how other people’s cars are made helped me a lot to learn how to do it. And there might nothing wrong if somebody would tune some car for their own personal use. But, of course, there are some people out there who like to mess up with models and re-release them as their own, for some strange reason concentrating on some specific type of cars. If you think your model might attract those people, encryption is completely justified, of course;
+# How to use it:
 
-- If you want to add an option for people to create skins without risking to have your model compatible with CM, one way for that might be to create LOD B and don’t encrypt it. You can also add new `[LOD_HR]` section in `lods.ini` with decrypted model of lower resolution: AC would ignore it, but CM would load it as default model. It’s not going to look great with encrypted textures anyway, so, if needed, let me know and I’ll prepare a tool which won’t encrypt textures. Or, prepare different KN5 with lower resolution textures for `LOD_HR`;
+Your encryptor consists of two parts, `kn5enc_….exe` and `kn5enc_…_acdchecksum.exe`:
 
-- Encrypted model might take less disk space comparing to original: it’s normal as encrypter also applies lossless compression for textures to save disk space and speed up loading;
+- Use `kn5enc_….exe` if you only want to protect model.
+- Use `kn5enc_…_acdchecksum.exe` if you have your data packed into “data.acd” and want to protect it from changes, as well as protect model.
+  - This mode protects data from changes, but doesn’t encrypt it. People would still be able to see and copy it, but once it’s changed, model would stop to work. Helps to prevent people changing physics and re-releasing car under their name as a “fixed” or “tuned” version.
 
-- Don’t share your special tools: they have your own key in them, so if leaked, they can make decryption of your models easier;
+To encrypt a model: 
 
-- Prepare previews before encrypting model: again, CM doesn’t know how to decrypt those;
+- Pick a mode.
+- Launch corresponding executable.
+  - No need to copy it in car folder or anything like that.
+- It’ll show you a file selection dialog, select a KN5 to encrypt from there.
+  - Keep KN5 in original car or track folder.
+- After encryption is complete, there would be a new KN5 next to original, with `_encrypted.kn5` postfix.
+  - Replace original one by that new one manually.
+  - Make sure to make a backup version of original model, there is no way to decrypt a model!
 
-- As I’m not an expert in field by any means, and it’s a cheap and dirty solution, so I can’t guarantee models at all that won’t get hacked. So far, I haven’t heard of any models being decrypted, but the whole thing is quite new.
+# Other tips:
+
+<details><summary>Less important stuff, hidden to avoid turning people away with a lot of text</summary>
+
+## Changelog
+
+There are three versions so far, easiest way to distringuish is by file size of a ZIP:
+
+- v1 (914 KB): initial release;
+- v2 (701 KB): protection for encrypter, much better support for heavy models, some warnings, sligthly improved security for encrypted content;
+- v3 (695 KB): better warnings, actually showing which meshes have the same name, for example.
+
+Contact me if you need an updated version.
+
+## Other notes
+
+First of all, I’d like to ask you to reconsider encrypting your models. I believe general openness of Assetto Corsa is a great thing, and, for example, looking closer into how other cars are made helped me massively to learn how to do my own cars. And there might be nothing wrong if somebody would tune some car for their own personal use. But, of course, there are some people out there who like to mess up with models and re-release them as their own, for some strange reason focusing on some specific type of cars. If your model might attract those people, encryption is completely justified, of course (although, considering that those people pretty much never add anything valuable, it’s better to simply ignore them).
+
+If somebody stole your content and encrypted it without permission, I’m very sorry about that. You can [contact me](https://acstuff.ru/app/#contacts) so we could try and resolve it together. If some agreement couldn’t be found, I’ll prepare you a special decryptor which could work with a key of that particular person, to either get modified model, decrypt models for public re-release or just release decryptor for everybody to use.
+
+Adding support for your encryption in Custom Showroom might make things more vulnerable, adding another point of entry with C# which might be easier to reverse engineer. There is another option for your cars to work there though, and that option is to create a new model specifically for Content Manager. Just make a new unencrypted KN5 and add it to `lods.ini` with `[LOD_HR]` section — it would be completely ignored by Assetto Corsa, but Content Manager would use it as default model. And, of course, make it unusuable considering it won’t be encrypted: add MeshSmooth to make it too detailed for smooth FPS in Assetto Corsa, or maybe remove whole interior or wheels, or merge everything together, or do all of the above.
+
+You’ll find that encrypted model might take less disk space comparing to original: it’s normal as encrypter also applies lossless compression for textures to save disk space and speed up loading.
+
+Oh, and you can also drag’n’drop KN5s onto EXEs. I wanted to make that main part as simple as possible, so I thought it would be better to avoid any choices like that.
+
+Thank you for reading all that! If you want to get your own encryption tool, please [contact me](https://acstuff.ru/app/#contacts). 
+
+</details>
