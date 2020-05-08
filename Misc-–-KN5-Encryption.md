@@ -42,7 +42,7 @@ To encrypt a model:
 
 # Other tips:
 
-<details><summary>Less important stuff, hidden to avoid turning people away with a lot of text</summary>
+<details><summary>Less important stuff, hidden to avoid turning people away with a lot of text.</summary>
 
 ## Changelog
 
