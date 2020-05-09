@@ -18,7 +18,7 @@ Encryption works for both cars and tracks. Please read these lists carefully, th
 # How to keep things safe?
 
 - Do not share your encrypters! That is pretty much as releasing all your content decrypted, if some people would want to reverse engineer it.
-- Avoid meshes that are scaled too much, they would appear much less dented.
+- If your encrypted car, when unpacked, looks too smooth, make sure meshes are not scaled too much.
 - If you’re encrypting someone’s content without permission, they can get a decrypter for your models and do whatever they want with it.
 
 # How to use it:
@@ -42,7 +42,7 @@ To encrypt a model:
 
 # Other tips:
 
-<details><summary>Less important stuff, hidden to avoid turning people away with a lot of text</summary>
+<details><summary>Less important stuff, hidden to avoid turning people away with a lot of text.</summary>
 
 ## Changelog
 
