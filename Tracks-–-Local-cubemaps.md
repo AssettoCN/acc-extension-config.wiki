@@ -65,4 +65,3 @@ And cubemap will move to the position which is closer to viewer.
   Those windows will get a nice stable reflections and since it’s not dynamic and in lower resolution, it might actually render faster than original (considering user would use cubemaps with resolution higher than 256×256).
 - Or, even set position somewhere from above, so it would be mainly sky.
 
-Settings listed in **Syntax** paragraph are the ones used by default for all cars.
