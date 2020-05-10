@@ -19,7 +19,8 @@ Encryption works for both cars and tracks. Please read these lists carefully, th
 
 - Do not share your encrypters! That is pretty much as releasing all your content decrypted, if some people would want to reverse engineer it.
 - If your encrypted car, when unpacked, looks too smooth, make sure meshes are not scaled too much.
-- If you’re encrypting someone’s content without permission, they can get a decrypter for your models and do whatever they want with it.
+- If you’re encrypting someone’s content without permission, they might get a decrypter for your models and do whatever they want with it.
+  - If there is an argument over a stolen mod, but original one is a low-effort port, to a point where it’s possible it wasn’t stolen, but car was ported separately and it’s just a coincidence, nobody gets anything. 
 
 # How to use it:
 
