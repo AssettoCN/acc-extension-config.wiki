@@ -1,4 +1,4 @@
-Exhaust smoke template (Incomplete, waiting for x4fab's documentation)
+Exhaust smoke template (incomplete)
 
 Usable parameters:
 ```SPREAD, GROW, STARTING_SIZE, SPAWN_OFFSET, LIFE, SPEED, INTENSITY,  SPEED_THRESHOLD```  
