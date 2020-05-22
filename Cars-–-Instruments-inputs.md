@@ -111,7 +111,10 @@ INPUT_DEBUG = 30
   - `CEIL` (alias: `CEILING`): always go to the next step if any part to be rounded is present;
 - `INPUT_STALLED_VALUE`: optional replacement for original number for stalled engine, runs after min/max check, but before optional module division and LUT;
 - `INPUT_STALLED_LAG`: if forced stalled value is set, this number would define how smooth is transition;
-- `INPUT_THRESHOLD`: emissives in their default mode can be either on or off, this option sets threshold for that switch;
+- `INPUT_THRESHOLD`: emissives in their default mode can be either on or off, this option sets threshold for that switch;  
+  If you need to specify the range instead, use:
+  - `INPUT_THRESHOLD_LOWER` and `INPUT_THRESHOLD_UPPER`: work as A < x < B, excluding A and B;
+  - `INPUT_THRESHOLD_LOWER_INC` and `INPUT_THRESHOLD_UPPER_INC`: work as A ≤ x ≤ B, including A and B;
 - `INPUT_THRESHOLD_INVERSE`: if set to `0` (for false), emissive would turn on if value is below threshold;
 - `INPUT_DEBUG`: easy way to test things, especially for analog instruments — it replaces original value with something else (basically by overriding min/max values as the ones applied first anyway).
 

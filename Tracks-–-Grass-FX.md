@@ -247,3 +247,15 @@ MAP=A
 ```
 
 Important note: custom types of grass only affect third generation pass onwards, so user would still see a lot of regular grass nearby. This way, some complex high grass or bushes won’t disappear after a few meters.
+
+
+### About semi-transparent grass
+
+By default procedural grass from Grass FX is not being rendered in G-buffer, thus cutting time almost in half. On most tracks with low grass and matte surfaces, it’s perfectly fine, however on some with either high grass or reflective surface behind it (like water), grass seems glitch and transparent. To fix that, use:
+
+```ini
+[EXTRA_FX]
+FORCE_GRASSFX_GBUFFER_PASS = 1
+```
+
+There is also an option in Extra FX settings enabling that pass for all tracks.
