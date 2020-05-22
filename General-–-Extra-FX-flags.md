@@ -78,3 +78,14 @@ GLASS_FILTER = ...
 - `GLASS_FILTER`: another option for TAA, for switching surface to fast response mode. TAA would pay less attention to previous frames thus increasing reaction speed, at the cost of possible increase in aliasing. Great for things like digital instruments (glass on top or surface behind), navigator screens or some windows, if camera moving pass produces too much ghosting for stuff behind windows.
 
 You can use debug stencil view in Extra FX debug app to check what mesh is marked like what. Bright purple areas are fast response ones.
+
+# About semi-transparent Grass FX
+
+By default procedural grass from Grass FX is not being rendered in G-buffer, thus cutting time almost in half. On most tracks with low grass and matte surfaces, it’s perfectly fine, however on some with either high grass or reflective surface behind it (like water), grass seems glitch and transparent. To fix that, use:
+
+```ini
+[EXTRA_FX]
+FORCE_GRASSFX_GBUFFER_PASS = 1
+```
+
+There is also an option in Extra FX settings enabling that pass for all tracks.
