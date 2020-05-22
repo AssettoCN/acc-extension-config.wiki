@@ -232,13 +232,17 @@ PIECE_3_SIZE_MULT = 1.2, 2 ; default size multiplier is based on size in cells, 
 PIECE_3_WIND = 0.5 ; less affected by wind (default value is 1)
 ```
 
-And to assing a texture group to a configuration, use this:
+And to assign a texture group to a configuration, use this:
 
 ```ini
 [GRASS_FX_CONFIGURATION_A]
 TEXTURE_BASE_CHANCE = 1       ; chance of regular grass to spawn
 TEXTURE_GROUP_0_CHANCE = 0.2  ; chance of first group to spawn
 TEXTURE_GROUP_1_CHANCE = 0.1  ; chance of second group to spawn
+; and now use it:
+[GRASS_FX_ADJUSTMENT_...]
+MATERIALS = grass, top2
+MAP=A
 ```
 
 Important note: custom types of grass only affect third generation pass onwards, so user would still see a lot of regular grass nearby. This way, some complex high grass or bushes won’t disappear after a few meters.

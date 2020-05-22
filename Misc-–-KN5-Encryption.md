@@ -6,6 +6,7 @@ Encryption works for both cars and tracks. Please read these lists carefully, th
 
 # What are the limitations?
 
+- **Do not encrypt Kunos or someone else’s content without permission, or your encrypted files would either break or get decrypted.**
 - By default, your cars won’t work in Custom Showroom.
   - If you want for them to work, let me know and I’ll add a support for your encryption to the next Content Manager update.
   - Please keep it mind it might make it easier to steal your models.
@@ -19,7 +20,8 @@ Encryption works for both cars and tracks. Please read these lists carefully, th
 
 - Do not share your encrypters! That is pretty much as releasing all your content decrypted, if some people would want to reverse engineer it.
 - If your encrypted car, when unpacked, looks too smooth, make sure meshes are not scaled too much.
-- If you’re encrypting someone’s content without permission, they can get a decrypter for your models and do whatever they want with it.
+- If you’re encrypting someone’s content without permission, they might get a decrypter for your models and do whatever they want with it.
+  - If there is an argument over a stolen mod, but original one is a low-effort port, to a point where it’s possible it wasn’t stolen, but car was ported separately and it’s just a coincidence, nobody gets anything. 
 
 # How to use it:
 

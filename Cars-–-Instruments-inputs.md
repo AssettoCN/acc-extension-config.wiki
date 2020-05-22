@@ -62,6 +62,8 @@ With all those types of inputs, as you can see, you have a section defining the 
 INPUT = TYRE_PRESSURE
 INPUT_SELECTOR = THIRD
 
+INPUT_ADD = 0.0
+INPUT_MULT = 1.0
 INPUT_MIN = 10.0
 INPUT_MAX = 40.0
 INPUT_MOD = 5.0
@@ -96,6 +98,8 @@ INPUT_DEBUG = 30
   - `Z` (alias: `THIRD`): get first value from the series;
   - `W` (alias: `FOURTH`): get first value from the series;
   - any number `N`: get Nth value.
+- `INPUT_MULT`: multiply value by X;
+- `INPUT_ADD`: add X to value;
 - `INPUT_MIN`, `INPUT_MAX`: if any of those values are set, original number will be clamped within those bounds, default values are —∞/+∞;
 - `INPUT_MOD`: if greater than zero, module from division by that value will be taken instead, before going through look-up table (but after going through min/max check);
 - `INPUT_LUT`: optional look-up table allowing to set things like scale or offset as well as something more complex, uses linear interpolation;
@@ -219,8 +223,9 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `DRIVEN_SESSION`: odometer within current session;
 - `STALLED` (flag): is engine stalled (for now, that means very low RPM for some time)?
 - `BATTERY`: estimated battery voltage;
-- `OIL`: estimated oil pressure;
-- `OIL_TEMP`: estimated oil temperature;
+- `OIL_PRESSURE`: estimated oil pressure;
+- `OIL_TEMPERATURE`: estimated oil temperature;
+- `EXHAUST_TEMPERATURE`: estimated exhaust temperature;
 
 ##### Some extras for rare cases (maybe for some monitor?):
 
