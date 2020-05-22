@@ -36,7 +36,7 @@ If you’re replacing some exterior part of a car, keep in mind lower LOD models
 
 *Config templates are configs with some helpful stuff in them, allowing to set things up faster and easier, generating most of boilerplate automatically.*
 
-### [Custom rims (common/custom_rims.ini)](#custom-rims):
+### Custom rims (common/custom_rims.ini):
 
 Helps to quickly replace rims for a car, needs a KN5 with a single wheel, which should be aligned like that:
 
