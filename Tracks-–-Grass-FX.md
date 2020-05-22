@@ -239,7 +239,8 @@ And to assign a texture group to a configuration, use this:
 TEXTURE_BASE_CHANCE = 1       ; chance of regular grass to spawn
 TEXTURE_GROUP_0_CHANCE = 0.2  ; chance of first group to spawn
 TEXTURE_GROUP_1_CHANCE = 0.1  ; chance of second group to spawn
-; and now use it:
+
+; And now use it:
 [GRASS_FX_ADJUSTMENT_...]
 MATERIALS = grass, top2
 MAP=A
