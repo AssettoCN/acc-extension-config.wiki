@@ -32,11 +32,11 @@ Most of those options have been added in v0.1.60, previous versions only had `FI
 
 If you’re replacing some exterior part of a car, keep in mind lower LOD models. And, of course, if you’re inserting new models to tracks, don’t forget to setup LOD distances. Also, just in case, whole thing wouldn’t work for meshes and nodes with names starting with “AC_” or digits, or containing “WALL”, to make sure this option couldn’t be used for cheating.
 
-### Config templates:
+# Config templates
 
 *Config templates are configs with some helpful stuff in them, allowing to set things up faster and easier, generating most of boilerplate automatically.*
 
-#### [Custom rims (common/custom_rims.ini)](#custom-rims)
+### [Custom rims (common/custom_rims.ini)](#custom-rims):
 
 Helps to quickly replace rims for a car, needs a KN5 with a single wheel, which should be aligned like that:
 
