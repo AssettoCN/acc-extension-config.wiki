@@ -64,3 +64,5 @@ If needed, you can also set `Radius` and `Width` to specify dimensions of insert
 
 Whole thing can be limited to a certain side with `FrontOnly = 1` or `RearOnly = 1`. Keep in mind, you can use `[ReplaceRims]` more than once because those are [INIpp templates](https://github.com/ac-custom-shaders-patch/inipp).
 
+Also, you can use `Skins` to set filter or list of skins for custom rims to be used with.
+
