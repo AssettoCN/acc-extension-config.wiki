@@ -1,6 +1,7 @@
 ## General information
 
 - [Troubleshooting](General-–-Troubleshooting)
+- [Screenshots name format](General-–-Screenshots-name-format)
 - [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 
