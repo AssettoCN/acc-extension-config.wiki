@@ -4,7 +4,7 @@ Model replacements allow to remove, replace or insert bits of 3D models. For exa
 
 ```ini
 [MODEL_REPLACEMENT_...]
-ACTIVE = 1        ; set to 0 to disable the whole thing (default value is 1)
+ACTIVE = 1        ; set to 0 to disable the whole section (default value is 1)
 FILE = model.kn5  ; name of KN5 to work with (to distinguish between LODs or track KN5s)
 SKINS = red?      ; list of skins to use replacement with (only for cars)
 
