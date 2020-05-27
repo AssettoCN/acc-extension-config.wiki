@@ -170,6 +170,12 @@ Available for shaders with reflections, these parameters allow to make color of 
 
 #### extBounceBack
 
+Adds light bouncing back to light source, could be useful for road signs with that special paint or things next to car lights which light up when lit by other cars. Not sure what’s the correct term, but, it’s these things:
+
+<img src="https://img-webike-370429.c.cdn77.org/catalogue/webike_images/0000/0000/0121/1057006_2.jpg" width="400" />
+
+And [here is a great video on how they work](https://www.youtube.com/watch?v=z5cR6EA2jGY).
+
 Supported by:
 
 - `ksPerPixelMultiMap_AT_NMDetail_ps`;
@@ -182,8 +188,4 @@ Supported by:
 - `ksPerPixelReflection_ps`;
 - `smLicensePlate_ps`.
 
-Value from 0 to 2 (could be more, but not too much), adds light bouncing back to light source, could be useful for road signs with that special paint or things next to car lights which light up when lit by other cars. Not sure what’s the correct term, but, it’s these things:
-
-<img src="https://img-webike-370429.c.cdn77.org/catalogue/webike_images/0000/0000/0121/1057006_2.jpg" width="400" />
-
-And [here is a great video on how they work](https://www.youtube.com/watch?v=z5cR6EA2jGY).
+Variable sets the intensity of that bounced back light. An extra tip: there is this light maker app, it can help to quickly create a spot light at camera position directed forward, just increase the range and, possibly, intensity. Great for testing here.
