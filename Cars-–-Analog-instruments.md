@@ -7,6 +7,7 @@ You can set new analog instruments with extended config, unlimited amount, with 
 INPUT = TIME_HOURS               ; any of supported inputs
 NAME = ARROW_TIME_HOURS          ; name of mesh to move
 UPPER_BOUND = 24                 ; maximum input value for arrow to move with
+LOWER_BOUND = 0                  ; minimum input value
 START = -180                     ; offset for starting point, degress
 RANGE = 360                      ; full range of arrow to move to at the upper bound, degress
 POS_OFFSET_START = 0, -0.1, 0.1  ; position offset for the minimum value
