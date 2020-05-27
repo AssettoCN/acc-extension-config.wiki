@@ -73,7 +73,10 @@ EXTRA_MASK_PASS = 1              ;* enables masking pass
 EXTRA_MASK_PASS_COLOR = 0, 0, 0  ;* optional color offset, RGB, can be either positive or negative values
 EXTRA_MASK_PASS_OPACITY = 2      ;* optional opacity adjustment for that colored glass pass
 
-; Other mesh parameters:
+; Other parameters:
+FIXED_EMISSIVE = 1  ; Weather FX can alter emissiveness to better simulate eye adaptation; use this 
+                    ; flag to disable that behaviour for given mesh (use only in very special cases
+                    ; like with BLEND_MODE=MULTIPLY or mirrors; although mirrors get this flag automatically)
 IS_TRANSPARENT = 1  ;* for that IsTransparent flag, to make sure mesh would be rendered last
 LAYER = 0           ;* mesh layer, which is also a minimum detail level mesh would be rendered at
 LOD_IN = 0          ;* LOD in distance (mesh will be hidden if distance is lower), in meters
@@ -93,7 +96,7 @@ DISABLE_FAR_PLANE_CLIPPING = 1  ;* when checking visibility against camera frust
 - `ALPHA_TEST`: regular alpha test;
 - `ALPHA_BLEND`: regular alpha blend;
 - `ADD`: additive mode, might work well for glowing areas (just make sure to set `ksDiffuse` and `ksAmbient` to zero and rely only on `ksEmissive`);
-- `MULTIPLY`: multiply mode just in case (again, use only `ksEmissive`, and also don’t forget to set `extFixedEmissive` to 1 to make sure surface would have constant color; for more info about that, proceed to “New parameters” section);
+- `MULTIPLY`: multiply mode just in case (again, use only `ksEmissive`, and also don’t forget to set `FIXED_EMISSIVE` to 1 to make sure surface would have constant color);
 - `TRANSPARENT_AS_BLACK`: works similar to alpha blend, but transparent surfaces instead of being transparent are black (used by extended config for Ruf Yellowbird to fix its grid at the back which doesn’t have stuff modelled behind it, maybe would be useful somewhere else);
 
 Keep in mind, opaque and alpha test ones are the fastest, others slow things down. All but `OPAQUE`, `ALPHA_TEST` and `TRANSPARENT_AS_BLACK` might need transparency flag for the mesh (but only if you can’t move all the meshes that could be behind it above it in rendering queue, otherwise, please, avoid using transparency flag to both save performance and improve visual quality, as usual).
@@ -130,3 +133,57 @@ I suspect `LESSEQUAL` might be perfect for stickers on cars added with a second 
 - `txNormalG`: flat normal (127, 127, 255);
 - `txNormalB`: flat normal (127, 127, 255);
 - `txNormalA`: flat normal (127, 127, 255).
+
+### New parameters:
+
+Custom Shaders Patch adds a few more parameters for various shaders to tweak their behavior, and `[SHADER_REPLACEMENT_...]` is perfect for setting those.
+
+#### extExtraSharpLocalReflections
+
+Changes local reflections (SSLR). In some places, it’s preferrable to make reflections blurrier to hide the fact those are just simple cubemap reflections (by reducing ksSpecularEXP), and yet there is no reason to have local reflections that blurry too. To make them sharper, just set a non-zero value, it’s like a sharpness boost, from 0 to 1.
+
+Another possibly more important function: if value is negative, local reflections would switch to forced mode, severely loosening quality checks for detected reflection. By default, those checks are pretty demanding: initially algorithm was designed for car paints, and for those, in most cases, it’s better to have a reflection of sky than buggy repeated reflection of side mirror. However, in other cases, like for car rims, it might be better to have any messy, but local reflection, instead of sky.
+
+First part, sharpness boost, takes absolute value of `extExtraSharpLocalReflections`, so you can set `extExtraSharpLocalReflections` to -0.001 to switch to forced SSLR reflections without altering sharpness, or set it to -1 to make them forced and extra sharp (that weird combination saves on amount of data being passed from CPU to GPU).
+
+Example, forced reflections for chrome for E30 by Kunos:
+
+```ini
+[SHADER_REPLACEMENT_...]
+MATERIALS = Chrome
+PROP_... = extExtraSharpLocalReflections, -0.001
+```
+
+#### seasonAutumn, seasonWinter
+
+Available for almost all shaders, allows to tweak diffuse color. Autumn variable shifts it to yellow, and winter desaturates and boosts brightness. Both use greeness as a mask. Whole thing is meant as quick and cheap hack to get seasons, and hopefully in the future will be replaced with something more substantial. If you would want to use it, set it in `[MATERIAL_ADJUSTMENT_...]` bound to some season-based condition.
+
+#### extColoredReflection, extColoredReflectionNorm, extColoredBaseReflection
+
+Available for shaders with reflections, these parameters allow to make color of speculars and reflection being affected by color of the surface undernearth, for proper metallic look without all the expenses of PBR. It can also be very helpful to make car lights more reflective without losing color.
+
+- `extColoredReflection`: from 0 to 1, how intense is colorization.
+
+- `extColoredReflectionNorm`: from 0 to 1, how grey colors are colorized. With default value, 0, it works similar to getting hue and that’s it, so dark grey and white would affect reflections the same way. With 1, brightness would be taken into consideration as well, so dark grey surfaces would lose a lot of reflections.
+
+- `extColoredBaseReflection`: only for MultiMap shaders with both regular and sun specular, reflections and sun specular would use `extColoredReflection` and base specular would use `extColoredBaseReflection`.
+
+#### extBounceBack
+
+Supported by:
+
+- `ksPerPixelMultiMap_AT_NMDetail_ps`;
+- `ksPerPixelMultiMap_AT_ps`;
+- `ksPerPixelMultiMap_NMDetail_emissive_ps`;
+- `ksPerPixelMultiMap_NMDetail_ps`;
+- `ksPerPixelMultiMap_emissive_ps`;
+- `ksPerPixelMultiMap_ps`;
+- `ksPerPixelNM_ps`;
+- `ksPerPixelReflection_ps`;
+- `smLicensePlate_ps`.
+
+Value from 0 to 2 (could be more, but not too much), adds light bouncing back to light source, could be useful for road signs with that special paint or things next to car lights which light up when lit by other cars. Not sure what’s the correct term, but, it’s these things:
+
+<img src="https://img-webike-370429.c.cdn77.org/catalogue/webike_images/0000/0000/0121/1057006_2.jpg" width="400" />
+
+And [here is a great video on how they work](https://www.youtube.com/watch?v=z5cR6EA2jGY).
