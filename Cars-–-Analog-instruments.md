@@ -11,6 +11,8 @@ START = -180                     ; offset for starting point, degress
 RANGE = 360                      ; full range of arrow to move to at the upper bound, degress
 POS_OFFSET_START = 0, -0.1, 0.1  ; position offset for the minimum value
 POS_OFFSET_END = 0, -0.1, 0.1    ; position offset for the upper bound
+SCALE_START = 0, 1, 1            ; scale for the minimum value
+SCALE_END = 1, 1, 1              ; scale for the upper bound (allows to create progress bars and such)
 SPEED_LAG = 0.2                  ; lag for speed, adding inertia of movement
 G_FACTOR = 0.1, 0, 0             ; adds a bit of needle offset bound to G-forces for those axis
 LUT = (| 60=-1| 90=-62 |)        ; optionally maps input values to degrees
