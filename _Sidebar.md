@@ -28,6 +28,7 @@
 - [General options](Cars-–-Instruments-options)
 - [Analog instruments](Cars-–-Analog-instruments)
 - [Animations](Cars-–-Animations)
+- [Digital instruments](Cars-–-Digital-instruments)
 - [Emissive objects](Cars-–-Emissive-objects)
 - [Inputs](Cars-–-Instruments-inputs)
 - [Multichannel emissives](Cars-–-Multichannel-emissives)

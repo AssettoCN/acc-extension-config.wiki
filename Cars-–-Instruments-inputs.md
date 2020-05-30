@@ -135,9 +135,9 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `BRAKE`: brake pedal status, from 0.0 to 1.0;
 - `CLUTCH`: clutch pedal status, from 0.0 to 1.0;
 - `FUEL`: remaining fuel, in liters;
-- `WATER_TEMP`: water temperature, in °C;
+- `WATER_TEMPERATURE`: water temperature, in °C;
 - `TURBO`: turbo boost;
-- `GEAR`: current gear, with —1 for reverse and 0 for neutral;
+- `GEAR`: current gear, with —1 for reverse and 0 for neutral (doesn’t go through neutral when shifting on sequential gearbox), default format is `GEAR` (see “Format” section below);
 - `PERF_METER`: performance meter comparing this lap with best, seconds;
 - `PERF_METER_DIFF`: in AC performance app, there is that red/green bar, it shows this value;
 - `TYRE_WEAR`: tyres wear, four values, from 0.0 to 1.0:
@@ -184,6 +184,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `CORNERINGLAMP_LEFT` (flag): is left cornering lamp on?
 - `CORNERINGLAMP_RIGHT` (flag): is right cornering lamp on?
 - `OPENDOORS` (flag): are doors opened?
+- `SEATBELT` (flag): is seatbelt set?
 
 ##### Separate gears for compatibility and just in case:
 
@@ -212,6 +213,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `AWD_FRONT_SHARE_PERC`: amount of torque applied to front axis right now, from 0.0 to 1.0;
 - `AWD_FRONT_SHARE_NM`: amount of torque applied to front axis right now, N×m;
 - `TYRE_PRESSURE` (alias: `TYRES`): tyre pressure, four values;
+- `TYRE_TEMPERATURE`: tyre temperature, four values;
 - `TURBO_BOOST`: turbo boost (could be negative for [extended turbos with `EXT_SPIN_DELAY`](Cars-–-Extra-turbo-options)), has value for each turbo (allowing to set needles bound to specific turbos);
 - `TURBO_WASTEGATE`: current turbo wastegate, has value for each turbo (allowing to set needles bound to specific turbos);
 
@@ -238,17 +240,50 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `DRIFT_INSTANT`: current drift points, integer;
 - `DRIFT_POINTS`: total drift points, integer;
 - `TRACK_PROGRESS`: track progress from 0.0 to 1.0;
+- `COMPASS`: car direction in degrees, 0° is for North, 90° for East, default format is `COMPASS`;
+
+##### Fuel consumption stuff (WIP, formulas might be reworked):
+
+- `FUEL_BURNT`: fuel burnt in liters, in this session;
+- `FUEL_BURNT_TOTAL`: fuel burnt in liters, in total;
+- `FUEL_CONSUMPTION_KPL`: fuel consumption in kilometers per liter, average from this session;
+- `FUEL_CONSUMPTION_LP100K`: fuel consumption in liters per 100 km, average from this session;
+- `FUEL_CONSUMPTION_MPG`: fuel consumption in miles per galon, average from this session;
+- `FUEL_CONSUMPTION_LPL`: fuel consumption in liters per lap, average from this session;
+- `FUEL_CONSUMPTION_KPL_TOTAL`: fuel consumption in kilometers per liter, average in total;
+- `FUEL_CONSUMPTION_LP100K_TOTAL`: fuel consumption in liters per 100 km, average in total;
+- `FUEL_CONSUMPTION_MPG_TOTAL`: fuel consumption in miles per galon, average in total;
+- `FUEL_CONSUMPTION_LPL_TOTAL`: fuel consumption in liters per lap, average in total;
+- `FUEL_ESTIMATE_DISTANCE`: estimate distance in meters, from session average consumption;
+- `FUEL_ESTIMATE_DISTANCE_TOTAL`: estimate distance in meters, from total average consumption;
+- `FUEL_ESTIMATE_TIME`: estimate time in seconds, from session average consumption;
+- `FUEL_ESTIMATE_TIME_TOTAL`: estimate time in seconds, from total average consumption;
+- `FUEL_ESTIMATE_LAPS`: estimate distance in laps, from session average consumption;
+- `FUEL_ESTIMATE_LAPS_TOTAL`: estimate distance in laps, from total average consumption;
+
+#### Racing things:
+- `POSITION`: position in the race, starting from 1;
+- `LAP_TIME`: current lap time in seconds, default format for this and other times is “LAP_TIME”;
+- `BEST_LAP_TIME`: best lap time in seconds;
+- `LAST_LAP_TIME`: last lap time in seconds;
+- `EXPECTED_LAP_TIME`: expected lap time in seconds (from best lap time and performance delta);
+- `LAPS_COUNT`: amount of laps driven;
 
 ##### Not related to car:
 
-- `AMBIENT_TEMP`: ambient (air) temperature, °C;
-- `ROAD_TEMP`: road temperature, °C;
+- `AMBIENT_TEMPERATURE`: ambient (air) temperature, °C;
+- `ROAD_TEMPERATURE`: road temperature, °C;
 - `WIND_SPEED`: wind speed, km/h;
 - `WIND_VELOCITY`: wind vector in world space, 3D vector, m/s;
-- `WIND_DIR`: wind direction in world space, 3D vector, normalized;
+- `WIND_DIR`: wind direction in degress, default format is `COMPASS`;
+- `TIME`: number of seconds from 00:00, default format is `TIME`;
 - `TIME_HOURS`: numbers of hours, with `INPUT_MOD = 24` by default;
 - `TIME_MINUTES`: numbers of minutes, with `INPUT_MOD = 60` by default;
-- `TIME_SECONDS`: numbers of seconds, with `INPUT_MOD = 60` by default;
+- `TIME_SECONDS`: numbers of seconds, with `INPUT_MOD = 60` by default.
+
+### Format
+
+To use certain types of inputs, like the ones returning lap times, properly for digital displays, some formatting is necessary. Such types usually have it set by default, but you can override that behaviour, or make regular input formatted. More information is available [here](Cars-–-Digital-instruments).
 
 ### Features to add later:
 
