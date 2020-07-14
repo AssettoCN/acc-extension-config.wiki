@@ -31,20 +31,42 @@ Please don’t add spaces before or after “:”, it’s not as flexible as CM�
 
 ##### Known properties & examples:
 
-- Nodes:
-  - `parent:COCKPIT_?R`: name of parent’s node;
 - Meshes:
   - `material:Material #91`: material name;
+  - `renderable:yes`: is mesh renderable at all;
+  - `transparent:yes`: is mesh marked as transparent;
+  - `hasLodDistance:yes`: for tracks, is any LOD distance set;
+  - `mirror:yes`: is mesh assigned for mirror (added in 0.1.62).
+- Nodes and meshes:
+  - `parent:COCKPIT_?R`: name of parent’s node;
+  - `child:some_mesh`: name of one of the children;
+  - `lod:A`: for cars, specify LODs (for use with extended filtering; see examples);
+  - `active:yes`: is node active or not (added in 0.1.62);
+  - `insideInterior:yes`: node is inside interior (added in 0.1.62);
+  - `insideSteeringWheel:yes`: node is inside steering wheel (added in 0.1.62);
+  - `first:yes`: is mesh the first child (added in 0.1.62);
+  - `last:yes`: is mesh the last child (added in 0.1.62).
+  - `modelRoot:yes`: is mesh the last child (added in 0.1.62).
+- Meshes and materials:
   - `shader:ksPerPixel?`: shader name;
-  - `texture:NULL.dds`: true if at least any used texture matches that name;
+  - `texture:NULL.dds`: true if at least any used texture matches that name (case-independant);
   - `materialProperty:dirtyLevel`: checks if shader has a certain property or not;
   - `materialResource:txBlur`: checks if shader has a certain resource or not;
-  - `lod:A`: for cars, specify LODs (for use with extended filtering; see examples).
-- Materials:
-  - `shader:ksPerPixel?`: shader name;
-  - `texture:NULL.dds`: true if at least any used texture matches that name;
-  - `materialProperty:dirtyLevel`: checks if shader has a certain property or not;
-  - `materialResource:txBlur`: checks if shader has a certain resource or not.
+  - `supportsDamage:yes`: checks if shader supports damages or not;
+  - `alphaBlend:yes`: is alpha blending enabled for material (added in 0.1.62);
+  - `alphaTest:yes`: is alpha testing enabled for material (added in 0.1.62);
+  - `vegetation:yes`: vegetation shaders, such as tree or grass (added in 0.1.62);
+  - `dynamic:yes`: “moving” shaders, such as tree, grass or flag (added in 0.1.62).
+
+Since 0.1.62, for things like `parent:…` you can use properties inside too, not only names. For example, if you want to move a track mesh so it would be rendered last, here is a bit of Hong config:
+
+```ini
+[SHADER_REPLACEMENT_...]
+MATERIALS = decal_01, decal_02, decal_solids
+MOVE_MESH_BEHIND = parent:modelRoot:y
+```
+
+(Just to clarify, the way `MOVE_MESH_BEHIND` works, it finds all nodes and meshes with given filter and then moves original mesh so it would be rendered *after* the one found. Filter `parent:modelRoot:y` finds all the children in track root node, so `MOVE_MESH_BEHIND` moves decals after the last one of track meshes. Adding it more as a comment for myself because I just got confused by it.)
 
 ### Extended filtering:
 
@@ -59,7 +81,7 @@ I recommend to use quotes to separate extended query, and wrap separate keywords
 
 ```ini
 [MESH_ADJUSTMENT_...]
-MESHES = ' { "some mesh^4" & !shader:ksPerPixel }'  ; spaces are optional, but they help
+MESHES = '{ "some mesh^4" & !shader:ksPerPixel }'  ; spaces are optional, but they help
 ...
 ```
 
