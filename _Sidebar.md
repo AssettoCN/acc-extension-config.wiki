@@ -44,6 +44,7 @@
 - [Local cubemaps](Cars-–-Local-cubemaps)
 - [Meshes splitting](Cars-–-Meshes-splitting)
 - [Neck FX](Cars-–-Neck-FX)
+- [Node adjustments](Cars-–-Node-adjustments)
 - [Smart Mirror](Cars-–-Smart-Mirror)
 - [Sparks](Cars-–-Sparks)
 - [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
