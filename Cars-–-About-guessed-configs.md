@@ -15,7 +15,7 @@ If you would want to check what was exactly was guessed:
 ### Preparing for guessing:
 
 - To save yourself some time, make sure to have correct car information set:
-  - Please consider using either “street” or “race” for car class, same way Kunos use it. That is one of most crucial values. For example, race cars won’t even get low beams by default;
+  - Please consider using either “street” or “race” for car class (tag in "ui\ui_car.json"), same way Kunos use it. That is one of most crucial values. For example, race cars won’t even get low beams by default;
   - Use tags like “openwheeler”, “open wheeler”, “singleseater”, “f1” or “kart” only for open wheelers. This is how both patch and Content Manager actually check if car is open wheeler or not. Not a bit deal for CM, but patch won’t even let you turn on the headlights on open wheelers by default.
   - If headlight params are not set and car has “rally” tag, in some cases it’ll switch to rally mode with more intense headlights;
   - Another important parameter is year. It affects shape of headlights, instruments behavior, default frequency of hazards, even sparks color for F1 cars;
@@ -25,4 +25,4 @@ If you would want to check what was exactly was guessed:
 ### More pro tips:
 - To create a config, make a new file in “Documents/Assetto Corsa/cfg/cars”, or in “assettocorsa/extension/config/cars”. Or, if you’re working on a new car, use “assettocorsa/content/cars/\<carfolder\>/extension/ext_config.ini”;
 - You can edit configs during the race to see the changes without restarting the game;
-- Thing in previous point only works for some settings. Most of them, but not all.
+- note: live reloading works for most settings, but not all, like not for [MODEL_REPLACEMENT...] and such
