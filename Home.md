@@ -5,9 +5,7 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
 
 ### For tracklights please use these examples as reference (they contain a lot of comments too):
  ### \extension\config\tracks\loaded\
-  ### first example and x4fab's testing track:
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_brands_hatch.ini
-  ### other good examples:
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_red_bull_ring.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_nordschleife.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/forliring.ini
