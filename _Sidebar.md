@@ -5,19 +5,19 @@
 - [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 
-## Car & track configs
+## CAR & TRACK configs
 
 - [Extra FX flags](General-–-Extra-FX-flags)
 - [Model replacements](General-–-Model-replacements)
 - [Shader replacements](General-–-Shader-replacements)
 
-## Car physics
+## CAR physics
 
 - [Enabling extended physics](Cars-–-Enabling-extended-physics)
 - [Extra turbo options](Cars-–-Extra-turbo-options)
 - [Aerodynamics](Cars-–-Aerodynamics)
 
-## Car configs
+## CAR configs
 
 - [General options](Cars-–-General-options)
 - [About guessed configs](Cars-–-About-guessed-configs)
@@ -51,7 +51,7 @@
 - [Wobbly bits](Cars-–-Wobbly-bits)
 - [Wobbly wipers](Cars-–-Wobbly-wipers)
 
-## Track configs
+## TRACK configs
 
 - [General options](Tracks-–-General-options)
 - [Audio](Tracks-–-Audio)
