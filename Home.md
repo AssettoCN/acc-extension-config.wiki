@@ -4,7 +4,7 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/conditions.ini
 
 ### For track configs please use these examples as reference (they contain a lot of comments too):
- ### \extension\config\tracks\loaded\
+  - \extension\config\tracks\loaded\
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_brands_hatch.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_red_bull_ring.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_nordschleife.ini
@@ -13,7 +13,7 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/tor_poznanl.ini
  
 ### For car configs please use these examples as reference (comments too, most complete: "ruf_yellowbird" and all "bmw_m3_e30"'s)
- ### \assettocorsa\extension\config\cars\loaded\
+  - \assettocorsa\extension\config\cars\kunos\
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ruf_yellowbird.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30_drift.ini
@@ -26,8 +26,8 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ks_pagani_huayra_bc.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/mclaren_mp412c.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/mercedes_sls.ini
- ### \assettocorsa\extension\config\cars\mods\acclub\
+  - \assettocorsa\extension\config\cars\mods\acclub\
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/mods/acclub/ft_morgan_3_wheeler.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/mods/acclub/peugeot_504.ini
- ### \steamdir\assettocorsa\extension\config\cars\mods\
+  - \assettocorsa\extension\config\cars\mods\
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/mods/caterham_academy.ini
