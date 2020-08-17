@@ -94,9 +94,9 @@ INPUT_DEBUG = 30
   - `AVG` (alias: `AVERAGE`): sum values and divide them by number of values;
   - `LEN` (alias: `LENGTH`): calculate square root of sum of squares (for example, for finding total G-force);
   - `X` (alias: `FIRST`): get first value from the series;
-  - `Y` (alias: `SECOND`): get first value from the series;
-  - `Z` (alias: `THIRD`): get first value from the series;
-  - `W` (alias: `FOURTH`): get first value from the series;
+  - `Y` (alias: `SECOND`): get second value from the series;
+  - `Z` (alias: `THIRD`): get third value from the series;
+  - `W` (alias: `FOURTH`): get fourth value from the series;
   - any number `N`: get Nth value.
 - `INPUT_MULT`: multiply value by X;
 - `INPUT_ADD`: add X to value;
