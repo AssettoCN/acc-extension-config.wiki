@@ -1,9 +1,9 @@
 Seems like it’s a good place to keep Shader Patch docs. Look on the right side, there is a list of all the posts already prepared. It’s not much at the moment, everything is still quite WIP.
 
-# For conditions use as reference:
+## For conditions use as reference:
  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/conditions.ini
 
-# For tracklights please use these examples as reference (they contain a lot of comments too):
+## For tracklights please use these examples as reference (they contain a lot of comments too):
  ## \extension\config\tracks\loaded\
   ### first example and x4fab's testing track:
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_brands_hatch.ini
@@ -14,7 +14,7 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_highlands.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/tor_poznanl.ini
  
-# For car configs please use these examples as reference (comments too, most complete: "ruf_yellowbird" and all "bmw_m3_e30"'s)
+## For car configs please use these examples as reference (comments too, most complete: "ruf_yellowbird" and all "bmw_m3_e30"'s)
  ## \assettocorsa\extension\config\cars\loaded\
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ruf_yellowbird.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30.ini
