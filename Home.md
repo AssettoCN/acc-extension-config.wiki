@@ -3,7 +3,7 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
 ### For conditions use as reference:
  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/conditions.ini
 
-### For tracklights please use these examples as reference (they contain a lot of comments too):
+### For track configs please use these examples as reference (they contain a lot of comments too):
  ### \extension\config\tracks\loaded\
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_brands_hatch.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_red_bull_ring.ini
