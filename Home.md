@@ -3,8 +3,8 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
 ### For conditions use as reference:
  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/conditions.ini
 
-### For track configs please use these examples as reference (they contain a lot of comments too):
-  - \extension\config\tracks\loaded\
+### For track configs please use these examples as reference:
+  - \extension\config\tracks\loaded\, comments inside
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_brands_hatch.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_red_bull_ring.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_nordschleife.ini
@@ -12,8 +12,9 @@ Seems like it’s a good place to keep Shader Patch docs. Look on the right side
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_highlands.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/tor_poznanl.ini
  
-### For car configs please use these examples as reference (comments too, most complete: "ruf_yellowbird" and all "bmw_m3_e30"'s)
+### For car configs please use these examples as reference
   - \assettocorsa\extension\config\cars\kunos\
+  - most complete: "ruf_yellowbird" and all "bmw_m3_e30"'s
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ruf_yellowbird.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30.ini
   - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30_drift.ini
