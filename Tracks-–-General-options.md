@@ -5,6 +5,7 @@ There are some general options for tracks, allowing to tweak some things of how 
 SUPPORTS_WIND = 1  ; set to 0 to disable all wind-based effects completely. might be good for interior tracks?
 RALLY_TRACK = 0    ; single rally car on a rally track would get differently acting headlights. patch would try to guess rally track based on tags, but you can change it here
 PITBOXES = 4       ; amount of pit boxes on a track, to fix if “ui_track.json” is messed up
+IGNORE_OTHER_CONFIGS = 0  ; set to 1 to ignore other configs that may be available in other places
 
 [LIGHTING]
 ENABLE_TREES_LIGHTING = 0        ; if all your trees are not very close to a track, you can improve performance a lot by disabling trees lighting completely
