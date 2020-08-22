@@ -14,6 +14,11 @@ BOUNCED_LIGHT_MULT = 1, 1, 1, 1  ; multiplier for bouncing light (set to 0 if tr
 LIT_MULT = 1                     ; multiplier for dynamic lights affecting the track
 SPECULAR_MULT = 1                ; multiplier for speculars
 CAR_LIGHTS_LIT_MULT = 1          ; multiplier for dynamic lights affecting cars on the track
+TERRAIN_SHADOWS_THRESHOLD = 0.0  ; ?
+
+[PARTICLES_FX]
+FIREWORKS_POS_... = 12.4, 100.5, 340.0   ; x,y,z position for fireworks
+FIREWORKS_POS_... = 16.4, 101.0, 341.0   ; x,y,z another second position for fireworks
 
 [SHADERS_FALLBACK]
 ; list of water materials using Stereo’s UV shader, for fallback if it’s missing (temporary)
@@ -37,6 +42,10 @@ IGNORE = meshnames?           ; disable wind for certain meshes
 DYNAMIC_FLAGS = AUTO          ; Valid values: NONE, AUTO, or regular mesh filter
 TREES_NORMALIZATION = 0.8, 1  ; Stretch trees normalization area so original 0.9 would become 0
 GRASS_NORMALIZATION = 0.8, 1  ; Stretch grass normalization area so original 0.9 would become 0
+RANDOMIZED_OFFSET_BASE = 4.0            ; ? 4.f
+RANDOMIZED_OFFSET_REL = 0.0             ; ? 0.5f
+RANDOMIZED_OFFSET_CHANGE_SPEED = 5.0    ; ? 5.f
+RANDOMIZED_OFFSET_CHANGE_MAX = 0.0      ; ? 0.8f
 
 ; not per track-cfg, but in "extension\config\track_adjustments.ini" :
 ; [AUDIO]
