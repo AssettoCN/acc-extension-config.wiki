@@ -1,5 +1,5 @@
 * PUDDLES_MATERIALS are the key part for physics for generating puddles.
-* By default, all materials will get 35% darker when wet, but SOAKING_MATERIALS will get 70% darker (it adds 35% of darkening).
+* By default, all materials will get 35% darker when wet, SOAKING_MATERIALS will get 70% darker (adds 35% darkening again).
 * SMOOTH_MATERIALS are the ones which wouldn’t get darker at all and would get rain drops on top of them, such as bits of glass, cars, smooth clean metals and so on. If something is mentioned in both SMOOTH_… and SOAKING_…, it’d get rain drops, but would still get 35% darker.
 * ROUGH_MATERIALS won’t get any reflections and wouldn’t even get noticeably shinier, just darker as they get wet. Pretty much a requirement for any grass surfaces, because otherwise procedural grass wouldn’t be able to get nice reflections to match and with Extra FX especially whole thing looks pretty broken.
 * LINES_MATERIALS allow to mark paint lines on track surface. It wouldn’t have any visual effect, but it would affect physics a bit later (if I understood Jackson Papageorge correctly, that paint gets much slippier when wet).
