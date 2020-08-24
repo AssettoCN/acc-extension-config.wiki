@@ -1,27 +1,27 @@
 ## General Information
 
 - [Troubleshooting](General-–-Troubleshooting)
-- [Screenshots name format](General-–-Screenshots-name-format)
-- [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
+- [Screenshots Name Format](General-–-Screenshots-name-format)
+- [Configs Format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 
 ## Car & Track configs
 
-- [Extra FX flags](General-–-Extra-FX-flags)
-- [Model replacements](General-–-Model-replacements)
-- [Shader replacements](General-–-Shader-replacements)
+- [Extra FX Flags](General-–-Extra-FX-flags)
+- [Model Replacements](General-–-Model-replacements)
+- [Shader Replacements](General-–-Shader-replacements)
 
 ## Car Physics
 
-- [Enabling extended physics](Cars-–-Enabling-extended-physics)
-- [Extra turbo options](Cars-–-Extra-turbo-options)
+- [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
+- [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [Aerodynamics](Cars-–-Aerodynamics)
 
-## CAR Configs
+## Car Configs
 
-- [General options](Cars-–-General-options)
-- [About guessed configs](Cars-–-About-guessed-configs)
-- [Tips and tricks](Cars-–-Tips-and-tricks)
+- [General Options](Cars-–-General-options)
+- [About Guessed Configs](Cars-–-About-guessed-configs)
+- [Tips and Tricks](Cars-–-Tips-and-tricks)
 
 ##### Instruments:
 
