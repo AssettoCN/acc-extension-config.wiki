@@ -28,6 +28,7 @@
 4. Click on the material/mesh name in Object Inspector so it copies to clipboard, then paste into the config file under the XXX_MATERIALS/MESHES you'd like.
 5. Save the config file, and you can see the in-game effect immediately.
 6. Repeat step 3 - 5 for other track objects. For personal use, work on however many you'd like. For sharing with public, please try to be as thorough as possible.
+7. Good examples can be ks_nordschleife, spa, and ks_highlands if you want some reference.
 
 Alternatively, you can use 3DSimED3, pros: full list of materials/meshes available; cons: needs license.
 
