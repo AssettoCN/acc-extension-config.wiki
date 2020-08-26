@@ -20,7 +20,7 @@
 * Bystanders can be defined as ROUGH_MATERIALS too, as sometimes it seems strange to see them getting reflective.
 * The amount of SMOOTH_MATERIALS defined wouldn’t really affect performance. You can define as many as possible, or just the ones you'd see when driving. The shaders are more complex, but if they’re not taking much screen space currently, it doesn’t really matter.
 
-**Tutorial for Making Configs** (credit to xxx)
+**Tutorial for Making Configs**
 
 1. Copy the example codes below to the end of the *.ini config file inside extension\config\tracks\loaded folder. If you are working on a track whose config file is not in GitHub repo, create an 'extension' folder inside content\tracks\your_track folder and an 'ext_config.ini' file inside of it.
 2. Load into the game, use F7 freer camera to navigate around the track. Windowed mode is recommended so that you can work on the config file at the same time.
