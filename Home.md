@@ -1,34 +1,30 @@
-Seems like it’s a good place to keep Shader Patch docs. Look on the right side, there is a list of all the posts already prepared. It’s not much at the moment, everything is still quite WIP.
+On the right-hand side you can see all the prepared documentation for some of the patch's features, most of it's still largely WIP but they work as pointers well enough. 
 
-### For conditions use as reference:
- - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/conditions.ini
+### For a list of all available `CONDITION`s
+ [conditions.ini](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/conditions.ini)
 
-### For track configs please use these examples as reference:
-  - \extension\config\tracks\loaded\, comments inside
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_brands_hatch.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_red_bull_ring.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_nordschleife.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/forliring.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_highlands.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/tor_poznanl.ini
+### Configs with comments to read through:
+  <sub>_These configs are auto-downloaded, you likely have a copy of them in `assettocorsa\extension\config\tracks\loaded`_ </sub>
+
+<p>These can act as a reference for implementing certain features, if their documentation doesn't make sense to you</p>
+
+  [Brands Hatch](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_brands_hatch.ini)
+
+  [Redbull Ring](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_red_bull_ring.ini)
+
+  [Nordschleife](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_nordschleife.ini)
+
+  [Highlands](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/ks_highlands.ini)
+
  
 ### For car configs please use these examples as reference
-  - \assettocorsa\extension\config\cars\kunos\
-  - most complete: "ruf_yellowbird" and all "bmw_m3_e30"'s
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ruf_yellowbird.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30_drift.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30_s1.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ferrari_458.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ferrari_f40.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ks_abbarth_595ss.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ks_lamborghini_gallardo_sl.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ks_lamborghini_aventador_sv.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ks_pagani_huayra_bc.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/mclaren_mp412c.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/mercedes_sls.ini
-  - \assettocorsa\extension\config\cars\mods\acclub\
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/mods/acclub/ft_morgan_3_wheeler.ini
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/mods/acclub/peugeot_504.ini
-  - \assettocorsa\extension\config\cars\mods\
-  - https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/mods/caterham_academy.ini
+  <sub>_These configs are auto-downloaded, you likely have a copy of them in `assettocorsa\extension\config\cars\loaded`_ </sub>
+  - The most complete ones are "ruf_yellowbird" and the "bmw_m3_e30"
+
+  [RUF Yellowbird](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ruf_yellowbird.ini)
+
+  [BMW M3 E30](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30.ini)
+
+  [Lamborghini Aventador SV](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ks_lamborghini_aventador_sv.ini)
+  
+  [Pagani Huayra BC](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ks_pagani_huayra_bc.ini)
