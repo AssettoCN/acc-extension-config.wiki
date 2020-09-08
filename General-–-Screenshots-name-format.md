@@ -6,6 +6,7 @@ Since v0.1.60, it’s now possible to change format of screenshot names. Here ar
 - `{LayoutID}`: layout ID;
 - `{Car}`: car name;
 - `{Track}`: track name;
+- `{PPFilter}`: PP filter name, or “unknown” if it’s disabled;
 - `{Year}`: year, like 2020;
 - `{Month}`: month with two digits (01…12);
 - `{Day}`: day with two digits (01…31);
