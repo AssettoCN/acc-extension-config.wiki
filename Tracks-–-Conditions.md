@@ -6,9 +6,9 @@ Some info on conditions (incomplete)
 
 - `SUN`: sun angle in degress (0 for sun in zenith, 90 for sun at the horizon).
 
-- `YEAR_PROGRESS`: year progress from 0 to 1;
+- `YEAR_PROGRESS`: year progress from 0 to 1.
 
-- `YEAR_DAY`: day of the year from 1 to 356 (29 of Febuary is skipped, so you can bind certain dates after it without having to worry about it);
+- `YEAR_DAY`: day of the year from 1 to 356 (29 of Febuary is skipped, so you can bind certain dates after it without having to worry about it).
 
   If you need to bind a certain day, use lut:
 
@@ -20,19 +20,19 @@ Some info on conditions (incomplete)
 
   **TODO:** Add a better alternative to map certain values.
 
-- `WEEK_DAY`: day of the week from 1 to 7;
+- `WEEK_DAY`: day of the week from 1 to 7.
 
-- `AMBIENT`: ambient-based brightness multiplier for lights  (**TODO:** check why is it here);
+- `AMBIENT`: ambient-based brightness multiplier for lights  (**TODO:** check why is it here).
 
-- `FOG`: fog intensity (**TODO:** check, might not work properly);
+- `FOG`: fog intensity (**TODO:** check, might not work properly).
 
-- `RAIN`: rain intensity;
+- `RAIN`: rain intensity.
 
 - `FLAG_TYPE`: 
 
-- `SPECTATORS`: percentage of spectators on a track, from 0 to 1;
+- `SPECTATORS`: percentage of spectators on a track, from 0 to 1.
 
-- `ONE`: always returns 1;
+- `ONE`: always returns 1.
 
 - `HOLIDAY`: type of current holiday for fireworks and other festive effects. 
 

@@ -189,3 +189,8 @@ Supported by:
 - `smLicensePlate_ps`.
 
 Variable sets the intensity of that bounced back light. An extra tip: there is this light maker app, it can help to quickly create a spot light at camera position directed forward, just increase the range and, possibly, intensity. Great for testing here.
+
+### Comparison images:
+
+- [Regular shadows vs `DOUBLE_FACE_SHADOW_BIASED = 1`](https://acstuff.ru/u/comparison/Uab);
+- [Regular tree shadows vs `SEMITRANSPARENT_SHADOWS = TEXTURE`](https://acstuff.ru/u/comparison/i27).

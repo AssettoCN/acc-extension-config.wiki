@@ -219,7 +219,8 @@ Here is an example of a group:
 
 ```ini
 [GRASS_FX_TEXTURE_GROUP_0]
-PIECE_0 = 1, 1 ; first piece stars with cell at (1; 1), coordinates skip first row, so it would be that piece with a single yellow flower
+; columns index start at 1, but rows index start at 0!
+PIECE_0 = 1, 1 ; first piece stars with cell at (1, 1), that piece with a single yellow flower
 
 PIECE_1 = 2, 1 ; second piece, takes a single cell as well
 

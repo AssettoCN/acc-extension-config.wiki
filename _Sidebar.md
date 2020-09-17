@@ -1,71 +1,71 @@
-## General information
+## General Information
 
 - [Troubleshooting](General-–-Troubleshooting)
-- [Screenshots name format](General-–-Screenshots-name-format)
-- [Configs format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
+- [Screenshots Name Format](General-–-Screenshots-name-format)
+- [Configs Format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 
-## Car & track configs
+## Car & Track configs
 
-- [Extra FX flags](General-–-Extra-FX-flags)
-- [Model replacements](General-–-Model-replacements)
-- [Shader replacements](General-–-Shader-replacements)
+- [Extra FX Flags](General-–-Extra-FX-flags)
+- [Model Replacements](General-–-Model-replacements)
+- [Shader Replacements](General-–-Shader-replacements)
 
-## Car physics
+## Car Physics
 
-- [Enabling extended physics](Cars-–-Enabling-extended-physics)
-- [Extra turbo options](Cars-–-Extra-turbo-options)
+- [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
+- [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [Aerodynamics](Cars-–-Aerodynamics)
 
-## Car configs
+## Car Configs
 
-- [General options](Cars-–-General-options)
-- [About guessed configs](Cars-–-About-guessed-configs)
-- [Tips and tricks](Cars-–-Tips-and-tricks)
+- [General Options](Cars-–-General-options)
+- [About Guessed Configs](Cars-–-About-guessed-configs)
+- [Tips and Tricks](Cars-–-Tips-and-tricks)
 
 ##### Instruments:
 
-- [General options](Cars-–-Instruments-options)
-- [Analog instruments](Cars-–-Analog-instruments)
+- [General Options](Cars-–-Instruments-options)
+- [Analog Instruments](Cars-–-Analog-instruments)
 - [Animations](Cars-–-Animations)
-- [Digital instruments](Cars-–-Digital-instruments)
-- [Emissive objects](Cars-–-Emissive-objects)
+- [Digital Instruments](Cars-–-Digital-instruments)
+- [Emissive Objects](Cars-–-Emissive-objects)
 - [Inputs](Cars-–-Instruments-inputs)
-- [Multichannel emissives](Cars-–-Multichannel-emissives)
-- [Vintage tachometers](Cars-–-Vintage-tachometers)
+- [Multichannel Emissives](Cars-–-Multichannel-emissives)
+- [Vintage Tachometers](Cars-–-Vintage-tachometers)
 
 ##### Miscellaneous:
 
 - [Audio](Cars-–-Audio-options)
 - [Brake Disc FX](Cars-–-Brake-Disc-FX)
-- [Deforming bonnets](Cars-–-Deforming-bonnets)
-- [Exhaust smoke](Cars-–-Exhaust-smoke)
+- [Deforming Bonnets](Cars-–-Deforming-bonnets)
+- [Exhaust Smoke](Cars-–-Exhaust-smoke)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
-- [Local cubemaps](Cars-–-Local-cubemaps)
-- [Meshes splitting](Cars-–-Meshes-splitting)
+- [Local Cubemaps](Cars-–-Local-cubemaps)
+- [Mesh Splitting](Cars-–-Meshes-splitting)
 - [Neck FX](Cars-–-Neck-FX)
-- [Node adjustments](Cars-–-Node-adjustments)
+- [Node Adjustments](Cars-–-Node-adjustments)
 - [Smart Mirror](Cars-–-Smart-Mirror)
 - [Sparks](Cars-–-Sparks)
-- [Visually adjustable wings](Cars-–-Visually-adjustable-wings)
-- [Wobbly bits](Cars-–-Wobbly-bits)
-- [Wobbly wipers](Cars-–-Wobbly-wipers)
+- [Visually Adjustable Wings](Cars-–-Visually-adjustable-wings)
+- [Wobbly Bits](Cars-–-Wobbly-bits)
+- [Wobbly Wipers](Cars-–-Wobbly-wipers)
 
-## Track configs
+## Track Configs
 
-- [General options](Tracks-–-General-options)
+- [General Options](Tracks-–-General-options)
 - [Audio](Tracks-–-Audio)
-- [Bounced light](Tracks-–-Bounced-light)
+- [Bounced Light](Tracks-–-Bounced-light)
 - [Conditions](Tracks-–-Conditions)
-- [Dirt on tyres](Tracks-–-Dirt-on-tyres)
+- [Dirt on Tyres](Tracks-–-Dirt-on-tyres)
 - [Displays](Tracks-–-Displays)
 - [Grass FX](Tracks-–-Grass-FX)
-- [Local cubemaps](Tracks-–-Local-cubemaps)
+- [Local Cubemaps](Tracks-–-Local-cubemaps)
+- [RainFX](Tracks-–-RainFX)
+## Post-processing Filters
 
-## Post-processing filters
-
-- [Extra options](Post-processing-–-Extra-options)
-- [More about color grading](Post-processing-–-More-about-color-grading)
+- [Extra Options](Post-processing-–-Extra-options)
+- [More About Color Grading](Post-processing-–-More-about-color-grading)
 
 ## Unrelated to Custom Shaders Patch
 

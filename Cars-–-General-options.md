@@ -11,6 +11,7 @@ LIGHT_DAMAGE_SPEED_MAX = 120   ; speed for lights to fully break
 IS_LOW_BEAM_AVAILABLE = 1      ; are low beams an option (by default, they’re available on street cars only)
 HEADLIGHTS_ARE_HEADLIGHTS = 1  ; are headlights what they are (some rare racing cars use headlights as a way to animate dashboard or things like that instead)
 STOP_LODS_ADJUSTMENT = 0       ; prevents patch from adjusting LODs even if user prefers LODs to work differently (like, forcing LOD B for other cars)
+IGNORE_OTHER_CONFIGS = 0       ; set to 1 to ignore other configs that may be available in other places
 
 [LIGHTING]
 ; parameters for fake shadow in the bottom half of the interior, for headlights of cars behind
