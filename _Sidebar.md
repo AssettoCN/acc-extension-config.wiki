@@ -54,6 +54,7 @@
 ## Track Configs
 
 - [General Options](Tracks-–-General-options)
+- [Animated Objects](Tracks-–-Animated-objects)
 - [Audio](Tracks-–-Audio)
 - [Bounced Light](Tracks-–-Bounced-light)
 - [Conditions](Tracks-–-Conditions)
@@ -63,6 +64,7 @@
 - [Lights](Tracks-–-Lights)
 - [Local Cubemaps](Tracks-–-Local-cubemaps)
 - [Rain FX](Tracks-–-RainFX)
+- [Smoothing Normals](Tracks-–-Smoothing-normals)
 
 ## Post-processing Filters
 

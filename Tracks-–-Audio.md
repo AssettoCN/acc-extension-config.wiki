@@ -25,9 +25,9 @@ ID = event/path      ; event path, as you can see it in GUIDs.txt
 REVERB_RESPONSE = 1  ; should event respond to reverb
 
 ; Positioning:
-POSITION = 0, 0, 0   ; X, Y and Z coordinates for an event 
-                     ; you can use debugging python app to check camera position:
-                     ; https://github.com/ac-custom-shaders-patch/acc-extension-apps/tree/master/apps/python/AccExtHelper
+POSITION = X, Y, Z   ; position of an audio source in space
+                     ; (you can use Object Inspector to quickly find out position,
+                     ; just click anywhere and copy coordinates)
 DIRECTION = 0, 0, 1  ; direction of audio event
 
 ; Volumes:
