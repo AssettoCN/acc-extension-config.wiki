@@ -1,12 +1,12 @@
 Usually all the things in AC use one global cubemap (like a 360° picture) shot around camera position for reflections. Because of that, if you have a glossy building, for example, when camera moves, reflections start to move too, often too much:
 
-<a href="https://gfycat.com/glassslowbarasingha"><img src="https://giant.gfycat.com/GlassSlowBarasingha.gif" width="400" ></a>
+<a href="https://gfycat.com/glassslowbarasingha"><img src="https://thumbs.gfycat.com/GlassSlowBarasingha-size_restricted.gif" width="400" ></a>
 
 *Notice how reflection changes even though the angle between look direction and building surface doesn’t change.*
 
 And this is how this glass looks with local cubemap:
 
-<a href="https://gfycat.com/CooperativeDelectableGrunion"><img src="https://giant.gfycat.com/CooperativeDelectableGrunion.gif" width="400" ></a>
+<a href="https://gfycat.com/CooperativeDelectableGrunion"><img src="https://thumbs.gfycat.com/CooperativeDelectableGrunion-size_restricted.gif" width="400" ></a>
 
 ### Syntax:
 
@@ -31,7 +31,7 @@ DEBUG_CLEAR = 0        ; disable sky and set to 1 to test refresh rate
 
 With dynamic cubemap and shown cars, you can make those mirrors more lively:
 
-[![Example](https://giant.gfycat.com/LateOfficialChihuahua.gif)](https://gfycat.com/lateofficialchihuahua)
+[![Example](https://thumbs.gfycat.com/LateOfficialChihuahua-size_restricted.gif)](https://gfycat.com/lateofficialchihuahua)
 
 But please be careful, that stuff is pretty expensive. If you have several mirrors on a track, you can use the single moving local cubemap to cover all of them:
 

@@ -2,7 +2,7 @@ Assetto Corsa uses YEBIS for post-processing, and although post-processing filte
 
 *Note: new post-processing selector app has a built-it editor, you can access it via context menu like so:*
 
-<a href="https://gfycat.com/MerryGrandGuineafowl"><img src="https://giant.gfycat.com/MerryGrandGuineafowl.gif" width="400" ></a>
+<a href="https://gfycat.com/MerryGrandGuineafowl"><img src="https://thumbs.gfycat.com/MerryGrandGuineafowl-size_restricted.gif" width="400" ></a>
 
 ### Adjust size of metering area for auto-exposure:
 

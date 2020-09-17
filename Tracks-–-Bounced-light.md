@@ -40,7 +40,7 @@ What are clip points? It’s an easy way to separate ceilings from everything el
 
 Imagine a plane at the height of 500 meters. Each clip point pulls it down in such a way that it would reach that point and then go back:
 
-<a href="https://gfycat.com/AgonizingHonoredGuanaco"><img src="https://giant.gfycat.com/AgonizingHonoredGuanaco.gif" width="400" ></a>
+<a href="https://gfycat.com/AgonizingHonoredGuanaco"><img src="https://thumbs.gfycat.com/AgonizingHonoredGuanaco-size_restricted.gif" width="400" ></a>
 
 *You can turn on that debug view in Extra FX Debug app, in Bounced Light options.*
 
@@ -91,7 +91,7 @@ CLIP_POINT_... = -452.52, -142.24, -1974.21 ; one before the bridge, to push pla
 
 And as soon as camera would move below that plane, its points would get applied to main clip plane, causing bounced light to change:
 
-<a href="https://gfycat.com/DisguisedAdvancedFlycatcher"><img src="https://giant.gfycat.com/DisguisedAdvancedFlycatcher.gif" width="400" ></a>
+<a href="https://gfycat.com/DisguisedAdvancedFlycatcher"><img src="https://thumbs.gfycat.com/DisguisedAdvancedFlycatcher-size_restricted.gif" width="400" ></a>
 
 This hack is far from ideal, but I believe in general it might work all right, for example, with camera bound to a car which would either move above or below the bridge. Also, that jump might be smoothed out later on.
 

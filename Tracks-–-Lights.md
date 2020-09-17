@@ -75,7 +75,9 @@ And, as usual, with `DIRECTION` you can set a custom value. However, this combin
 DIRECTION = NORMAL
 ```
 
-For example, imagine you have a bunch of flood lights, with a single mesh containing all of brightly glowing areas (which would just be flat squares). Using `DIRECTION = NORMAL` all lights generated from that mesh would automatically align with the direction each square is facing. This is how those flood lights on Brands Hatch are set.
+For example, imagine you have a bunch of flood lights, with a single mesh containing all of brightly glowing areas (which would just be flat squares). Using `DIRECTION = NORMAL` all lights generated from that mesh would automatically align with the direction each square is facing. This is how those flood lights on Brands Hatch are set:
+
+<a href="https://i.imgur.com/21aE7zP.jpg"><img src="https://i.imgur.com/21aE7zP.jpg" width="400" ></a>
 
 There are also a couple of parameters to tweak that alignment (and these are the default values):
 
@@ -186,6 +188,12 @@ UV_FILTER_1 = 0.8, 0.81, 0.1, 0.1
 
 First two values define coordinates of left top corner of an area, and second two are for the size of that area. Only vertices within that area will be taken into account.
 
+### Light Maker:
+
+There is a small app which can help you set individual lights called Light Maker. It was originally added to showcase [bounced light capabilities](https://youtu.be/R9gsC5vB1Eg?t=44), but it could be useful for setting up lights in general as well. You can copy resulting light to clipboard and paste it to the config, or copy a light from config and paste it to Light Maker (simply focus its window and press Ctrl+V).
+
+I’ll add a more advanced editor a bit later.
+
 ### About performance:
 
 Key thing about performance is that amount of lights is not an issue in itself, the main problem comes from how many pixels on a screen are affected by how many lights. 10 lights each affecting just a few percents of a screen area are better than a single light affecting whole screen. And by “affecting” I don’t mean only “lighting up” — think of [a box encoding a light source and aligned with world coordinates](https://www.shadertoy.com/view/WdjSRK). Any pixels within that box will be affected by the light. For that reason, please keep lights smaller, and especially avoid combining wide angles and long distances, those cause that box to grow fast.
@@ -199,8 +207,29 @@ A few other tips:
 
 ### About shadows:
 
-TODO.
+Shadows are only available for spot lights with an angle below 180°. If you have a light with an angle above 180°, you can get shadows by using `SHADOWS_SPOT` to override and set a smaller angle only for shadows, although it’s only applicable in rare cases where there would be no shadows outside of that `SHADOWS_SPOT`. Here is example of a such light:
+
+<a href="https://i.imgur.com/xIqgbwj.png"><img src="https://i.imgur.com/xIqgbwj.png" width="400" ></a>
+
+Another thing is that the higher spot light is, lower shadow quality would be:
+
+<a href="https://gfycat.com/excellentwarmheartedarawana"><img src="https://thumbs.gfycat.com/ExcellentWarmheartedArawana-size_restricted.gif" width="400" ></a>
+
+Dynamic shadows used in Custom Shaders Patch use exponential shadow maps approach for better filtering. This technique allows to get smooth shadows with only a single texture read, cheaply increase shadows resolution with MSAA and can handle lights with wide angles much better ([comparison with common PCF approach](https://youtu.be/zw67CyByt38?t=45)), but they do have some flaws as well, and main one is that light can leak for some distance. To counteract that, we can increase exponent factor, but it can lead to shadows losing their smoothness and to a generally nasty look:
+
+<a href="https://gfycat.com/HugePeskyEthiopianwolf"><img src="https://thumbs.gfycat.com/HugePeskyEthiopianwolf-size_restricted.gif" width="400" ></a>
+
+So, as usual, it’s all about compromises and finding that middle ground that would look acceptable.  
+
+Keep in mind that there are only 15 slots for high resolution shadows and 16 slots for low resolution ones, so it might be a good idea to set some lights with low resolution shadows to make sure there’ll be a free slot. If there would be way too many lights with shadows, only closest to camera ones would get shadows.
 
 ### About moving lights:
 
-TODO.
+You can get light to move with [animated objects](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Tracks-%E2%80%93-Animated-objects):
+
+```ini
+[LIGHT_...]
+RELATIVE_TO = name of a moving node
+```
+
+Please avoid enabling shadows for lights that are constantly in motion, otherwise it would lead to Custom Shaders Patch rebuilding their track shadows maps each frame, and that is a pretty costly operation. For regular lights, it’s only done once.

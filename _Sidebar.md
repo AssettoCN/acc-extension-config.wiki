@@ -5,7 +5,7 @@
 - [Configs Format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 
-## Car & Track configs
+## Car & Track Configs
 
 - [Extra FX Flags](General-–-Extra-FX-flags)
 - [Model Replacements](General-–-Model-replacements)
@@ -60,8 +60,10 @@
 - [Dirt on Tyres](Tracks-–-Dirt-on-tyres)
 - [Displays](Tracks-–-Displays)
 - [Grass FX](Tracks-–-Grass-FX)
+- [Lights](Tracks-–-Lights)
 - [Local Cubemaps](Tracks-–-Local-cubemaps)
 - [RainFX](Tracks-–-RainFX)
+
 ## Post-processing Filters
 
 - [Extra Options](Post-processing-–-Extra-options)

@@ -1,7 +1,7 @@
 New shader for brake discs, with anisotropic lighting, dynamic wear and new heating.
 
-<a href="https://gfycat.com/AdorableJampackedFantail"><img src="https://giant.gfycat.com/AdorableJampackedFantail.gif" height="400" ></a>
-<a href="https://gfycat.com/AdeptIdealisticIlladopsis"><img src="https://giant.gfycat.com/AdeptIdealisticIlladopsis.gif" height="400" ></a>
+<a href="https://gfycat.com/AdorableJampackedFantail"><img src="https://thumbs.gfycat.com/AdorableJampackedFantail-size_restricted.gif" height="400" ></a>
+<a href="https://gfycat.com/AdeptIdealisticIlladopsis"><img src="https://thumbs.gfycat.com/AdeptIdealisticIlladopsis-size_restricted.gif" height="400" ></a>
 
 *Never mind holes glowing too early, that is fixed now.*
 
