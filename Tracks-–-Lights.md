@@ -153,7 +153,7 @@ SHADOWS_EXP_FACTOR = 20
   - `FADE_SMOOTH`: distance for which light is fading (increase to make fading smoother);
 - Extra options:
   - `VOLUMETRIC_LIGHT`: set to 1 to enable volumetric light effect (careful though, it’s pretty expensive);
-  - `LONG_SPECULAR`: set to 1 to enable long speculars for wet look with Rain FX (requires SSLR);
+  - `LONG_SPECULAR`: set to 1 to enable long speculars for wet look with Rain FX (requires SSLR; please keep it mind it wouldn’t use dynamic shadow maps, so don’t use it for lights with shadows);
   - `SKIP_LIGHT_MAP`: set to 1 to stop light from contributing to bounced light of Extra FX;
   - `DISABLE_WITH_BOUNCED_LIGHT`: if you would have a light source meant to simulate light bounce, you can use this option to make sure it’s disabled when bounced light of Extra FX is active;
 - Shadows:
