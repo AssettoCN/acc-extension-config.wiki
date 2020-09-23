@@ -25,19 +25,24 @@ DIGIT_1 = 353, 47, 312, 455     ; X, Y, width and height of a second digit
 DIGIT_2 = 692, 47, 312, 455     ; X, Y, width and height of a third digit
                                 ; you can set as many digits as you need
 
-BASE_COLOR = '#ffffff', 0.5     ; base color (when it’s not flashing)
-FLASHING_COLOR = '#ffffff', 1   ; color for flashing
-FLASHING_PERIOD = 3.5           ; flashing period in seconds
-FLASHING_TIME = 1.2             ; for how long it would flash in seconds
-FLASHING_FREQUENCY = 6          ; flashing frequency in Hz
-FLASHING_ACTIVE_SHARE = 0.7     ; how much time during flashing it spends in active stage
-FLASHING_APPLY_MASK = 1         ; should mask be applied to flashing
+BASE_COLOR = '#ffffff', 0.5    ; base color (when it’s not flashing)
+FLASHING_COLOR = '#ffffff', 1  ; color for flashing
+FLASHING_APPLY_MASK = 1        ; should mask be applied to flashing
 
-ROLE_0 = DRIVER_NAME            ; first role
-ROLE_1 = POSITION               ; second role
-                                ; you can set as many roles as you need
+N24_FLASHING_PERIOD = 3.5        ; N24 flashing: period in seconds
+N24_FLASHING_TIME = 1.2          ; for how long it would flash in seconds
+N24_FLASHING_FREQUENCY = 6       ; flashing frequency in Hz
+N24_FLASHING_ACTIVE_SHARE = 0.7  ; how much time during flashing it spends in active stage
 
-ROLE_DURATION = 3               ; how much time in seconds each role lasts
+BLANCPAIN_FLASHING_PERIOD = 1       ; Blancpain flashing: period in seconds
+BLANCPAIN_FLASHING_DURATION = 0.2   ; for how long it shuts off, in seconds
+BLANCPAIN_FLASHING_RACE_CLASS = AM  ; race class (it would flash only for a leader in class)
+
+ROLE_0 = DRIVER_NAME  ; first role
+ROLE_1 = POSITION     ; second role
+                      ; you can set as many roles as you need
+
+ROLE_DURATION = 3     ; how much time in seconds each role lasts
 ```
 
 ### About LED masks and `MASKS_PACK`:
