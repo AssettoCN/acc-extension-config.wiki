@@ -1,3 +1,5 @@
+**Just to clarify: pack KN5s while they are in their original folders, do not move them anywhere.**
+
 If you need to protect your models from being edited or stolen, Custom Shaders Patch can encrypt them now. Encrypted models would only work with Assetto Corsa with Custom Shaders Patch installed, or, optionally, with Custom Showroom of Content Manager. In original Assetto Corsa models will look like this:
 
 ![Example of failed decryption](https://i.imgur.com/iOrMALP.jpg)
