@@ -31,6 +31,7 @@
 - [Digital Instruments](Cars-–-Digital-instruments)
 - [Emissive Objects](Cars-–-Emissive-objects)
 - [Inputs](Cars-–-Instruments-inputs)
+- [LED panels](Cars-–-LED-panels)
 - [Multichannel Emissives](Cars-–-Multichannel-emissives)
 - [Vintage Tachometers](Cars-–-Vintage-tachometers)
 

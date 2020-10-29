@@ -114,6 +114,7 @@ Double sided mode will affect performance negatively by increasing surface to sh
 #### Depth modes (`DEPTH_MODE = …`):
 
 - `NORMAL`: normal distance-to-camera-based occlusion mode;
+- `NORMAL_FORCED`: *(TODO: write me)*;
 - `OFF`: mesh can’t be occluded or wouldn’t occlude anything, if it’s rendered last, it would show on top, if it’s rendered first, everything would be drawn over it;
 - `NOWRITE`: mesh can be occluded by others, but it itself wouldn’t occlude anything;
 - `LESSEQUAL`: mesh can occlude other meshes if they’re in exactly the same spot (replacing regular `<` in “new distance to camera < old distance to camera” by `≤`);

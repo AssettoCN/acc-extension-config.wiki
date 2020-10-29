@@ -232,6 +232,11 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `OIL_TEMPERATURE`: estimated oil temperature;
 - `EXHAUST_TEMPERATURE`: estimated exhaust temperature;
 
+##### Wipers:
+
+- `WIPERS_MODE`: 0 when wipers are off, otherwise, their current mode;
+- `WIPERS_PROGRESS`: progress of wipers animation;
+
 ##### Some extras for rare cases (maybe for some monitor?):
 
 - `DRIFT_VALID` (flag): is current drifting valid (for example, not offroad)?
@@ -262,6 +267,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `FUEL_ESTIMATE_LAPS_TOTAL`: estimate distance in laps, from total average consumption;
 
 #### Racing things:
+
 - `POSITION`: position in the race, starting from 1;
 - `LAP_TIME`: current lap time in seconds, default format for this and other times is “LAP_TIME”;
 - `BEST_LAP_TIME`: best lap time in seconds;

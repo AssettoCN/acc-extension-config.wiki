@@ -29,14 +29,14 @@ BASE_COLOR = '#ffffff', 0.5    ; base color (when it’s not flashing)
 FLASHING_COLOR = '#ffffff', 1  ; color for flashing
 FLASHING_APPLY_MASK = 1        ; should mask be applied to flashing
 
+BLANCPAIN_FLASHING_PERIOD = 1       ; Blancpain flashing: period in seconds
+BLANCPAIN_FLASHING_DURATION = 0.2   ; for how long it shuts off, in seconds
+BLANCPAIN_FLASHING_RACE_CLASS = AM  ; race class (it would flash only for a leader in class)
+
 N24_FLASHING_PERIOD = 3.5        ; N24 flashing: period in seconds
 N24_FLASHING_TIME = 1.2          ; for how long it would flash in seconds
 N24_FLASHING_FREQUENCY = 6       ; flashing frequency in Hz
 N24_FLASHING_ACTIVE_SHARE = 0.7  ; how much time during flashing it spends in active stage
-
-BLANCPAIN_FLASHING_PERIOD = 1       ; Blancpain flashing: period in seconds
-BLANCPAIN_FLASHING_DURATION = 0.2   ; for how long it shuts off, in seconds
-BLANCPAIN_FLASHING_RACE_CLASS = AM  ; race class (it would flash only for a leader in class)
 
 ROLE_0 = DRIVER_NAME  ; first role
 ROLE_1 = POSITION     ; second role
