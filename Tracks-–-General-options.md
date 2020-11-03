@@ -49,6 +49,6 @@ RANDOMIZED_OFFSET_CHANGE_MAX = 0.0      ; ? 0.8f
 
 ; not per track-cfg, but in "extension\config\track_adjustments.ini" :
 ; [AUDIO]
-; DISPLAY_DUMMIES = 0           ; 1 to show position of audio objects
+; DISPLAY_DUMMIES = 0           ; 1 to show position of audio objects created by config with [EVENT_...]
 ; VOLUME = 1.0                  ; 0..1 for patch-sounds like rain and such
 ```
