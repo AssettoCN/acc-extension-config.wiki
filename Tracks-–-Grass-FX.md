@@ -13,6 +13,7 @@ OCCLUDING_MATERIALS =        ; list of occluding materials: for example, road me
 OCCLUDING_MESHES =           ; same for meshes
 OCCLUDING_MATERIALS_ALPHA =  ; list of smoothly occluding materials: imagine a piece of grass and a piece of sand on top, smoothly blending out showing grass, add sand material here for transition to work nicely
 ORIGINAL_GRASS_MATERIALS =   ; list original grass materials to hide them if Grass FX is active
+; NOTE: if you want to kepp original 3dgrass using ksGrass shader, then use thei line above with NO NAME after the "=" !!!
 ```
 
 By default, grass would only spawn if surface color is right. It expects green-ish color, not too bright, not too dark. If needed, you can readjust it. Raise thresholds to make grass more patchy and uneven, lower thresholds for grass of all sorts of colors.
