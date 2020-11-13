@@ -19,30 +19,30 @@ That’s where it all started: Stereo had an idea to add new `ksPerPixelMultiMap
 
 # Part 3, new `emChannelsMode` parameter for that shader:
 
-This new parameter is the main part of the whole multi-channel emissie thing. Now, shader `ksPerPixelMultiMap_emissive` (and others) got additional `ksEmissive1`, `ksEmissive2` and `ksEmissive3`. They won’t change anything by default, but set `emChannelsMode` to 1 and then:
+This new parameter is the main part of the whole multi-channel emissive thing. Now, shader `ksPerPixelMultiMap_emissive` (and others) has got additional `ksEmissive1`, `ksEmissive2` and `ksEmissive3` channels now. They won’t change anything by default, but set `emChannelsMode` to 1 and then:
 
 - Red channel of `txEmissive` will be used as mask for `ksEmissive`;
 - Green channel will be used as mask for `ksEmissive1`;
 - Blue channel will be used as mask for `ksEmissive2`;
 - Alpha channel will be used as mask for `ksEmissive3`.
 
-So if you’re working on, let’s say, a new car, instead of separating the mesh in pieces, just draw a custom `txEmissive` and make a mask brake lights in red channel, rear lights in green, reverse in blue and turning lights in alpha, and that’s it! And you can also, of course, make it blurry or something like that, to add some nice falloff towards boundaries.
+So if you’re working on let’s say a new car, instead of separating the mesh in pieces, you now can just draw a custom `txEmissive` and make a mask brake lights in red channel, rear lights in green, reverse in blue and turning lights in alpha, and that’s it! And you can also, of course, make it blurry or something like that, to add some nice falloff towards boundaries.
 
 ### How to use it:
 
 There are two general ways to use it. 
 
-- If you’re making new car and creating new `txEmissive` to it, easiest way might be to just install those new shaders for ksEditor and even vanilla AC as well. You can get them [here](https://github.com/ac-custom-shaders-patch/sdk-shaders) (look at `N releases` link at the top to download);
+- If you’re making new car and creating new `txEmissive` to it, easiest way might be to just install those new shaders for ksEditor and even vanilla AC as well. You can get them [here](https://github.com/ac-custom-shaders-patch/sdk-shaders) (look at `X releases` link at the top to download);
 - Or, you can use config to define areas procedurally. No need for extra textures, and including `common/custom_emissive.ini` template can make it much easier to work with. But I think if you’re making a new car, creating a small `txEmissive` texture could be easier, more flexible and, possibly, produce better results.
 
 ### Mirroring:
 
 Left and right turning signals should be independant, how to fit all that in four channels? Well, those meshes are usually symmetrical, so what we can do here, we can highlight both turning lights on texture in alpha-channel (for `ksEmissive3`) and then enable a special parameter `emMirrorChannel3As4`, setting it to 1. Then, shader will use `ksEmissive4` instead of `ksEmissive3` for those pieces of mesh which are located on the right side of a car.
 
-Another thing to consider here though: it might have a problem locating that right side of a car. It would use relative mesh coordinates, so if your mesh is aligned nicely, with X axis pointing as it should, and pivot being in the middle, it’ll work with no problems. Otherwise, you’ll have to adjust mirring parameters. There are two of them:
+Another thing to consider here though: it might have a problem locating that right side of a car. It would use relative mesh coordinates, so if your mesh is aligned nicely, with X axis pointing as it should, and pivot being in the middle, it’ll work with no problems. Otherwise, you’ll have to adjust mirroring parameters. There are two of them:
 
-- `emMirrorDir`: direction to which mirroring should occur. Set to `(1, 0, 0)` for default right-left mirroring. But, again, that direction is relative to mesh orientation (first value is for X, second for Y and third for Z);
-- `emMirrorOffset`: offset for mirroring. For example, that piece of dashboard with left and right turning lights might need a value like 0.5 here, so mirroring plane would go in-between the indicators.
+- `emMirrorDir`: direction to which mirroring should occur. Set to `(1, 0, 0)` for default right-left mirroring. But again, that direction is relative to mesh orientation (first value is for X, second for Y and third for Z);
+- `emMirrorOffset`: offset for mirroring. For example, that piece of dashboard with left/right turning lights might need a value like 0.5 here, so mirroring plane would go in-between the indicators.
 
 ### Other parameters:
 
@@ -51,7 +51,7 @@ Another thing to consider here though: it might have a problem locating that rig
 
 ### How to use those channels in config:
 
-For tracks, as you might imagine, it’s as straightforward as it can be. Just use a different variable name if your `MATERIAL_ADJUSTMENT` section:
+For tracks, as you might imagine, it’s as straightforward as it can be. Just use a different variable name in your `MATERIAL_ADJUSTMENT` section:
 
 ```ini
 [MATERIAL_ADJUSTMENT_...]
@@ -346,7 +346,7 @@ AreasSubtractive = 1
 @ = CustomEmissive_AreaMask, Center = "0.361, 0.117", Size = 0.23, CornerRadius = 1, Exponent = 0.3
 ```
 
-Depths I’m willing to go to to avoid opening image editor and draw a simple texture… 😅
+Depths I’m willing to goto to avoid opening an image editor and draw a simple texture… 😅
 
 # Part 5, `custom_emissive.ini` for behaviour:
 
@@ -504,4 +504,4 @@ There was a problem with some indicators on texture which are not being used (so
 
 ### Conclusion:
 
-If you read all the way through here, I’m surprised and impressed, and if not, I completely understand. Considering how bad I am at writing things in English (writing this took me at least four hours), I hope at least third of it made any sense… If you would have any suggestions on how to rewrite it to make it easier to understand, please let me know.
+If you read all the way through here, I’m surprised and impressed, and if not, I completely understand. Considering how bad I am at writing things in English (writing this took me at least four hours), I hope at least 1/3 of it made any sense… If you have any suggestions on how to rewrite it to make it easier to understand, please let me know.
