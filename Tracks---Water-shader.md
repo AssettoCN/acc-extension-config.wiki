@@ -3,6 +3,7 @@
 
 [Material_Water]
 Materials = your_water_material
+; Meshes = your_pool_mesh         ; also working as usual
 Type = pond   ; or sea or pool or river (4 options) or water, you can see in code below ;)
 
 ; optional (defaults after "="):
