@@ -5,7 +5,7 @@
 Materials = your_water_material
 Type = pond   ; or sea or pool or river (4 options) or water, you can see in code below ;)
 
-; optional:
+; optional (defaults after "="):
 UseNormalMapTwice = 0           ; use txNormal as secondary normal map
 UseAlphaFromDiffuse = 0         ; use alpha-channel from txDiffuse for blending
 UseAlphaFromNormal = 0          ; use alpha-channel from txNormal for blending
