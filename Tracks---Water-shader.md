@@ -2,8 +2,9 @@
 [INCLUDE: common/materials_track.ini]
 
 [Material_Water]
-Materials=water
-Type=pond ; sea or pool or river (4 options) or water, you can see in code below ;)
+Materials = your_water_material
+Type = pond   ; or sea or pool or river (4 options) or water, you can see in code below ;)
+
 ; optional:
 UseNormalMapTwice = 0           ; use txNormal as secondary normal map
 UseAlphaFromDiffuse = 0         ; use alpha-channel from txDiffuse for blending
