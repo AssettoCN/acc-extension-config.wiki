@@ -194,4 +194,4 @@ Variable sets the intensity of that bounced back light. An extra tip: there is t
 ### Comparison images:
 
 - [Regular shadows vs `DOUBLE_FACE_SHADOW_BIASED = 1`](https://acstuff.ru/u/comparison/Uab);
-- [Regular tree shadows vs `SEMITRANSPARENT_SHADOWS = TEXTURE`](https://acstuff.ru/u/comparison/i27).
+- [Regular tree shadows vs `SEMITRANSPARENT_SHADOWS = 1`](https://acstuff.ru/u/comparison/i27).
