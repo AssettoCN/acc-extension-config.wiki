@@ -200,7 +200,7 @@ HELP=HELP_LF_DAMPER_BUMP
 
 ---
 
-### Bump stop/rubber lookup tables for cars using DWB2 suspension
+### Bump stop/rubber lookup tables for cars using DWB2 suspension (added circa v1.73)
 
 Note: For heave elements, extra functionality is added. You can use the old packer rate as a 3rd spring and the new bumpstop rate as a bump rubber, both with associated gaps. The gaps for each are at the ground (i.e. when the car is at static deflection). Packer range is used as the bumpstop gap for the corner springs, and it works the same as in vanilla AC.
 
