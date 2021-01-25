@@ -31,7 +31,7 @@ USE_DWB2=1
 
 [FRONT]
 MOTION_RATIO=motion_ratio_f.lut    ;motion ratio lookup table (deflection from zero-point|motion ratio)
-BUMP_STOP_LUT=bsf.lut    ;deflection|force - setup adjustments to come
+BUMP_STOP_LUT=bsf.lut    ;deflection|force - setup adjustments to come - *note:* legacy implementation. See further down the page for the current implementation.
 
 [HEAVE_FRONT]
 MOTION_RATIO=motion_ratio_hf.lut
