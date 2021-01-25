@@ -16,6 +16,7 @@
 - [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [Aerodynamics](Cars-–-Aerodynamics)
+- [Suspension](Cars-–-Suspension)
 
 ## Car Configs
 
