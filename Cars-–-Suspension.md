@@ -239,7 +239,7 @@ DEFAULT=1
 STACK=3
 
 [FRONT_0] ;can have as many as needed
-LUT=filename.lut
+LUT=filename.lut ; deflection in meters|force in newtons
 [FRONT_1]
 LUT=filename.lut
 
