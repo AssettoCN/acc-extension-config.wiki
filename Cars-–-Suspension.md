@@ -199,3 +199,130 @@ HELP=HELP_LF_DAMPER_BUMP
 ```
 
 ---
+
+### Bump stop/rubber lookup tables for cars using DWB2 suspension
+
+Note: For heave elements, extra functionality is added. You can use the old packer rate as a 3rd spring and the new bumpstop rate as a bump rubber, both with associated gaps. The gaps for each are at the ground (i.e. when the car is at static deflection). Packer range is used as the bumpstop gap for the corner springs, and it works the same as in vanilla AC.
+
+Further note: Old implementation of bumpstop lookup tables still works.
+
+Example implementation:
+
+*suspensions.ini*
+```
+[HEAVE_FRONT]
+BUMPSTOP_GAP=0.1 ; gap in meters to bumpstop under static loading
+
+[HEAVE_REAR]
+BUMPSTOP_GAP=0.1 ; gap in meters to bumpstop under static loading
+```
+
+*bumpstops.ini* Note: New File
+```
+[HEADER]
+ENABLE=1
+
+[FRONT]
+DEFAULT=0 ; default index/choice of bump rubber
+STACK=1 ; number of rubbers stacked
+
+[REAR]
+DEFAULT=0
+STACK=2
+
+[FRONT_HEAVE]
+DEFAULT=0
+STACK=2
+
+[REAR_HEAVE]
+DEFAULT=1
+STACK=3
+
+[FRONT_0] ;can have as many as needed
+LUT=filename.lut
+[FRONT_1]
+LUT=filename.lut
+
+[REAR_0]
+LUT=filename.lut
+[REAR_1]
+LUT=filename.lut
+
+[FRONT_HEAVE_0]
+LUT=filename.lut
+[FRONT_HEAVE_1]
+LUT=filename.lut
+
+[REAR_HEAVE_0]
+LUT=filename.lut
+[REAR_HEAVE_1]
+LUT=filename.lut
+```
+
+*setup.ini*
+
+```
+[BUMPSTOP_HF] ; HF, HR
+SHOW_CLICKS=0
+TAB=SUSPENSION HEAVE
+NAME=Bump Rubber F
+LUT=bs_setup.lut ; can use this to assign names to each rubber. Format: Name|index
+POS_X=1
+POS_Y=0
+HELP=HELP_HR_WHEELRATE
+
+[BUMPSTOP_GAP_HF] ; HF, HR
+SHOW_CLICKS=0
+TAB=SUSPENSION HEAVE
+NAME=Bump Rubber Gap
+MIN=0
+MAX=100
+STEP=1
+POS_X=1
+POS_Y=1
+HELP=HELP_HF_TRAVEL_RANGE
+
+[BUMPSTOP_NUM_HF] ; HF, HR
+SHOW_CLICKS=0
+TAB=SUSPENSION HEAVE
+NAME=Bump Rubber Stack
+MIN=1
+MAX=3
+STEP=1
+POS_X=0.5
+POS_Y=2
+HELP=Null
+
+[BUMPSTOP_LF] ; LF, RF, LR, RR
+SHOW_CLICKS=0
+TAB=SUSPENSION ADV.
+NAME=Bump Rubber LF
+LUT=bs_setup.lut
+POS_X=0
+POS_Y=0
+HELP=HELP_LF_BUMP_STOP_RATE
+
+[BUMPSTOP_NUM_LF] ; LF, RF, LR, RR
+SHOW_CLICKS=0
+TAB=SUSPENSION ADV.
+NAME=Rubber Stack LF
+MIN=1
+MAX=3
+STEP=1
+POS_X=0
+POS_Y=1
+HELP=Null
+
+[PACKER_RANGE_LF] ; LF, RF, LR, RR - same as in vanilla
+SHOW_CLICKS=0
+TAB=SUSPENSION ADV.
+NAME=Bump Rubber Gap LF
+MIN=0
+MAX=50
+STEP=1
+POS_X=0
+POS_Y=2
+HELP=HELP_LF_TRAVEL_RANGE
+```
+
+---
