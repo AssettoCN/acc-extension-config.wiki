@@ -2,7 +2,7 @@
 
 *suspensions.ini*
 
-```
+```ini
 [_EXTENSION]
 TORQUE_MODE_EX=0 ; options: 0, 1, 2 --- 0 is default, 1 is broken, 2 recommended
 ```
@@ -13,7 +13,7 @@ TORQUE_MODE_EX=0 ; options: 0, 1, 2 --- 0 is default, 1 is broken, 2 recommended
 
 *suspensions.ini*
 
-```
+```ini
 [_EXTENSION]
 FIX_PROGRESSIVE_RATE=1
 ```
@@ -25,7 +25,7 @@ Example implementation:
 
 *suspensions.ini*
 
-```
+```ini
 [_EXTENSION]
 USE_DWB2=1
 
@@ -53,7 +53,7 @@ Example implementation:
 note: *suspensions.ini* format does not change.
 *setup.ini*
 
-```
+```ini
 [SPRING_LF] ; LF, RF, RR, LR - replaces old SPRING_RATE_LF entry
 SHOW_CLICKS=0
 TAB=SUSPENSIONS
@@ -76,7 +76,7 @@ Example implementation:
 
 *suspensions.ini*
 
-```
+```ini
 [ARB]
 EXTEND=1 ; required to enable extended ARBs
 FRONT_MOTION_RATIO=1.0
@@ -89,7 +89,7 @@ REAR=10000 ; Rear anti-roll bar stifness in N/m
 
 *setup.ini*
 
-```
+```ini
 [ARB_F] ; F, R - replaces old vanilla AC entry
 SHOW_CLICKS=0
 TAB=SUSPENSIONS
@@ -108,7 +108,7 @@ Example implementation:
 
 *setup.ini*
 
-```
+```ini
 [STEERING_RATIO]
 SHOW_CLICKS=0
 TAB=SUSPENSIONS ; desired tab
@@ -127,7 +127,7 @@ Example implementation:
 
 *setup.ini*
 
-```
+```ini
 [FRONT_GEOMETRY]
 SHOW_CLICKS=0
 TAB=SUSPENSIONS
@@ -160,14 +160,14 @@ Example implementation:
 
 *suspensions.ini*
 
-```
+```ini
 [_EXTENSION]
 DAMPER_LUTS=1    ; currently required
 ```
 
 *dampers.ini* Note: New File
 
-```
+```ini
 [HEADER]
 ENABLE=1 ; 0 to disable
 
@@ -184,7 +184,7 @@ REBOUND_FAST_0=damp_reb_fastf_0.lut
 
 *setup.ini*
 
-```
+```ini
 [DAMPER_BUMP_LF]    ; the names are the same as Kunos entries except DAMP has been replaced by DAMPER
 SHOW_CLICKS=2
 TAB=DAMPERS
@@ -209,7 +209,7 @@ Further note: Old implementation of bumpstop lookup tables still works.
 Example implementation:
 
 *suspensions.ini*
-```
+```ini
 [HEAVE_FRONT]
 BUMPSTOP_GAP=0.1 ; gap in meters to bumpstop under static loading
 
@@ -218,7 +218,7 @@ BUMPSTOP_GAP=0.1 ; gap in meters to bumpstop under static loading
 ```
 
 *bumpstops.ini* Note: New File
-```
+```ini
 [HEADER]
 ENABLE=1
 
@@ -261,7 +261,7 @@ LUT=filename.lut
 
 *setup.ini*
 
-```
+```ini
 [BUMPSTOP_HF] ; HF, HR
 SHOW_CLICKS=0
 TAB=SUSPENSION HEAVE
