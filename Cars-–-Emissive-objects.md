@@ -71,6 +71,8 @@ Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGH
 - `FALLBACK_LOWBEAM_COLOR = 5, 5, 5`: and this one is after `FALLBACK_HEADLIGHTS_COLOR`, but before `FALLBACK_HEADLIGHTS_COLOR`;
 - `FALLBACK_BRAKES_COLOR = 15, 0, 0`: emissive color used if condition is not met and brake lights are active, works before `FALLBACK_HEADLIGHTS_COLOR`;
 - `FALLBACK_BRAKES_COLOR_HIGHER = 1`: with this parameter set to 1, `FALLBACK_BRAKES_COLOR` will be used before main `COLOR`.
+- `FALLBACK_BASE_COLOR= 0, 0, 0 `: emissive color used when headlights are off, 0 by default
+- `FALLBACK_IDLE_COLOR= 0, 0, 0 `: emissive color used engine is in idle, 0 by default
 
 With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a single mesh to act as turning signal, brakes light and parking (rear) light. Or, with `FALLBACK_BRAKES_COLOR` and `FALLBACK_BRAKES_COLOR_HIGHER`, you can set a mesh to act as reverse light, but once brake pedal is pressed, reverse light would turn red.
 
