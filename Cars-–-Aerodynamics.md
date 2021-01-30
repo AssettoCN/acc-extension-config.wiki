@@ -1,7 +1,7 @@
 ### New `HEADLIGHTS` input for aero controller
 Example:
 
-```
+```ini
 [DYNAMIC_CONTROLLER_0]
 WING=1
 COMBINATOR=ADD ; or MULT, same as any other controller
@@ -19,7 +19,7 @@ Example implementation:
 
 _aero.ini_
 - **note: at least one [WING] element is still required for AC to load**
-```
+```ini
 [MAP_0]
 NAME = name    
 MAP_CL_RH = filename.2Dlut    ;cl*area versus meters (ride heights at each axle)    
@@ -66,7 +66,7 @@ Example implementation:
 
 _aero.ini_
 
-```
+```ini
 [FAN_0]    
 NAME=Name    
 MAP_FORCE_RH=filename.2Dlut          ; meters (ride heights at each axle) vs. force produced    
@@ -85,7 +85,7 @@ Example implementation:
 
 _setup.ini_
 
-```
+```ini
 [AEROMAP]
 SHOW_CLICKS=0
 TAB=AERO
