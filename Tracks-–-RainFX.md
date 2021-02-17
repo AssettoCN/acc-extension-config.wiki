@@ -30,7 +30,6 @@
 6. Repeat step 3 - 5 for other track objects. For personal use, work on however many you'd like. For sharing with public, please try to be as thorough as possible.
 7. Good examples can be ks_nordschleife, spa, and ks_highlands if you want some reference.
 
-Alternatively, you can use 3DSimED3, pros: full list of materials/meshes available; cons: needs license.
 
 ```ini
 [RAIN_FX]
