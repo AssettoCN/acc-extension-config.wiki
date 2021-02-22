@@ -48,3 +48,18 @@ STREAM_POINT_... = -1232.69, 38.48, -1411.69                ; x,y,z
 
 ; RELIEF_MATERIALS = '{ dynamic:no & !Bx? }'  ; broken atm
 ```
+**For bridges/tunnels**
+- you can define areas where rain should not fall
+```ini
+[TRACK_OCCLUDER_BOX_0]
+DESCRIPTION=upper plane of a box, underneath no rain
+POINT_0=726.001, 15.7748, 586.403
+POINT_1=730.039, 15.7748, 600.85
+POINT_2=723.472, 15.7748, 602.709
+POINT_3=719.433, 15.7748, 588.262
+
+[TRACK_OCCLUDER_WALL_0]
+DESCRIPTION=for a wall only 2 points needed
+POINT_0=678.85, 11.4539, 574.043
+POINT_1=734.493, 11.4539, 759.929
+```
