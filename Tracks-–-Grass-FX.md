@@ -12,6 +12,7 @@ GRASS_MESHES =               ; same for meshes
 OCCLUDING_MATERIALS =        ; list of occluding materials: for example, road mesh covering grass mesh, adding road material here would stop grass from showing through the road
 OCCLUDING_MESHES =           ; same for meshes
 OCCLUDING_MATERIALS_ALPHA =  ; list of smoothly occluding materials: imagine a piece of grass and a piece of sand on top, smoothly blending out showing grass, add sand material here for transition to work nicely
+OCCLUDING_MESHES ALPHA =     ; same for meshes
 ORIGINAL_GRASS_MATERIALS =   ; list original grass materials to hide them if Grass FX is active
 ; NOTE: if you want to keep original 3dgrass (using ksGrass shader), then use an 
 ; EMPTY line above with NO NAME after the "=" !!!
