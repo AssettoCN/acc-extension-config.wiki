@@ -12,7 +12,7 @@ Encryption works for both cars and tracks. Please read these lists carefully, th
 - By default, your cars won’t work in Custom Showroom.
   - If you want for them to work, let me know and I’ll add a support for your encryption to the next Content Manager update.
   - Please keep it mind it might make it easier to steal your models.
-- Anybody could still get original model with textures using tools like Ninja Ripper.
+- Anybody could still get original model with textures using certain tools to intercept data from GPU.
 - I’m not an expert by any means, there are most likely some major mistakes I made that make it easy to decrypt things.
 - Make sure your car or track folder doesn’t have upper case characters.
 - Whole thing won’t work if you have several meshes named the same.
