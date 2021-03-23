@@ -65,7 +65,7 @@ To generate lights from meshes, list either their names or materials. All meshes
 ```ini
 [LIGHT_SERIES_...]
 MESHES = lamppost?, glowing_window?
-MATERIALS = glowing_material?  ; or, you could use “MESHES = material:glowing_material?”
+MATERIALS = glowing_material?  ; or, you could use "MESHES = material:glowing_material?"
 OFFSET = X, Y, Z  ; optional offset in meters
 ```
 
@@ -196,7 +196,7 @@ I’ll add a more advanced editor a bit later.
 
 ### About performance:
 
-Key thing about performance is that amount of lights is not an issue in itself, the main problem comes from how many pixels on a screen are affected by how many lights. 10 lights each affecting just a few percents of a screen area are better than a single light affecting whole screen. And by “affecting” I don’t mean only “lighting up” — think of [a box encoding a light source and aligned with world coordinates](https://www.shadertoy.com/view/WdjSRK). Any pixels within that box will be affected by the light. For that reason, please keep lights smaller, and especially avoid combining wide angles and long distances, those cause that box to grow fast.
+Key thing about performance is that amount of lights is not an issue in itself, the main problem comes from how many pixels on a screen are affected by how many lights. 10 lights each affecting just a few percents of a screen area are better than a single light affecting whole screen. And by "affecting" I don’t mean only "lighting up" — think of [a box encoding a light source and aligned with world coordinates](https://www.shadertoy.com/view/WdjSRK). Any pixels within that box will be affected by the light. For that reason, please keep lights smaller, and especially avoid combining wide angles and long distances, those cause that box to grow fast.
 
 A few other tips:
 
