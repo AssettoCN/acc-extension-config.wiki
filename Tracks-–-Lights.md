@@ -233,3 +233,16 @@ RELATIVE_TO = name of a moving node
 ```
 
 Please avoid enabling shadows for lights that are constantly in motion, otherwise it would lead to Custom Shaders Patch rebuilding their track shadows maps each frame, and that is a pretty costly operation. For regular lights, it’s only done once.
+
+### Night Light-pollution:
+
+You can raise the overall ambient base brightness at night around some given radius by a defined density. Only one such section per track config is supported atm.
+
+```ini
+[LIGHT_POLLUTION]
+RELATIVE_POSITION=0,0,0   ; all values in KM except density/color of course
+RADIUS_KM=0.5
+DENSITY=0.35              ; percent/100
+COLOR=0.95,0.8,0.7        ; r,g,b
+CONDITION=NIGHT_SMOOTH
+```
