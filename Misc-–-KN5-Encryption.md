@@ -8,7 +8,7 @@ Encryption works for both cars and tracks. Please read these lists carefully, th
 
 # What are the limitations?
 
-- **Do not encrypt Kunos or someone else’s content without permission, or your encrypted files would either break or get decrypted.**
+- 👉 **Do not encrypt Kunos or someone else’s content without permission, or your encrypted files would either break or get decrypted. Also, CSP might start showing a warning about stolen content.** 👈
 - By default, your cars won’t work in Custom Showroom.
   - If you want for them to work, let me know and I’ll add a support for your encryption to the next Content Manager update.
   - Please keep it mind it might make it easier to steal your models.
