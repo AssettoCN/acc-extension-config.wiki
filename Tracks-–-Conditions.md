@@ -32,7 +32,7 @@ Some info on conditions (incomplete)
 
 - `WEEK_DAY`: day of the week from 1 to 7.
 
-- `AMBIENT`: ambient-based brightness multiplier for lights  (**TODO:** check why is it here).
+- `AMBIENT`: ambient brightness multiplier, 1.0 at night, and very low like 0.01 at noon and clear sky (12:00am) (python function: ac.ext_getAmbientMult() )
 
 - `FOG`: fog intensity (**TODO:** check, might not work properly).
 
