@@ -84,9 +84,10 @@ With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a sin
 
 It so happened that now, there are two ways to make emissive blink. Should’ve named the second (B) option differently… First one is good to use with turn signals or indicators: unless some opposite input is triggered, it would finish blinking loop with given amount of times (in most cases, 1). Second option would just shut down emissive without finishing the sequence.
 
-- `BLINK = 1`: sets minimum amount of blinks;
+- `BLINK_REPEAT = 1   ; just make it blink`
 - `BLINK_FREQENCY_HZ = 2.4`: sets frequency for blinking;
 - `BLINK_FREQENCY_HAZARDS_HZ = 2`; if needed, different frequency for hazards;
+- `;;; BLINK = 1   ; ; alternatively you can make it only blink once or this minimum amount of blinks`
 
 (`REPEAT_FREQENCY_HZ` and `REPEAT_FREQENCY_HAZARDS_HZ` are wrong, patch accidentally divides their values by two, that behavior is kept for compatibility.)
 
