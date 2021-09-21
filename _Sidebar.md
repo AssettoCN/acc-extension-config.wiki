@@ -10,6 +10,7 @@
 - [Extra FX Flags](General-–-Extra-FX-flags)
 - [Model Replacements](General-–-Model-replacements)
 - [Shader Replacements](General-–-Shader-replacements)
+- [Mesh Adjustments](Mesh-adjustment)
 
 ## Car Physics
 
