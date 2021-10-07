@@ -48,7 +48,7 @@ FAKE_HIGHBEAMS_INDICATOR_mesh_name = 0.9  ; change behavior of some green “mes
 
 [DRIVER3D_MODEL]
 ; this section allows to replace driver model, could be handy in car skin config
-NAME = driver.kn5                    ; replace driver model in “driver3d.ini”
+NAME = driver                        ; replace driver model in “driver3d.ini”, skip the kn5 extension!
 DRIVER3D_HIDE_OBJECT = mesh1, mesh2  ; replace meshes to hide in “driver3d.ini”
 
 [KN5]
