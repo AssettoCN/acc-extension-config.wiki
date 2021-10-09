@@ -26,7 +26,7 @@ Before we move further, just a couple of things to note:
 ### Windmill:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = windmill_rotating_part
 WINDMILL_DIR = 1, 0, 0       ; direction of wind to which windmill would react
 WINDMILL_DIR_EXP = 1         ; increase to decrease spinning from almost-sideways wind¹
@@ -48,7 +48,7 @@ SPEED_MULT = 1               ; spinning speed multiplier*
 ### Weather vane:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = weather_vane
 WEATHERVANE_DIR = 1, 0, 0  ; direction of wind to which vane would react
 WEATHERVANE_DIR_EXP = 0    ; increase to decrease spinning from almost-sideways wind¹
@@ -64,7 +64,7 @@ ANGLE_OFFSET = 0           ; angle offset just in case
 ### Clock needle:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = needle_hours
 CLOCK_NEEDLE = HOUR  ; role, valid values: SECOND, MINUTE, HOUR or HOUR24
 OFFSET_DEG = 0       ; offset in degress
@@ -76,7 +76,7 @@ LAG = 0.67           ; lag for smoother movement
 ### Keyframe animation:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = animated_node
 ANIMATION = animation.ksanim  ; animation filename, must be located next to config
 TICK_TOCK_MODE = 0            ; set to 1 to make animation go forwards and backwards
@@ -89,7 +89,7 @@ DURATION = 10                 ; animation duration in seconds*
 ### Train:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = train_node
 MOVE_ALONG = train_loop             ; name of a mesh along which train is going to move¹
 NODES_FOLLOWING = train_1, train_2  ; names of carriages attached to the train
@@ -133,7 +133,7 @@ There is a bug, will be fixed in 0.1.65! Until then, hiding this bit.
 This one would be chosen if either `POSITION`, `ROTATION` or `SCALE` is set.
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = something_moving
 POSITION = X, Y, Z
 SCALE = X, Y, Z
