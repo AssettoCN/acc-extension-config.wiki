@@ -9,7 +9,7 @@ Here is an example of an animated track, the one used in [this video](https://yo
 Whole thing starts with this:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 ACTIVE = 1        ; (optional) set to 0 to disable
 NODE = root_node  ; name of a node to move (for keyframe animation, set a node 
                   ; encloding the whole thing)
