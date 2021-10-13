@@ -4,6 +4,8 @@ Displays allow to animate track textures. Well, at the moment, they only support
 
 Whole configuration consists of two parts, first is for general display setup (target meshes, position and size on texture, color adjustment) and second is for actual mode, which for now is just some cameras.
 
+Hint: to light it up at night, use the material in a separate MATERIALS_ADJUSTMENT section with some emissive, use the mesh in DISPLAY section
+
 ### Syntax (general):
 
 ```ini
