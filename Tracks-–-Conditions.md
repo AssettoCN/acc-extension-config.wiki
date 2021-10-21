@@ -14,15 +14,25 @@ Some info on conditions (incomplete)
 
   ```ini
   [CONDITION_...]
-  INPUT = YEAR_DAY
-  LUT = (| 1=0 | 184=0 | 185=1 | 186=0 | 356=0 | ) ; 184th day is 4th of July
+  INPUT = YEAR_DAY     ; 184th day is 4th of July
+  LUT = (| 1=0 | 184=0 | 185=1 | 186=0 | 356=0 |)
+  ```
+  ```ini
+  [CONDITION_...]
+  INPUT = YEAR_DAY     ; hard winter cuts by day
+  LUT = (|-1=0|0=1|40=1|41=0|332=0|333=1|365=1|)
+  ```
+  ```ini
+  [CONDITION_...]
+  INPUT = YEAR_PROGRESS    ; kinda winter fading
+  LUT = (| 1=0 | 0=0.5 | 0.1=1 | 0.2=0 | 0.8=0 | 0.9=0.35 | 1=0.5 |)
   ```
 
   **TODO:** Add a better alternative to map certain values.
 
 - `WEEK_DAY`: day of the week from 1 to 7.
 
-- `AMBIENT`: ambient-based brightness multiplier for lights  (**TODO:** check why is it here).
+- `AMBIENT`: ambient brightness multiplier, 1.0 at night, and very low like 0.01 at noon and clear sky (12:00am) (python function: ac.ext_getAmbientMult() )
 
 - `FOG`: fog intensity (**TODO:** check, might not work properly).
 

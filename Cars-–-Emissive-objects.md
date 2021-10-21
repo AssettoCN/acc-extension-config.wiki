@@ -75,15 +75,22 @@ Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGH
 - `FALLBACK_BRAKES_COLOR = 15, 0, 0`: emissive color used if condition is not met and brake lights are active, works before `FALLBACK_HEADLIGHTS_COLOR`;
 - `FALLBACK_BRAKES_COLOR_HIGHER = 1`: with this parameter set to 1, `FALLBACK_BRAKES_COLOR` will be used before main `COLOR`.
 
+edit 28.01.2021:
+- `FALLBACK_BASE_COLOR= 0, 0, 0 `: emissive color used when headlights are off, 0 by default
+- `FALLBACK_IDLE_COLOR= 0, 0, 0 `: emissive color used engine is in idle, 0 by default
+***
+
+
 With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a single mesh to act as turning signal, brakes light and parking (rear) light. Or, with `FALLBACK_BRAKES_COLOR` and `FALLBACK_BRAKES_COLOR_HIGHER`, you can set a mesh to act as reverse light, but once brake pedal is pressed, reverse light would turn red.
 
 ### Blinking, option A:
 
 It so happened that now, there are two ways to make emissive blink. Should’ve named the second (B) option differently… First one is good to use with turn signals or indicators: unless some opposite input is triggered, it would finish blinking loop with given amount of times (in most cases, 1). Second option would just shut down emissive without finishing the sequence.
 
-- `BLINK = 1`: sets minimum amount of blinks;
-- `BLINK_FREQUENCY_HZ = 2.4`: sets frequency for blinking;
-- `BLINK_FREQUENCY_HAZARDS_HZ = 2`; if needed, different frequency for hazards;
+- `BLINK_REPEAT = 1                ; just make it blink`
+- `BLINK_FREQENCY_HZ = 2.4         ; sets frequency for blinking`
+- `BLINK_FREQENCY_HAZARDS_HZ = 2   ; if needed, different frequency for hazards`
+- `;;; BLINK = 1   ; alternatively you can make it only blink once or this minimum amount of blinks`
 
 (`REPEAT_FREQUENCY_HZ` and `REPEAT_FREQUENCY_HAZARDS_HZ` are wrong, patch accidentally divides their values by two, that behavior is kept for compatibility.)
 

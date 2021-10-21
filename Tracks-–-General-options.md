@@ -4,7 +4,7 @@ There are some general options for tracks, allowing to tweak some things of how 
 [BASIC]
 SUPPORTS_WIND = 1  ; set to 0 to disable all wind-based effects completely. might be good for interior tracks?
 RALLY_TRACK = 0    ; single rally car on a rally track would get differently acting headlights. patch would try to guess rally track based on tags, but you can change it here
-PITBOXES = 4       ; amount of pit boxes on a track, to fix if “ui_track.json” is messed up
+PITBOXES = 4       ; amount of pit boxes on a track, to fix if "ui_track.json" is messed up
 IGNORE_OTHER_CONFIGS = 0  ; set to 1 to ignore other configs that may be available in other places
 
 [LIGHTING]
@@ -25,7 +25,7 @@ FIREWORKS_POS_... = 16.4, 101.0, 341.0   ; x,y,z another second position for fir
 WATER = material1, material2
 
 [SPECTATORS]
-; list of meshes used for custom spectators (not “camera_facing.ini” thing), to hide if user chose to hide spectators in certain modes
+; list of meshes used for custom spectators (not "camera_facing.ini" thing), to hide if user chose to hide spectators in certain modes
 MESHES = mesh1, mesh2
 
 [KN5]

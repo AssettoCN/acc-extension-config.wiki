@@ -9,11 +9,11 @@ FILE = model.kn5  ; name of KN5 to work with (to distinguish between LODs or tra
 SKINS = red?      ; list of skins to use replacement with (only for cars)
 
 ; To remove certain meshes or whole nodes containing meshes (optional): 
-HIDE = name1, name2  ; meshes or nodes to hide
+HIDE = name1, name2  ; meshes or nodes to hide (no protected meshes)
 
-; To insert a new 3D model (optional):
+; To insert a new 3D model (optional; but when using this, you need either INSERT_AFTER or INSERT_IN):
 INSERT = new_model.kn5       ; name of KN5 to insert, should be located next to config file
-INSERT_AFTER = node_or_mesh  ; name of mesh or KN5, after which new KN5 will be inserted
+INSERT_AFTER = node_or_mesh  ; node/meshmesh, after which new KN5 will be inserted
 INSERT_IN = COCKPIT_HR       ; or, name of node to insert KN5 in, after the rest of its content
                              ; use one of those (if necessary, you can use both at once though)
 
@@ -27,6 +27,8 @@ SCALE = 1, 1, 1     ; change size: X, Y and Z axis (for car, X is left-right, Y 
 ROTATION = 0, 0, 0  ; rotate: heading, pitch and roll, in degress
 OFFSET = 0, 0, 0    ; move: X, Y and Z axis, in meters
 ```
+
+Note: you cannot use HIDE= on any physical active "protected" meshes, like 1ROAD... or AC_POBJECT..., however you can hide them from view with [mesh adjustments](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Mesh-adjustment)
 
 Most of those options have been added in v0.1.60, previous versions only had `FILE`, `HIDE`, `INSERT` and `INSERT_AFTER`. 
 

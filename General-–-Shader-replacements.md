@@ -22,14 +22,14 @@ SHADER = ksTree_ppshadows
 
 ; Shader can be set differently for different original shaders:
 SHADER_OVERRIDE_0 = ksTree, ksGrass  ; if original is ksTree, use ksGrass instead
-SHADER_OVERRIDE_... = ksPerPixelAT?, ksTree ; if original starts with “ksPerPixelAT”, use ksTree
+SHADER_OVERRIDE_... = ksPerPixelAT?, ksTree ; if original starts with "ksPerPixelAT", use ksTree
 
 ; Material properties:
 PROP_0 = ksAmbient, 0.4
 PROP_1 = ksDiffuse, 0.5
-PROP_... = ksEmissive, 1, 0, 0 ; as usual, you can use “...” to fill indices automatically
+PROP_... = ksEmissive, 1, 0, 0 ; as usual, you can use "..." to fill indices automatically
 
-; Textures, set with one of this ways (here, it’s better not to use “...” to make sure key 
+; Textures, set with one of this ways (here, it’s better not to use "..." to make sure key 
 ; would be paired with its value):
 RESOURCE_0 = txDiffuse
 RESOURCE_TEXTURE_0 = name_of_texture_in_kn5.dds ; TEXTURE refers to texture in original model
@@ -48,7 +48,7 @@ FILL_MISSING_TEXTURES = 1 ; this option would automatically create missing textu
 FORCE_POINT_SAMPLER = 1   ; forces pixel texture sampler, if you have tiny texture and you
                           ; want to make it sharp and pixelated, not blurry
 
-; Material parameters (for details, scroll to “Different modes” section):
+; Material parameters (for details, scroll to "Different modes" section):
 BLEND_MODE = ALPHA_BLEND  ; OPAQUE, ALPHA_TEST, ALPHA_BLEND, …
 CULL_MODE = OFF           ; FRONT, BACK, DOUBLESIDED, …
 DEPTH_MODE = NORMAL       ; NORMAL, OFF, NOWRITE, LESSEQUAL
@@ -117,7 +117,7 @@ Double sided mode will affect performance negatively by increasing surface to sh
 - `NORMAL_FORCED`: *(TODO: write me)*;
 - `OFF`: mesh can’t be occluded or wouldn’t occlude anything, if it’s rendered last, it would show on top, if it’s rendered first, everything would be drawn over it;
 - `NOWRITE`: mesh can be occluded by others, but it itself wouldn’t occlude anything;
-- `LESSEQUAL`: mesh can occlude other meshes if they’re in exactly the same spot (replacing regular `<` in “new distance to camera < old distance to camera” by `≤`);
+- `LESSEQUAL`: mesh can occlude other meshes if they’re in exactly the same spot (replacing regular `<` in "new distance to camera < old distance to camera" by `≤`);
 - `LESSEQUAL_NOWRITE`: same as `NOWRITE`, but with `≤`.
 
 I suspect `LESSEQUAL` might be perfect for stickers on cars added with a second layer, as it wouldn’t require any offset for them to work properly.
