@@ -14,8 +14,8 @@ BULGING_EXTRA = 0.0       ; increase to make shape go less triangly and more tra
 BULGING_EXPONENT = 2.0    ; affects the curve of slopes around raised center
 NOISE_Y_AMPLITUDE = -0.16 ; some simple vertical noise at the center
 NOISE_Z_AMPLITUDE = 0.2   ; and horizontal noise at the far end
-NOISE_Y_FREQENCY = 7.0    ; which adds
-NOISE_Z_FREQENCY = 7.0    ; some randomization
+NOISE_Y_FREQUENCY = 7.0    ; which adds
+NOISE_Z_FREQUENCY = 7.0    ; some randomization
 Z_FACTOR = 2.5            ; how center is being found
 Z_BIAS = 0.0              ; with, if needed, manual offset
 

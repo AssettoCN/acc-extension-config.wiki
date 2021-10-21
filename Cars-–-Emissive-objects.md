@@ -49,6 +49,8 @@ ACT_AS_HEADLIGHTS = 0       ; if set to 1, emissiveness is raised when camera is
 
 Emissives support custom inputs. You can find more information [here](Cars-–-Instruments-inputs).
 
+**Important note:** although custom inputs usually give you a numerical value (with all those lags, LUTs and what not), custom emissives by default only turn on when that numerical value exceedes certain threshold. You can change that behaviour by using `USE_SMOOTH_TRANSITION = 1`.
+
 ```ini
 [EMISSIVE_...]
 INPUT = BODY_DAMAGE
@@ -63,6 +65,7 @@ Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGH
 
 - `TOGGLE_VISIBILITY = 0`: set to 1 and mesh would disappear if inactive;
   - `TOGGLE_VISIBILITY_INVERSE = 0`: set to 1 to inverse behavior of `TOGGLE_VISIBILITY`;
+- `USE_SMOOTH_TRANSITION = 0`: use numerical output of INPUT instead of a flag comparing it with `INPUT_THRESHOLD`;
 - `CAST_LIGHT = 1`: for specific types of lights, patch can try and guess dynamic lights, same as with `lights.ini` (set this parameter to 0 to disable it if needed);
 - `CLUSTER_THRESHOLD = 0.5`: how to guess dynamic lights based on model;
 - `BIND_AS = LICENSE_PLATE`: set this glowing mesh to control brightness of license plate dynamic light (which is guessed and set separately, that’s why it needs to be bound like that);
@@ -79,10 +82,10 @@ With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a sin
 It so happened that now, there are two ways to make emissive blink. Should’ve named the second (B) option differently… First one is good to use with turn signals or indicators: unless some opposite input is triggered, it would finish blinking loop with given amount of times (in most cases, 1). Second option would just shut down emissive without finishing the sequence.
 
 - `BLINK = 1`: sets minimum amount of blinks;
-- `BLINK_FREQENCY_HZ = 2.4`: sets frequency for blinking;
-- `BLINK_FREQENCY_HAZARDS_HZ = 2`; if needed, different frequency for hazards;
+- `BLINK_FREQUENCY_HZ = 2.4`: sets frequency for blinking;
+- `BLINK_FREQUENCY_HAZARDS_HZ = 2`; if needed, different frequency for hazards;
 
-(`REPEAT_FREQENCY_HZ` and `REPEAT_FREQENCY_HAZARDS_HZ` are wrong, patch accidentally divides their values by two, that behavior is kept for compatibility.)
+(`REPEAT_FREQUENCY_HZ` and `REPEAT_FREQUENCY_HAZARDS_HZ` are wrong, patch accidentally divides their values by two, that behavior is kept for compatibility.)
 
 ### Blinking, option B:
 

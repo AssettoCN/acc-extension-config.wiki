@@ -9,7 +9,7 @@ Here is an example of an animated track, the one used in [this video](https://yo
 Whole thing starts with this:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 ACTIVE = 1        ; (optional) set to 0 to disable
 NODE = root_node  ; name of a node to move (for keyframe animation, set a node 
                   ; encloding the whole thing)
@@ -26,7 +26,7 @@ Before we move further, just a couple of things to note:
 ### Windmill:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = windmill_rotating_part
 WINDMILL_DIR = 1, 0, 0       ; direction of wind to which windmill would react
 WINDMILL_DIR_EXP = 1         ; increase to decrease spinning from almost-sideways wind¹
@@ -48,7 +48,7 @@ SPEED_MULT = 1               ; spinning speed multiplier*
 ### Weather vane:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = weather_vane
 WEATHERVANE_DIR = 1, 0, 0  ; direction of wind to which vane would react
 WEATHERVANE_DIR_EXP = 0    ; increase to decrease spinning from almost-sideways wind¹
@@ -64,7 +64,7 @@ ANGLE_OFFSET = 0           ; angle offset just in case
 ### Clock needle:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = needle_hours
 CLOCK_NEEDLE = HOUR  ; role, valid values: SECOND, MINUTE, HOUR or HOUR24
 OFFSET_DEG = 0       ; offset in degress
@@ -76,7 +76,7 @@ LAG = 0.67           ; lag for smoother movement
 ### Keyframe animation:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = animated_node
 ANIMATION = animation.ksanim  ; animation filename, must be located next to config
 TICK_TOCK_MODE = 0            ; set to 1 to make animation go forwards and backwards
@@ -89,7 +89,7 @@ DURATION = 10                 ; animation duration in seconds*
 ### Train:
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = train_node
 MOVE_ALONG = train_loop             ; name of a mesh along which train is going to move¹
 NODES_FOLLOWING = train_1, train_2  ; names of carriages attached to the train
@@ -121,6 +121,12 @@ PROGRESS_CONDITION_INPUT = MyNewCondition_TrainProgress
 
 ² `PROGRESS` is meant to link travel to a certain condition. This way, you can link it to things like time of day, sun angle and more. Not sure if it would be helpful for trains, but there could be other things traveling along certain path, right?
 
+#### Few tips on using trains from @John514:
+
+- Align trains on the Y axis;
+- Train car No. 1 must be on the bottom (towards Y');
+- The moving objects need to be rotated by 90d on the X axis.
+
 # Wrapping meshes:
 
 *TODO: Write something here.*
@@ -133,7 +139,7 @@ There is a bug, will be fixed in 0.1.65! Until then, hiding this bit.
 This one would be chosen if either `POSITION`, `ROTATION` or `SCALE` is set.
 
 ```ini
-[ANIMATION_...]
+[ANIMATED_...]
 NODE = something_moving
 POSITION = X, Y, Z
 SCALE = X, Y, Z

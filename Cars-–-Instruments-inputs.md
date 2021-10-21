@@ -274,6 +274,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `LAST_LAP_TIME`: last lap time in seconds;
 - `EXPECTED_LAP_TIME`: expected lap time in seconds (from best lap time and performance delta);
 - `LAPS_COUNT`: amount of laps driven;
+- `FLAG_TYPE`: type of currently shown racing flag (exactly the same as the one in track conditions);
 
 ##### Not related to car:
 
