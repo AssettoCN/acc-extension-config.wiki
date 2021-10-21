@@ -13,7 +13,7 @@ HIDE = name1, name2  ; meshes or nodes to hide (no protected meshes)
 
 ; To insert a new 3D model (optional; but when using this, you need either INSERT_AFTER or INSERT_IN):
 INSERT = new_model.kn5       ; name of KN5 to insert, should be located next to config file
-INSERT_AFTER = node_or_mesh  ; name of mesh or KN5, after which new KN5 will be inserted
+INSERT_AFTER = node_or_mesh  ; node/meshmesh, after which new KN5 will be inserted
 INSERT_IN = COCKPIT_HR       ; or, name of node to insert KN5 in, after the rest of its content
                              ; use one of those (if necessary, you can use both at once though)
 
