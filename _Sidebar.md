@@ -34,6 +34,7 @@
 - [Animations](Cars-–-Animations)
 - [Digital Instruments](Cars-–-Digital-instruments)
 - [Emissive Objects](Cars-–-Emissive-objects)
+- [Extra Switches](Cars-–-Extra-switches)
 - [Inputs](Cars-–-Instruments-inputs)
 - [LED panels](Cars-–-LED-panels)
 - [Multichannel Emissives](Cars-–-Multichannel-emissives)
