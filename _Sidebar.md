@@ -10,6 +10,7 @@
 - [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [Aerodynamics](Cars-–-Aerodynamics)
+- [More clutch damage](Cars-–-More-clutch-damage)
 - [New inputs for dynamic controllers](Cars-–-New-inputs-for-dynamic-controllers)
 - [Suspension](Cars-–-Suspension)
 
