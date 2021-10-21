@@ -5,19 +5,19 @@
 - [Configs Format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
 
-## Car & Track Configs
-
-- [Extra FX Flags](General-–-Extra-FX-flags)
-- [Model Replacements](General-–-Model-replacements)
-- [Shader Replacements](General-–-Shader-replacements)
-- [Mesh Adjustments](Mesh-adjustment)
-
 ## Car Physics
 
 - [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [Aerodynamics](Cars-–-Aerodynamics)
 - [Suspension](Cars-–-Suspension)
+
+## Car & Track Configs
+
+- [Extra FX Flags](General-–-Extra-FX-flags)
+- [Model Replacements](General-–-Model-replacements)
+- [Shader Replacements](General-–-Shader-replacements)
+- [Mesh Adjustments](Mesh-adjustment)
 
 ## Car Configs
 
@@ -69,12 +69,24 @@
 - [Rain FX](Tracks-–-RainFX)
 - [Smoothing Normals](Tracks-–-Smoothing-normals)
 - [Water shader](Tracks---Water-shader)
+
+## Server Configs
+
+- [General Options](Misc-–-Server-extra-options)
+
 ## Post-processing Filters
 
 - [Extra Options](Post-processing-–-Extra-options)
 - [More About Color Grading](Post-processing-–-More-about-color-grading)
 
+## Python Apps
+
+- [App Icons](Python-Apps-–-App-icons)
+- [Live Reload](Python-Apps-–-Live-reload)
+- [New Functions](Python-Apps-–-New-functions)
+- [Strict Mode](Python-Apps-–-Strict-mode)
+
 ## Unrelated to Custom Shaders Patch
 
-- [Content updates project (CUP)](Unrelated-–-About-content-auto-updates-system-(CUP))
-- [Default names for Paint Shop in Custom Showroom](Unrelated-–-Default-names-for-Paint-Shop-in-Custom-Showroom)
+- [Content Updates Project (CUP)](Unrelated-–-About-content-auto-updates-system-(CUP))
+- [Default Names for Paint Shop in Custom Showroom](Unrelated-–-Default-names-for-Paint-Shop-in-Custom-Showroom)
