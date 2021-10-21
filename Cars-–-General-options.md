@@ -48,7 +48,7 @@ FAKE_HIGHBEAMS_INDICATOR_mesh_name = 0.9  ; change behavior of some green “mes
 
 [DRIVER3D_MODEL]
 ; this section allows to replace driver model, could be handy in car skin config
-NAME = driver                            ; replace driver model in “driver3d.ini”, skip the kn5 extension!
+NAME = driver  ; replace driver model in “driver3d.ini”, skip the kn5 extension!
 
 [DRIVER3D_HIDE_OBJECT_...]
 ; replace meshes to hide in “driver3d.ini”
@@ -58,4 +58,7 @@ NAME = DRIVER:HELMET_SUB0
 ; prevent patch from optimizing certain meshes in case it causes issues
 DISALLOW_MESH_OPTIMIZATIONS = mesh1, mesh2
 DISALLOW_MESH_MORE_OPTIMIZATIONS = mesh1, mesh2
+
+[LOADING_SCREEN_DETAILS]
+COMMENT = Additional comment  ; message to show during loading along with other car specs (added in 0.1.76)
 ```
