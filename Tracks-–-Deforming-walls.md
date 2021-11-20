@@ -19,7 +19,7 @@ FRICTION=0.1
 INTENSITY=0.1
 
 [DEFORMING_WALLS]
-MESHES = meshFilter
+MESHES = 
 ; defaults shown here
 MAX_DEPTH = 1.0
 RESTORATION_LAG = 0.8
@@ -30,5 +30,5 @@ TESSELLATION_DISTANCE = 20.0, 100.0
 TESSELLATION_FACTOR = 10.0, 3.0
 ```
 
-Relevant ODE documentation: http://ode.org/ode-latest-userguide.html#sec_3_8_0
+Relevant ODE documentation for ERP and CFM params: http://ode.org/ode-latest-userguide.html#sec_3_8_0
 
