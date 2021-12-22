@@ -23,6 +23,11 @@ def ac.ext_mirrorNext():
 def ac.ext_mirrorCurrent() -> int:
 def ac.ext_mirrorParams() -> (isMonitor: bool, fov: float, aspectMult: float, role: int, index: int):
 
+# Flipping mirrors (available since 0.1.76, 1 for horizontal flip, 2 for vertical, 3 for both):
+
+def ac.ext_mirrorGetFlip() -> int:
+def ac.ext_mirrorSetFlip(flip: int) -> int:
+
 # G27 LEDs:
 
 def ac.ext_isG27Available() -> bool:

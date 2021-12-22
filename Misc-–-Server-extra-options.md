@@ -8,7 +8,14 @@ It might be a good idea to set some strict limit for CSP version if you’re usi
 
 ```ini
 [EXTRA_RULES]
-ALLOW_WRONG_WAY = 1  ; available since 0.1.69
+ALLOW_WRONG_WAY = 1               ; available since 0.1.69
+
+; There ones are available since 0.1.76:
+ENFORCE_BACK_TO_PITS_PENALTY = 1  ; adds penalty during race when using back-to-pits AC command, same 
+                                  ; as when using “back to pits” in pause menu
+ENFORCE_BACK_TO_PITS_STOP = 1     ; stops back-to-pits AC command from working if car is moving
+NO_BACK_TO_PITS = 1               ; disallow back-to-pits AC command and “back to pits” in pause menu
+                                  ; (admin would still be able to teleport cars back if needed)
 
 ; Change the way pit speed limiter works (available since 0.1.76):
 [PITS_SPEED_LIMITER]
@@ -53,25 +60,36 @@ PORTAL_0_POS = X, Y, Z        ; portal position
 PORTAL_0_COLOR = 1, 1, 0, 1   ; optional RGB color and transparency
 ```
 
-### Miscellaneous tweaks
+### Chat tweaks
 
 ```ini
 [CHAT]
 SERVER_MESSAGES_ONLY=1  ; stops people from writing messages in chat leaving it 
     ; for admin messages only, available since 0.1.69
 
+; Filters available since available since 0.1.76
+MESSAGES_FILTER='…'           ; hide matching messages from other players
+COMMANDS_NONADMIN_FILTER='…'  ; hides “you are not an admin” response for commands that match this filter
+SERVER_MESSAGES_FILTER='…'    ; hides matching server messages
+```
+
+Filters use regular expressions with case-independent partial matching (so to match whole string, use `'^…$'`). Single quote symbols are not required, but it’s better to keep them to make sure symbols like “[” wouldn’t mess up INI parsing.
+
+### Miscellaneous tweaks
+
+```ini
 [MUMBLE]
 SCALE = 1.0  ; scales world for Mumble voice chat, available since 0.1.75
 ```
 
 ### Replay clips
 
-CSP 0.1.76 adds an ability to quickly save a replay of last N seconds of a race as a separate clip, might be helpful in quickly saving potential conflict situations and resolve them further. All of that works out of the box, but extra server config can define an endpoint for drivers to automatically upload those clips once they’re saved. 
+CSP 0.1.75 adds an ability to quickly save a replay of last N seconds of a race as a separate clip, might be helpful in quickly saving potential conflict situations and resolve them further. All of that works out of the box, but extra server config can define an endpoint for drivers to automatically upload those clips once they’re saved. 
 
 Replays would be zipped and uploaded by sending a POST request with ZIP binary data in body of the request. Also, X-Car-Index header would contain an entry list index of a client.
 
 ```ini
-; Available since 0.1.76:
+; Available since 0.1.75:
 [REPLAY_CLIPS]
 UPLOAD_URL = 'https://domain.com/endpoint.php?key=X'
 DURATION = 30  ; duration in seconds, overriding user choice

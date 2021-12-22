@@ -145,6 +145,11 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
   - Front right: `INPUT_SELECTOR = 1`, `Y` or `SECOND`;
   - Rear left: `INPUT_SELECTOR = 2`, `Z` or `THIRD`;
   - Rear right: `INPUT_SELECTOR = 3`, `W` or `FOURTH`;
+- `TYRE_VIRTUAL_KM`: tyres driven distance, four values, from 0.0 to 1.0:
+  - Front left: `INPUT_SELECTOR = 0`, `X` or `FIRST`;
+  - Front right: `INPUT_SELECTOR = 1`, `Y` or `SECOND`;
+  - Rear left: `INPUT_SELECTOR = 2`, `Z` or `THIRD`;
+  - Rear right: `INPUT_SELECTOR = 3`, `W` or `FOURTH`;
 - `TYRE_DIRT`: dirt levels for tyres, four values, from 0.0 to 1.0;
 - `ENGINE_LIFE` (alias: `ENGINE_DAMAGE`): remaining engine life points, from 0.0 to 1000.0 (alias has inversed threshold by default);
 - `SUSP_DAMAGE`: suspension damage, four values, from 0.0 to 1.0;
@@ -224,8 +229,8 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 
 ##### Extra numbers added by patch:
 
-- `DRIVEN_TOTAL`: total odometer (with initial value loaded from Odometer app or Sidekick, or being passed from CM);
-- `DRIVEN_SESSION`: odometer within current session;
+- `DRIVEN_TOTAL`: total odometer, value in km (with initial value loaded from Odometer app or Sidekick, or being passed from CM);
+- `DRIVEN_SESSION`: odometer within current session, value in km;
 - `STALLED` (flag): is engine stalled (for now, that means very low RPM for some time)?
 - `BATTERY`: estimated battery voltage;
 - `OIL_PRESSURE`: estimated oil pressure;

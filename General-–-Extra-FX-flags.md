@@ -61,7 +61,7 @@ MOVING_FILTER = ...
 GLASS_FILTER = ...
 ```
 
-- `ROTATING_FILTER`: mark mesh as rotating, so rotation would get ignored when doing motion blur and TAA. No need to add it to things like needles, but if you have something like fast spinning fan looking all glitchy, this is the solution. Wheels are being added in here by default.
+- `ROTATING_FILTER`: mark node as rotating, so rotation would get ignored when doing motion blur and TAA. No need to add it to things like needles, but if you have something like fast spinning fan looking all glitchy, this is the solution. Wheels are being added in here by default.
 
   <details><summary>Why is that?</summary>
 
