@@ -1,7 +1,7 @@
 ```
 [INCLUDE: common/materials_track.ini]
-;;; this is important to not get strange reflections
-WaterForceBlending=material:your_water_material
+;;; optional: this might fix strange reflections
+; WaterForceBlending=material:your_water_material
 
 [Material_Water]
 Materials = your_water_material
