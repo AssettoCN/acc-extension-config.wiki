@@ -158,6 +158,9 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `RIDE_HEIGHT`: ride height, four values, meters;
 - `SLIP_RATIO`: slip ratio for wheels, four values;
 - `G_FORCE`: current G-force, 3D vector, G;
+  - LATERAL: `INPUT_SELECTOR = 0`, `X` or `FIRST`;
+  - VERTICAL: `INPUT_SELECTOR = 1`, `Y` or `SECOND`;
+  - LONGITUDAL: `INPUT_SELECTOR = 2`, `Z` or `THIRD`;
 - `GEAR_GRINDING` (flag): are gears grinding?
 - `LAP_TIME`: lap time, seconds;
 - `LAP_TIME_BEST`: best lap time, seconds;
