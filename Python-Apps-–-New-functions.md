@@ -63,8 +63,10 @@ def ac.ext_getTyreBlister(car: int, tyre: int) -> float:
 def ac.ext_getTyreFlatSpot(car: int, tyre: int) -> float:
 def ac.ext_getTyreVirtualKM(car: int, tyre: int) -> float:
 def ac.ext_getTyreCarcassTemp(car: int, tyre: int) -> float:
-def ac.ext_getSuspensionTravel(corner: int) -> float:
-def ac.ext_getDamperTravel(corner: int) -> float:
+
+def ac.ext_getSuspensionTravel(corner: int) -> float:  # ! broken until and including csp 0.1.77-prev80
+def ac.ext_getDamperTravel(corner: int) -> float:      # ! broken until and including csp 0.1.77-prev80
+
 def ac.ext_getTcSetting1(car: int) -> int:
 def ac.ext_getTcSetting2() -> int:
 def ac.ext_getAeroSpeed() -> float:
