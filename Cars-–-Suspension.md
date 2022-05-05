@@ -103,7 +103,9 @@ DISPLAY_VALUE_IN_BRACKETS=0 ; 1 - displays value in brackets next to name in set
 
 ---
 
-### Steering ratio setup adjustments** (note: breaks AI and animations, so not recommended - broken/unsupported as of May 2022)
+### Steering ratio setup adjustments** (note: breaks AI and animations, so not recommended)
+#### Broken/unsupported as of May 2022
+
 Example implementation:
 
 *setup.ini*
