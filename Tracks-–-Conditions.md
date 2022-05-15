@@ -20,7 +20,7 @@ Some info on conditions (incomplete)
   ```ini
   [CONDITION_...]
   INPUT = YEAR_DAY     ; hard winter cuts by day
-  LUT = (|0=1|40=1|41=0|332=0|333=1|365=1|)
+  LUT = (|1=1|40=1|41=0|332=0|333=1|365=1|)
   ```
   ```ini
   [CONDITION_...]
