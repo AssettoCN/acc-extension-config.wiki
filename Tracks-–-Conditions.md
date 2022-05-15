@@ -2,7 +2,7 @@ Some info on conditions (incomplete)
 
 ### Default inputs:
 
-- `TIME`: time in seconds from 00:00.
+- `TIME`: time of day in seconds from 00:00 to 23:59.
 
 - `SUN`: sun angle in degress (0 for sun in zenith, 90 for sun at the horizon).
 
