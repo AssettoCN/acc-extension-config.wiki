@@ -66,7 +66,7 @@ ANGLE_OFFSET = 0           ; angle offset just in case
 ```ini
 [ANIMATED_...]
 NODE = needle_hours
-CLOCK_NEEDLE = HOUR  ; role, valid values: SECOND, MINUTE, HOUR or HOUR24
+CLOCK_NEEDLE = HOUR  ; role, valid values: SECONDS, MINUTE, HOUR or HOUR24
 OFFSET_DEG = 0       ; offset in degress
 DEBUG_VALUE = 0      ; set to non-zero value to debug things, it would force needle to that value
 SPIN_AXIS = 0, 0, 1  ; spinning axis
