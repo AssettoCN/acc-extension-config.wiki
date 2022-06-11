@@ -156,6 +156,12 @@ Available functions:
   
   ³ requires a car number on a board.
 
+- `CAR_ACTIVE_X`: returns 1 if car at pits #X (0-based index) is present, otherwise returns 0.
+
+- `CAR_DAMAGE_X`: returns maximum level of damage of a car at pits #X (0-based index); damage value is the biggest impact speed.
+
+- `CAR_DAMAGE`: return maximum level of damage of any car; damage value is the biggest impact speed.
+
 - `SPECTATORS`: percentage of spectators on a track, from 0 to 1.
 
 - `RAIN`: rain intensity, from 0 to 1.
