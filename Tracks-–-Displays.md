@@ -65,7 +65,7 @@ CAMERA_2_TARGET_INERTIA = 0.9
 CAMERA_2_FOV = 35
 ```
 
-Currently, active camera is the nearest one. The way it works, let’s say, for example, you have a bunch of TVs all over the track. You can set them with a single `[DISPLAY_…]` and then add a camera next to each of those TVs. Having nearest camera active ensures driver would get a proper view for whatever TV they’re closest to currently, and yet at its core it’s a single entity, single rendering pass, single texture combination, so everything is clean and optimized.
+Currently, active camera is the nearest one. The way it works, let’s say, for example, you have a bunch of TVs all over the track. You can set them with a single `[DISPLAY_...]` and then add a camera next to each of those TVs. Having nearest camera active ensures driver would get a proper view for whatever TV they’re closest to currently, and yet at its core it’s a single entity, single rendering pass, single texture combination, so everything is clean and optimized.
 
 ### About processing distance:
 
@@ -73,7 +73,7 @@ Cameras and displays only work if they’re not too far away from camera. You ca
 
 ### Digital screen shader:
 
-As you can see on that introduction GIF, it’s not just showing an image, but also has that pixel pattern, messes up colors with grazing angles and what not. That is not because of `[DISPLAY_…]`, but because of custom material `[Material_DigitalScreen]` from `common/materials_track.ini`.
+As you can see on that introduction GIF, it’s not just showing an image, but also has that pixel pattern, messes up colors with grazing angles and what not. That is not because of `[DISPLAY_...]`, but because of custom material `[Material_DigitalScreen]` from `common/materials_track.ini`.
 
 It can work in two different ways. If you have your screen separated into a separate mesh, then it’s easy, just use it for the whole thing:
 
@@ -86,7 +86,7 @@ ScreenAspectRatio = 0.5    ; adjust if pixels look skewed
 ScreenScale = 1024         ; adjust for target resolution, in general using texture size here might be a good idea
 ```
 
-Another case is if you have your screen combined with regular mesh, then there is an option to use MultiMap version with different masking options. This is how I set it for Vallelunga, using `OUTPUT_ALPHA = 0` in `[DISPLAY_…]`, since rest of `txDiffuse` there had white alpha-channel:
+Another case is if you have your screen combined with regular mesh, then there is an option to use MultiMap version with different masking options. This is how I set it for Vallelunga, using `OUTPUT_ALPHA = 0` in `[DISPLAY_...]`, since rest of `txDiffuse` there had white alpha-channel:
 
 ```ini
 [Material_DigitalScreen]

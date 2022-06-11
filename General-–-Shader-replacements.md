@@ -1,6 +1,6 @@
 Originally shader replacements were meant, well, for replacing shaders for existing models, but it grew further and further into much more than that, allowing to change material parameters and properties, textures, object parameters and sometimes even a bit of behaviour.
 
-Main difference from things like `[MATERIAL_ADJUSTMENT_…]` for tracks or `[EMISSIVE_…]` for cars, shader replacements are completely static, applied once either during loading or after config change. This way, they themselves do not affect performance or waste any RAM (while dynamic `[MATERIAL_ADJUSTMENT_…]` is being updated each frame, for example). So for static changes, I’d highly recommend to use shader replacements.
+Main difference from things like `[MATERIAL_ADJUSTMENT_...]` for tracks or `[EMISSIVE_...]` for cars, shader replacements are completely static, applied once either during loading or after config change. This way, they themselves do not affect performance or waste any RAM (while dynamic `[MATERIAL_ADJUSTMENT_...]` is being updated each frame, for example). So for static changes, I’d highly recommend to use shader replacements.
 
 One consequence of that difference though is that, if you change config and remove a `[SHADER_REPLACEMENT_...]` section, it wouldn’t restore original values.
 

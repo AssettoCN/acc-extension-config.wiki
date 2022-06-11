@@ -130,30 +130,32 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `VELOCITY_LOCAL`: current velocity relative to car (X for left/right, Y for up/down), 3D vector, m/s;
 - `RPM`: engine RPM;
 - `STEER`: rotation of steering wheel, degress;
-- `HANDBRAKE`: handbrake status, from 0.0 to 1.0;
-- `GAS`: throttle pedal status, from 0.0 to 1.0;
-- `BRAKE`: brake pedal status, from 0.0 to 1.0;
-- `CLUTCH`: clutch pedal status, from 0.0 to 1.0;
+- `HANDBRAKE`: handbrake status, from 0 to 1;
+- `GAS`: throttle pedal status, from 0 to 1;
+- `BRAKE`: brake pedal status, from 0 to 1;
+- `CLUTCH`: clutch pedal status, from 0 to 1;
 - `FUEL`: remaining fuel, in liters;
 - `WATER_TEMPERATURE`: water temperature, in °C;
 - `TURBO`: turbo boost;
 - `GEAR`: current gear, with —1 for reverse and 0 for neutral (doesn’t go through neutral when shifting on sequential gearbox), default format is `GEAR` (see “Format” section below);
 - `PERF_METER`: performance meter comparing this lap with best, seconds;
 - `PERF_METER_DIFF`: in AC performance app, there is that red/green bar, it shows this value;
-- `TYRE_WEAR`: tyres wear, four values, from 0.0 to 1.0:
+- `TYRE_WEAR`: tyres wear, four values, from 0 to 1:
   - Front left: `INPUT_SELECTOR = 0`, `X` or `FIRST`;
   - Front right: `INPUT_SELECTOR = 1`, `Y` or `SECOND`;
   - Rear left: `INPUT_SELECTOR = 2`, `Z` or `THIRD`;
   - Rear right: `INPUT_SELECTOR = 3`, `W` or `FOURTH`;
-- `TYRE_VIRTUAL_KM`: tyres driven distance, four values, from 0.0 to 1.0:
+- `TYRE_VIRTUAL_KM`: tyres driven distance, four values, from 0 to 1:
   - Front left: `INPUT_SELECTOR = 0`, `X` or `FIRST`;
   - Front right: `INPUT_SELECTOR = 1`, `Y` or `SECOND`;
   - Rear left: `INPUT_SELECTOR = 2`, `Z` or `THIRD`;
   - Rear right: `INPUT_SELECTOR = 3`, `W` or `FOURTH`;
-- `TYRE_DIRT`: dirt levels for tyres, four values, from 0.0 to 1.0;
+- `TYRE_DIRT`: dirt levels for tyres, four values, from 0 to 1;
+- `TYRE_SLIP`: tyres slip values, four values;
+- `TYRE_SLIP_ANGLE`: tyres slip angles, four values;
 - `ENGINE_LIFE` (alias: `ENGINE_DAMAGE`): remaining engine life points, from 0.0 to 1000.0 (alias has inversed threshold by default);
-- `SUSP_DAMAGE`: suspension damage, four values, from 0.0 to 1.0;
-- `GEARBOX_DAMAGE`: gearbox damage, from 0.0 to 1.0;
+- `SUSP_DAMAGE`: suspension damage, four values, from 0 to 1;
+- `GEARBOX_DAMAGE`: gearbox damage, from 0 to 1;
 - `BODY_DAMAGE`: maximum speed of collision for given side, four values, in km/h:
   - Front: `INPUT_SELECTOR = 0`, `X` or `FIRST`;
   - Rear: `INPUT_SELECTOR = 1`, `Y` or `SECOND`;
@@ -186,9 +188,14 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `EXTRA_B` (flag): is Extra B thing on?
 - `EXTRA_C` (flag): is Extra C thing on?
 - `EXTRA_D` (flag): is Extra D thing on?
+- `EXTRA_E` (flag): is Extra E thing on?
+- `EXTRA_F` (flag): is Extra F thing on?
 - `TURNSIGNAL_LEFT` (flag): are left turning signals on?
 - `TURNSIGNAL_RIGHT` (flag): are right turning signals on?
+- `TURNSIGNAL_NOHAZARD_LEFT` (flag): are left turning signals on (but not because of hazards)?
+- `TURNSIGNAL_NOHAZARD_RIGHT` (flag): are right turning signals on (but not because of hazards)?
 - `TURNSIGNAL` (flag): are any turning signals on?
+- `TURNSIGNAL_NOHAZARD` (flag): are any turning signals on (but not because of hazards)?
 - `CORNERINGLAMP_LEFT` (flag): is left cornering lamp on?
 - `CORNERINGLAMP_RIGHT` (flag): is right cornering lamp on?
 - `OPENDOORS` (flag): are doors opened?
@@ -216,19 +223,39 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `ABS_INACTION` (flag): is ABS currently active (with blinking for emissives by default)?
 - `SPEEDLIMITER`: speed limiter, 0 for disabled, km/h;
 - `SPEEDLIMITER_INACTION` (flag): is speed limiter currently stopping a car (with blinking for emissives by default)?
+- `TYRE_COMPOUND_INDEX`: index of currently tyres set;
+- `DIFF_PRELOAD`: differential preload value;
 - `TRACTIONCONTROL`: traction control mode, integer;
 - `TRACTIONCONTROL_INACTION` (flag): is traction control working now (with blinking for emissives by default)?
-- `AWD_FRONT_SHARE_PERC`: amount of torque applied to front axis right now, from 0.0 to 1.0;
+- `AWD_FRONT_SHARE_PERC`: amount of torque applied to front axis right now, from 0 to 1;
 - `AWD_FRONT_SHARE_NM`: amount of torque applied to front axis right now, N×m;
 - `TYRE_PRESSURE` (alias: `TYRES`): tyre pressure, four values;
 - `TYRE_TEMPERATURE`: tyre temperature, four values;
+- `ENGINE_TORQUE`: current engine torque in Nm;
+- `ENGINE_POWER`: current engine power in bhp;
+- `KERS_CHARGE`: KERS charge;
+- `KERS_CURRENT_KJ`: KERS current;
+- `KERS_MAX_KJ`: maximum KERS current;
+- `KERS_LOAD`: KERS load;
+- `KERS_INPUT`: KERS input;
+- `KERS_CHARGING` (flag): is KERS charging?
 - `TURBO_BOOST`: turbo boost (could be negative for [extended turbos with `EXT_SPIN_DELAY`](Cars-–-Extra-turbo-options)), has value for each turbo (allowing to set needles bound to specific turbos);
 - `TURBO_WASTEGATE`: current turbo wastegate, has value for each turbo (allowing to set needles bound to specific turbos);
 
 ##### Extended physics:
 
-- `TC2_VALID`;
-- `FUELMAP_BONUS_ON`;
+- `USER_SPEEDLIMITER` (flag): is user speed limiter (set with custom physics in electronics.ini) active?
+- `ENGINE_MAP`: index of currently selected engine map;
+- `CPHYS_SCRIPT_0`: value #0 set by custom physics Lua script;
+- `CPHYS_SCRIPT_1`: value #1 set by custom physics Lua script;
+- `CPHYS_SCRIPT_2`: value #2 set by custom physics Lua script;
+- `CPHYS_SCRIPT_3`: value #3 set by custom physics Lua script;
+- `CPHYS_SCRIPT_4`: value #4 set by custom physics Lua script;
+- `CPHYS_SCRIPT_5`: value #5 set by custom physics Lua script;
+- `CPHYS_SCRIPT_6`: value #6 set by custom physics Lua script;
+- `CPHYS_SCRIPT_7`: value #7 set by custom physics Lua script;
+- `TC2`;
+- `FUELMAP`;
 
 ##### Extra numbers added by patch:
 
@@ -248,11 +275,11 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 ##### Some extras for rare cases (maybe for some monitor?):
 
 - `DRIFT_VALID` (flag): is current drifting valid (for example, not offroad)?
-- `DRIFT_BONUS_ON`: is drift combo bonus on?
+- `DRIFT_BONUS_ON` (flag): is drift combo bonus on?
 - `DRIFT_COMBO`: drift combo counter, integer;
 - `DRIFT_INSTANT`: current drift points, integer;
 - `DRIFT_POINTS`: total drift points, integer;
-- `TRACK_PROGRESS`: track progress from 0.0 to 1.0;
+- `TRACK_PROGRESS`: track progress from 0 to 1;
 - `COMPASS`: car direction in degrees, 0° is for North, 90° for East, default format is `COMPASS`;
 
 ##### Fuel consumption stuff (WIP, formulas might be reworked):
@@ -296,14 +323,69 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `TIME_MINUTES`: numbers of minutes, with `INPUT_MOD = 60` by default;
 - `TIME_SECONDS`: numbers of seconds, with `INPUT_MOD = 60` by default.
 
-### Format
+### Format:
 
 To use certain types of inputs, like the ones returning lap times, properly for digital displays, some formatting is necessary. Such types usually have it set by default, but you can override that behaviour, or make regular input formatted. More information is available [here](Cars-–-Digital-instruments).
 
-### Features to add later:
+### More complex expressions:
 
-- More inputs;
-  - If you have any suggestions, let me know, new system makes it very easy to add new inputs;
-- Options for inertia (?);
-- Option for bicubic interpolation for LUT (?);
-- Combination of several inputs (?).
+With CSP 0.1.77 it is now possible to have inputs referring to other inputs and using expressions. First of all, to refer to another input you can create new shared inputs:
+
+```ini
+[SHARED_INPUT_...]
+NAME = my_input  ; name to refer to it with
+INPUT = GAS
+; all of regular INPUT parameters are available here
+```
+
+And to use it later, or just use a complex expression:
+
+```ini
+[EMISSIVE_...]
+INPUT = 'calc:max(my_input * GAS, BRAKE)'
+```
+
+Of course, shared inputs can refer to other shared inputs as well:
+
+```ini
+[SHARED_INPUT_...]
+NAME = my_other_input
+INPUT = 'calc:pow(my_input, 20) + WIND_SPEED'
+```
+
+Available functions:
+
+- No arguments (constants):
+  - `e`: euler number;
+  - `pi`: pi.
+- One argument:
+  - `abs(x)`: returns absolute value of `x`;
+  - `acos(x)`: returns angle in radians;
+  - `asin(x)`: returns angle in radians;
+  - `atan(x)`: returns angle in radians;
+  - `ceil(x)`: rounds up;
+  - `cos(x)`: takes angle in radians;
+  - `cosh(x)`: takes angle in radians;
+  - `exp(x)`: returns `e^x`;
+  - `floor(x)`: rounds down;
+  - `ln(x)`: natural log;
+  - `log(x)`: log of 10;
+  - `log10(x)`: log of 10;
+  - `saturate(x)`: returns `x` if it’s between 0 and 1, otherwise returns 0 or 1, whatever is closer;
+  - `sign(x)`: returns sign of `x` unless it’s 0, otherwise returns 0;
+  - `sin(x)`: takes angle in radians;
+  - `sinh(x)`: takes angle in radians;
+  - `smoothstep(x)`: smoothstep is good for gradients;
+  - `smootherstep(x)`: like smoothstep, but even smoother;
+  - `sqrt(x)`: returns square root;
+  - `tan(x)`: takes angle in radians;
+  - `tanh(x)`: takes angle in radians.
+- Two arguments:
+  - `atan2(x, y)`: turns `x` and `y` into an angle in radians;
+  - `max(x, y)`: returns biggest of `x` and `y`;
+  - `min(x, y)`: returns smallest of `x` and `y`;
+  - `pow(x, y)`: raises `x` in `y` power;
+  - `step(x, y)`: if `y` is greater or equal to `x`, returns 1, otherwise returns 0.
+- More arguments:
+  - `clamp(x, min, max)`: returns `x` if it’s between `min` and `max`, otherwise returns `min` or `max`, whatever is closer;
+  - `remap(x, a, b, c, d)`: if `x` equals `a`, returns `c`, if it’s `b`, returns `d`, otherwise linearly interpolates between `c` and `d` (without clamping).

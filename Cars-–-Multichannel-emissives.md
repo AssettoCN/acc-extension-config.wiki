@@ -131,7 +131,7 @@ This particular section is all it takes to set front turning lights on Peugeot 5
 
   If you wonder about strange syntax, this is how mixins can be used with INIpp (`@` is a short form for `@MIXIN`). Mixings are just a bunch of extra values for a section, so they can be declared once and then used again and again. In this case, mixin is called “CustomEmissive_Rect”: you can open “custom_emissive.ini” and find it there.
 
-- `@ = TurningLightsFront, …`: and this is a short form for all the `[EMISSIVE_…]` and `[LIGHT_…]` for turning lights! Saves so much time writing it like that. It will automatically set color, light source and everything else. And `Channel = 3` tells it to bind those turning lights to third and fourth channel (turning lights mixin is aware it would only make sense with mirrored channels, so by default it takes both, main and mirrored). Behavious like that are described in more detail in part 5.
+- `@ = TurningLightsFront, …`: and this is a short form for all the `[EMISSIVE_...]` and `[LIGHT_...]` for turning lights! Saves so much time writing it like that. It will automatically set color, light source and everything else. And `Channel = 3` tells it to bind those turning lights to third and fourth channel (turning lights mixin is aware it would only make sense with mirrored channels, so by default it takes both, main and mirrored). Behavious like that are described in more detail in part 5.
 
 Two more things before we dive in:
 
