@@ -2,6 +2,7 @@ There are some general options for cars, allowing to tweak some things of how pa
 
 ```ini
 [BASIC]
+RACING_CAR = 0                 ; by default patch uses car class to determine that, uses this value a lot to determine default parameters (for example, racing cars don’t get low beams by default)
 OPEN_WHEELER = 0               ; patch uses info on if car is open wheeler or not a lot (for example, for how sparks or tyres would look, or even how car is rendered in rendering queue). it gets that info from “ui_car.json”, but it could be generally more reliable to set it explicitly
 RALLY_CAR = 0                  ; similar thing, although rally check is only used for switching headlights to rally mode if it’s a single car race
 DIESEL_ENGINE = 0              ; if engine is diesel or not (used for exhaust smoke color)
