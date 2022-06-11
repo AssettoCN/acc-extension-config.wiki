@@ -19,7 +19,7 @@
 - [Enabling Extended Physics](Tracks-–-Enabling-extended-physics)
 - [General Options](Tracks-–-General-extended-physics-options)
 - [Custom Raycasting](Tracks-–-Custom-raycasting)
-- [Collision parameters](Tracks-–-Collision-parameters)
+- [Collision Parameters](Tracks-–-Collision-parameters)
 - [Dynamic Physics Objects](Tracks-–-Dynamic-physics-objects)
 - [Geometric colliders](Tracks-–-Geometric-colliders)
 
