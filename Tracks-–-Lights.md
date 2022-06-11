@@ -131,6 +131,7 @@ SHADOWS_BOOST =
 SHADOWS_CLIP_PLANE = 0.5
 SHADOWS_CLIP_SPHERE = 0.5
 SHADOWS_EXP_FACTOR = 20
+SHADOWS_EXTRA_BLUR =
 ```
 
 - Main params:
@@ -167,7 +168,8 @@ SHADOWS_EXP_FACTOR = 20
   - `SHADOWS_BOOST`: shadows intensity boost, if not set, calculated automatically;
   - `SHADOWS_CLIP_PLANE`: shadows clip plane nearby (for example, if your light source is within light bulb, you wouldn’t want it to shadow everything else);
   - `SHADOWS_CLIP_SPHERE`: same, but a sphere instead of a plane;
-  - `SHADOWS_EXP_FACTOR`: exponential factor for shadows.
+  - `SHADOWS_EXP_FACTOR`: exponential factor for shadows;
+  - `SHADOWS_EXTRA_BLUR `: set to 1 to apply extra blur to shadows.
 
 ### About splitting into groups:
 

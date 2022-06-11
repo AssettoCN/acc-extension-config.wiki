@@ -1,4 +1,4 @@
-If needed, you can create a soundbank for a track, and attach various audio events to different points on a track. [Here is an example](https://mega.nz/#!LhZx3YyR!Qe6DoRgMZ5KeQHNiy0WcnM4WfxbA8w5N0fpfiYH9-CE).
+If needed, you can create a soundbank for a track and attach various audio events to different points on a track. [Here is an example](https://mega.nz/#!LhZx3YyR!Qe6DoRgMZ5KeQHNiy0WcnM4WfxbA8w5N0fpfiYH9-CE).
 
 For it to work, you need to locate files like so:
 
@@ -51,7 +51,7 @@ POSITION = 0, 0, 10
 
 ; And, in case you would need something more complex, for each number, such as
 ; volume, volume multiplier or input value, you can use a varying value instead
-; of a constant. How to get them? As usual, with good old conditions.
+; of a constant.
 
 [CONDITION_0]
 ; This condition will return 0 during the day, and 1 at night:
@@ -66,5 +66,3 @@ INPUT_KEY_0 = some_parameter
 INPUT_VALUE_0 = NIGHT_VOLUME
 ; and so on
 ```
-
-Hopefully that would help you. If you have any questions, or feature requests, please let me know.

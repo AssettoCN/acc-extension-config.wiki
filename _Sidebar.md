@@ -68,11 +68,13 @@
 - [Deforming Walls](Tracks-–-Deforming-walls)
 - [Dirt on Tyres](Tracks-–-Dirt-on-tyres)
 - [Displays](Tracks-–-Displays)
+- [Examples](Tracks-–-Examples)
 - [Grass FX](Tracks-–-Grass-FX)
 - [Lights](Tracks-–-Lights)
 - [Local Cubemaps](Tracks-–-Local-cubemaps)
+- [Meshes Manipulation](Tracks-–-Meshes-manipulation)
+- [Miscellaneous Options](Tracks-–-Miscellaneous-options)
 - [Rain FX](Tracks-–-RainFX)
-- [Smoothing Normals](Tracks-–-Smoothing-normals)
 - [Water shader](Tracks---Water-shader)
 
 ## Server Configs

@@ -12,11 +12,11 @@ Neat part is that it only takes about 0.3 ms for everything, it’s not a screen
 
 It’s stupidly simple: just make a shot of the track around camera, from above, blur it and use it to add bounced light. A bit of complication is that, during application stage, it also compares distance from a point to the surface underneath. Greater difference means more blurring and less intensity:
 
-<a href="https://i.imgur.com/5a6Q5hL.jpg" target="_blank"><img src="https://i.imgur.com/5a6Q5hL.jpg" title="Before" width="400"></a>
+<a href="https://i.imgur.com/5a6Q5hL.jpg" target="_blank"><img src="https://i.imgur.com/5a6Q5hL.jpg" title="Before" width=380></a>
 
 So here is the first drawback: for tunnels and underpasses to work, light map should only contain surfaces you would expect to bounce light back. In the example with Black Cat County (on first two shots), rocks shouldn’t end up in light map, or the whole thing would look very wrong. Notice how light map doesn’t include it, but has shadow from those rocks:
 
-<a href="https://i.imgur.com/2Bh4ydT.jpg" target="_blank"><img src="https://i.imgur.com/2Bh4ydT.jpg" width="400"></a>
+<a href="https://i.imgur.com/2Bh4ydT.jpg" target="_blank"><img src="https://i.imgur.com/2Bh4ydT.jpg" width=380></a>
 
 Second drawback is of similar nature: whole thing works primarily with a single layer tracks. I think that’s why no other game really used that trick, as long as you get, like, two stories building, whole thing falls apart. Thankfully in AC 98% of tracks are flat, so it works just fine. And there is a few extra options that might help to deal with some of more complicated cases, but it’s far from perfect, at least at the moment.
 
@@ -40,7 +40,7 @@ What are clip points? It’s an easy way to separate ceilings from everything el
 
 Imagine a plane at the height of 500 meters. Each clip point pulls it down in such a way that it would reach that point and then go back:
 
-<a href="https://gfycat.com/AgonizingHonoredGuanaco"><img src="https://thumbs.gfycat.com/AgonizingHonoredGuanaco-size_restricted.gif" width="400" ></a>
+<a href="https://gfycat.com/AgonizingHonoredGuanaco"><img src="https://thumbs.gfycat.com/AgonizingHonoredGuanaco-size_restricted.gif" width=380 ></a>
 
 *You can turn on that debug view in Extra FX Debug app, in Bounced Light options.*
 
@@ -67,11 +67,23 @@ That’s all for basic setup! Hopefully any of that made sense. Oh, and one impo
 
 # Extras
 
+### Caustics:
+
+<img src="https://files.acstuff.ru/shared/SOUG/20220611-180033.png" width=380>
+
+To activate caustics, use:
+
+```ini
+[BOUNCED_LIGHT]
+CAUSTICS = 1
+CAUSTICS_SCALE = 1  ; optionally, adjust caustics intensity
+```
+
 ### Extra clip planes:
 
 As a strange solution for multi-level tracks, with bridges and what not, there is one possible solution at the moment: define a new clip plane with new clip points, limited in space. If camera would end up below that plane, extra clip points will be added. Here is an example, let’s say I want to make this tunnel on Nordschleife to have a nice bounced light on the ceiling while still not breaking bounced light for everything above it.
 
-<a href="https://i.imgur.com/vn3mW5s.jpg" target="_blank"><img src="https://i.imgur.com/vn3mW5s.jpg" width="400"></a>
+<a href="https://i.imgur.com/vn3mW5s.jpg" target="_blank"><img src="https://i.imgur.com/vn3mW5s.jpg" width=380></a>
 
 For that, I can define a new clipping plane like this:
 
@@ -87,11 +99,11 @@ CLIP_POINT_... = -418.04, -149.52, -2037.85 ; one after the bridge, to push plan
 CLIP_POINT_... = -452.52, -142.24, -1974.21 ; one before the bridge, to push plane below the road
 ```
 
-<a href="https://i.imgur.com/GnbzW1I.jpg" target="_blank"><img src="https://i.imgur.com/GnbzW1I.jpg" width="400"></a>
+<a href="https://i.imgur.com/GnbzW1I.jpg" target="_blank"><img src="https://i.imgur.com/GnbzW1I.jpg" width=380></a>
 
 And as soon as camera would move below that plane, its points would get applied to main clip plane, causing bounced light to change:
 
-<a href="https://gfycat.com/DisguisedAdvancedFlycatcher"><img src="https://thumbs.gfycat.com/DisguisedAdvancedFlycatcher-size_restricted.gif" width="400" ></a>
+<a href="https://gfycat.com/DisguisedAdvancedFlycatcher"><img src="https://thumbs.gfycat.com/DisguisedAdvancedFlycatcher-size_restricted.gif" width=380 ></a>
 
 This hack is far from ideal, but I believe in general it might work all right, for example, with camera bound to a car which would either move above or below the bridge. Also, that jump might be smoothed out later on.
 
