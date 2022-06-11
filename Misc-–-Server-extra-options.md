@@ -135,7 +135,7 @@ Available since 0.1.77. With this server can check existence and integrity of so
 ```ini
 [VERIFY_INTEGRITY_...]
 FILE = content/cars/…  ; Path to a file relative to AC root folder
-CHECKSUM = …           ; SHA256 checksum (can be generated with)
+CHECKSUM = …           ; SHA256 checksum
 
 [EXTRA_TWEAKS]
 VERIFY_STEAM_API_INTEGRITY = 1  ; Set to 1 to verify integrity of “steam_api64.dll”.

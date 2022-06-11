@@ -1,34 +1,20 @@
-Requires enabling extended physics for tracks
+Visually deforming walls can be a good thing to set if you’re using [soft wall colliders](Tracks-–-Collision-parameters) on your track. Note that for them to work you need to enable [extended track physics](Tracks-–-Enabling-extended-physics).
 
-surfaces.ini
-```ini
-[SURFACE_0] 
-WAV_PITCH=extended-0
-```
-
-EXT_CONFIG parameters:
+### Syntax:
 
 ```ini
-[COLLISION_PARAMS_...]
-MESHES=?WALL?  ; of course, it would be better to list only soft walls here
-SOFT_ERP=0.6
-SOFT_CFM=0.001
-MAX_DEPTH=0.5
-BOUNCE=0.5
-FRICTION=0.1
-INTENSITY=0.1
-
-[DEFORMING_WALLS]
-MESHES = 
-; defaults shown here
-MAX_DEPTH = 1.0
-RESTORATION_LAG = 0.8
-DEPTH_MULT = 1.0  ; x,y,z possible, single value = same for all
-RADIUS_MULT = 1.0  ; x,y,z possible
-TESSELLATION = 1
-TESSELLATION_DISTANCE = 20.0, 100.0
-TESSELLATION_FACTOR = 10.0, 3.0
+[DEFORMING_WALLS_...]
+MESHES = mesh0, …                ; List of meshes to deform
+MAX_DEPTH = 1.0                  ; Maximum deformation depth
+RESTORATION_LAG = 0.8            ; Lag for wall to get back into its normal shape
+DEPTH_MULT = 1.0                 ; Multiplier for depth
+RADIUS_MULT = 1.0                ; Multiplier for deforming radius
+TESSELLATION = 1                 ; Set to 1 to use tessellation (usually those walls should not
+                                 ; have enough triangles otherwise)
+TESSELLATION_DISTANCE = 20, 100  ; Tessellation distances from camera; first value for maximum 
+                                 ; tessellation, second for minimum
+TESSELLATION_FACTOR = 10, 3      ; Maximum and minimum tessellation factor
+ALPHA_MODE
 ```
 
-Relevant ODE documentation for ERP and CFM params: http://ode.org/ode-latest-userguide.html#sec_3_8_0
-
+When collision occurs, CSP would check for any deforming meshes in the vicinity, and if anything is found would activate temporary deformation with optional tessellation. Once deformation is faded out (based on `RESTORATION_LAG`), it’ll switch back to normal shader. You can use `[SHADER_REPLACEMENT_...] CULL_MODE = WIREFRAME` to see tessellation in action.
