@@ -75,7 +75,7 @@
 - [Meshes Manipulation](Tracks-–-Meshes-manipulation)
 - [Miscellaneous Options](Tracks-–-Miscellaneous-options)
 - [Rain FX](Tracks-–-RainFX)
-- [Water shader](Tracks---Water-shader)
+- [Water shader](Tracks-–-Water-shader)
 
 ## Server Configs
 
