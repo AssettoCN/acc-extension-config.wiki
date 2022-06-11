@@ -127,16 +127,9 @@ PROGRESS_CONDITION_INPUT = MyNewCondition_TrainProgress
 - Train car No. 1 must be on the bottom (towards Y');
 - The moving objects need to be rotated by 90d on the X axis.
 
-# Wrapping meshes:
-
-*TODO: Write something here.*
-
-<!---
-There is a bug, will be fixed in 0.1.65! Until then, hiding this bit.
-
 ### Conditional animation:
 
-This one would be chosen if either `POSITION`, `ROTATION` or `SCALE` is set.
+This one would be chosen if either `POSITION`, `ROTATION` or `SCALE` is set. Here, position, scale and rotation angle all can be set using track condition or expression.
 
 ```ini
 [ANIMATED_...]
@@ -146,4 +139,3 @@ SCALE = X, Y, Z
 ROTATION = X
 SPIN_AXIS = 0, 1, 0
 ```
--->

@@ -10,8 +10,8 @@
 - [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [Aerodynamics](Cars-–-Aerodynamics)
-- [More clutch damage](Cars-–-More-clutch-damage)
-- [New inputs for dynamic controllers](Cars-–-New-inputs-for-dynamic-controllers)
+- [More Clutch Damage](Cars-–-More-clutch-damage)
+- [New Inputs for Dynamic Controllers](Cars-–-New-inputs-for-dynamic-controllers)
 - [Suspension](Cars-–-Suspension)
 
 ## Car & Track Configs
@@ -45,16 +45,19 @@
 - [Audio](Cars-–-Audio-options)
 - [Brake Disc FX](Cars-–-Brake-Disc-FX)
 - [Deforming Bonnets](Cars-–-Deforming-bonnets)
+- [Driver Model](Cars-–-Driver-model)
 - [Exhaust Smoke](Cars-–-Exhaust-smoke)
 - [Exhaust Flames](Cars-–-Exhaust-flames)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local Cubemaps](Cars-–-Local-cubemaps)
 - [Mesh Splitting](Cars-–-Meshes-splitting)
+- [Miscellaneous Options](Cars-–-Miscellaneous-options)
 - [Neck FX](Cars-–-Neck-FX)
 - [Node Adjustments](Cars-–-Node-adjustments)
 - [Smart Mirror](Cars-–-Smart-Mirror)
 - [Sparks](Cars-–-Sparks)
 - [Visually Adjustable Wings](Cars-–-Visually-adjustable-wings)
+- [Wheels](Cars-–-Wheels)
 - [Wobbly Bits](Cars-–-Wobbly-bits)
 - [Wobbly Wipers](Cars-–-Wobbly-wipers)
 
@@ -77,10 +80,6 @@
 - [Rain FX](Tracks-–-RainFX)
 - [Water shader](Tracks-–-Water-shader)
 
-## Server Configs
-
-- [General Options](Misc-–-Server-extra-options)
-
 ## Post-processing Filters
 
 - [Extra Options](Post-processing-–-Extra-options)
@@ -92,6 +91,18 @@
 - [Live Reload](Python-Apps-–-Live-reload)
 - [New Functions](Python-Apps-–-New-functions)
 - [Strict Mode](Python-Apps-–-Strict-mode)
+
+## Lua Apps
+
+- [About Lua Apps](https://github.com/ac-custom-shaders-patch/acc-lua-sdk/wiki/Lua-apps)
+
+## Server Configs
+
+- [General Options](Misc-–-Server-extra-options)
+
+## Other Things
+
+- [Custom AI](Other-Things-–-Custom-AI)
 
 ## Unrelated to Custom Shaders Patch
 

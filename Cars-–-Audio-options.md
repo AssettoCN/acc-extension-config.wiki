@@ -107,10 +107,6 @@ Patch adds new car sound event as well:
 
 Also, there are some events which could be customized in soundbank, but if they’re missing, generic ones will be used:
 
-- `/rain_ext`: sound of rain hitting car for exterior cameras;
-  - Parameters: `intensity` from 0 to 1, and `speed` for speed in km/h;
-- `/rain_int`: sound of rain hitting car for interior cameras; 
-  - Parameters: `intensity` from 0 to 1, and `speed` for speed in km/h;
 - `/wiper_ext`: sound of moving wipers car for exterior cameras;
   - Parameters: `state` for animation status, to sync wipers movement with sound;
 - `/wiper_int`: sound of moving wipers car for interior cameras; 

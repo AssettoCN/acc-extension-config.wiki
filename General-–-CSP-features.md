@@ -12,7 +12,7 @@ Types of lights:
 - Double trimmed spot light for car headlights;
 - Line light, although not very accurate one, for things like neon lights under the car.
 
-TODO:
+Planned:
 - Try Forward+?
 - IES maps;
 - Dynamic shadows.

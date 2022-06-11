@@ -118,13 +118,11 @@ Available functions:
   LUT = (| 0=0.5 | 0.1=1 | 0.2=0 | 0.8=0 | 0.9=0.35 | 1=0.5 |)
   ```
 
-  **TODO:** Add a better alternative to map certain values.
-
 - `WEEK_DAY`: day of the week from 1 to 7.
 
-- `AMBIENT`: ambient brightness multiplier, 1.0 at night, and very low like 0.01 at noon and clear sky (12:00am) (python function: ac.ext_getAmbientMult() )
+- `AMBIENT`: ambient brightness multiplier, 1.0 at night, and very low (≈0.01) at noon with clear sky (Python function: `ac.ext_getAmbientMult()`).
 
-- `FOG`: fog intensity (**TODO:** check, might not work properly).
+- `FOG`: fog intensity.
 
 - `FLAG_TYPE`: type of race flag. 
 

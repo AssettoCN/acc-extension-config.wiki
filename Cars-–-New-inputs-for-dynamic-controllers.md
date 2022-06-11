@@ -1,4 +1,4 @@
-CSP adds new inputs that could be used in dynamic controllers:
+CSP adds new inputs that could be used in dynamic physics controllers (along with existing ones like `LATG`):
 
 - `HEADLIGHTS`;
 - `CLUTCH`;
@@ -21,4 +21,15 @@ CSP adds new inputs that could be used in dynamic controllers:
 - `REAR_AXLE_DIFFERENCE_ABSOLUTE`;
 - `REAR_AXLE_DIFFERENCE_SIGNED`;
 - `DAMAGE_ENGINE`: from 0 to 1 (added in 0.1.76);
-- `DAMAGE_GEARBOX`: from 0 to 1 (added in 0.1.76).
+- `DAMAGE_GEARBOX`: from 0 to 1 (added in 0.1.76);
+
+Also, since 0.1.77 car physics can use Lua script which can access car state, do its computation and set 8 different values:
+
+- `SCRIPT_0`;
+- `SCRIPT_1`;
+- `SCRIPT_2`;
+- `SCRIPT_3`;
+- `SCRIPT_4`;
+- `SCRIPT_5`;
+- `SCRIPT_6`;
+- `SCRIPT_7`.

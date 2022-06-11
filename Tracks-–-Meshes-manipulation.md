@@ -90,3 +90,32 @@ Example:
 MESHES = material:mat_main_background
 ITERATIONS = 2
 ```
+
+### Wrapping meshes:
+
+For animating objects their meshes have to be wrapped in nodes, but if track KN5 was saved as track everything will be flatten. In general I would recommend to save dynamic objects in separate KN5 saved as car, but if that’s not an option you can instead wrap existing flattened meshes into a node:
+
+```ini
+[WRAP_MESHES_...]
+NAME = node          ; Name of a new node
+MESHES = mesh0, …    ; List of meshes to add
+PIVOT_POS = X, Y, Z  ; Pivot position of the created node
+
+; Optionally, node orientation can be set with vectors:
+PIVOT_DIR = X, Y, Z  ; Direction of its Z axis (or use PIVOT_DIR_POINT with world coordinates for node to look at)
+PIVOT_UP = X, Y, Z   ; Direction of its Y axis (or use PIVOT_UP_POINT with world coordinates)
+
+; Or, with angles (in radians):
+PIVOT_HEADING = …
+PIVOT_PITCH = …
+PIVOT_ROLL = …
+```
+
+Example:
+
+```ini
+[WRAP_MESHES_...]
+NAME = windmill_spin
+MESHES = windmill_spin
+PIVOT_POS = -5.47, 9.178, -27.592
+```
