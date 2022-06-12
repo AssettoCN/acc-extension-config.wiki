@@ -6,7 +6,7 @@ MESHES = mesh0, mesh1, mesh2
 ...
 ```
 
-### Masking:
+### Masking
 
 To make things simpler, you can also use simple masking. Maybe you noticed how Windows uses “*” for “any symbols in any quantity”? Patch uses “?” for the same purpose (for compatibility reasons).
 
@@ -16,7 +16,7 @@ MESHES = mesh?  ; would also include any other meshes starting with “mesh”, 
 ...
 ```
 
-### Properties:
+### Properties
 
 Filtering by properties is supported as well, with masking if needed:
 
@@ -29,7 +29,7 @@ SHADER = nePerPixelMultiMap_parallax
 
 Please don’t add spaces before or after “:”, it’s not as flexible as CM’s filtering.
 
-##### Known properties & examples:
+##### Known properties & examples
 
 - Meshes:
   - `material:Material #91`: material name;
@@ -68,7 +68,7 @@ MOVE_MESH_BEHIND = parent:modelRoot:y
 
 (Just to clarify, the way `MOVE_MESH_BEHIND` works, it finds all nodes and meshes with given filter and then moves original mesh so it would be rendered *after* the one found. Filter `parent:modelRoot:y` finds all the children in track root node, so `MOVE_MESH_BEHIND` moves decals after the last one of track meshes. Adding it more as a comment for myself because I just got confused by it.)
 
-### Extended filtering:
+### Extended filtering
 
 Since **v0.1.25-preview183**, now extended filtering is supported, with logical expressions, grouping and all that. For that to work, first, wrap query in curly brackets, to point out it’s an extended filter. Everything else is pretty similar to filtering in CM:
 
@@ -103,7 +103,7 @@ KEY_0 = ksEmissive
 
 No more glowing buildings, as it’ll work only if shader is changed to “ksPerPixelMultiMap_emissive”.
 
-### Examples:
+### Examples
 
 - Take mesh1 from LOD A and mesh2 from LOD B (in case there would be wrong mesh1 in LOD B and mesh2 in LOD A), for cars:
 
@@ -111,6 +111,6 @@ No more glowing buildings, as it’ll work only if shader is changed to “ksPer
   MESHES = '{ lod:A & mesh1 }', '{ lod:B & mesh2 }'
   ```
 
-### Features to add later:
+### Features to add later
 
 - More properties to filter by.

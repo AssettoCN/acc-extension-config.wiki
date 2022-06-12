@@ -4,7 +4,7 @@ You can think of it similar to how needles move with analog instruments. Set the
 
 If you want your mesh to flex, it should be skinned. Bind one end to some bone, and then move that bone with `WOBBLY_BIT_N` section. And if there is no need for flexing — let’s say, it’s some toy hanging from rear view mirror — you can just wobble its parent node.
 
-### Syntax:
+### Syntax
 
 ```ini
 [WOBBLY_BIT_0]
@@ -36,11 +36,11 @@ DEFAULT_GRAVITY_INCLUDED_ALREADY = 0
 STIFF_AXIS_STIFFNESS = 0
 ```
 
-### Guessing:
+### Guessing
 
 Can’t guess this stuff, at least not yet.
 
-### Features to add later:
+### Features to add later
 
 - Air affecting movement as well;
 - Find a way to turn regular meshes to skinned for this to work;

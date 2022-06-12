@@ -2,7 +2,7 @@ CSP 0.1.78 adds an option for tracks with extended physics to configure in detai
 
 <a href="https://gfycat.com/ThreadbareWildDwarfmongoose"><img src="https://thumbs.gfycat.com/ThreadbareWildDwarfmongoose-size_restricted.gif"></a>
 
-### Syntax:
+### Syntax
 
 ```ini
 ; data/surfaces.ini:

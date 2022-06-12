@@ -1,6 +1,6 @@
 Grass FX replaces original AC grass with the one spawned procedurally around the camera, with higher density and a few other features like deformation. For the whole thing to work, list meshes which should spawn the grass.
 
-### Spawn syntax:
+### Spawn syntax
 
 For any `…_MATERIALS`, there is also `…MESHES`, like `GRASS_MESHES`; both could be used at the same time.
 

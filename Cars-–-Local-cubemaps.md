@@ -4,7 +4,7 @@ Local cubemaps is a trick allowing to improve reflections on spherical-looking o
 
 Those Caterham headlights are a great example. Even SSLR can’t handle them properly, and without car reflected in those headlights, they look like some distant floating blobs.
 
-### Important notes:
+### Important notes
 
 - It’s only meant for spherical-like objects of relatively small size, like those headlights. Since it takes a spherical shot around some point and uses it to mask reflections, it’s not going to help with anything else, like chrome bumpers or bonnet.
 
@@ -12,7 +12,7 @@ Those Caterham headlights are a great example. Even SSLR can’t handle them pro
 
 - Due to heavy caching, rare updates and overly simplified rendering of that mask, the whole thing doesn’t affect FPS that much. And with disabled dynamic local cubemaps in Reflections FX settings, the whole thing is pretty much zero FPS cost.
 
-### Syntax:
+### Syntax
 
 There are a couple of ways to use this feature. If it’s case with headlights, there is a template file “oldschool_lights_reflections.ini” designed to simplify the whole setup process (setting up two local cubemaps for left and right headlights):
 
@@ -52,6 +52,6 @@ EXCLUDE_NODES = COCKPIT_HR  ; list of nodes to exclude from reflections to speed
 
 If you would want to split mesh in two more manually, [here are some docs for it as well](Cars-–-Meshes-splitting).
 
-### Features to add later:
+### Features to add later
 
 - Similar thing for tracks.

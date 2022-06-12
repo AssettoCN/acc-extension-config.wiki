@@ -1,6 +1,6 @@
 SHORT_INTRODUCTION
 
-### Syntax:
+### Syntax
 
 ```ini
 
@@ -8,10 +8,10 @@ SHORT_INTRODUCTION
 
 POST_COMMENT
 
-### Guessing:
+### Guessing
 
 Settings listed in **Syntax** paragraph are the ones used by default for all cars.
 
-### Features to add later:
+### Features to add later
 
 - LIST_OF_FEATURES.

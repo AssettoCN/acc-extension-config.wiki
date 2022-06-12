@@ -4,7 +4,7 @@ It looks better if those colors match colors of textures. Plus, maybe, you have 
 
 To distinguish between grass and dirt surfaces, `WAV` parameter is used. If it’s `grass.wav`, it’s a piece of grass!
 
-### Syntax:
+### Syntax
 
 ```ini
 [DIRT]

@@ -6,7 +6,7 @@ REQUIRED_VERSION = 2000  ; Track can be set to require a certain version of CSP.
                          ; on a certain CSP feature that was added in one of later builds.
 ```
 
-### Defaults:
+### Defaults
 
 These options are enabled by default, but can be disabled if needed:
 
@@ -23,7 +23,7 @@ RANDOMIZED_CARS_POSITIONING = 0.1, 0.1  ; Slightly randomize car positions and o
 
 Also, enabling custom track physics automatically activates box collider detection for [dynamic physics objects](Tracks-–-Dynamic-physics-objects).
 
-### Base collision tweaks (disabled by default):
+### Base collision tweaks (disabled by default)
 
 ```ini
 [_EXTENSION]
@@ -34,7 +34,7 @@ RIGID_DIRT_COLLISIONS = 0   ; Use rigid (hard) collisions with dirty floor areas
 
 It’s not that good of an idea to use any of it, but it might help with cars falling through ground. For more precise configuration check out [separate post about configuring collision parameters in detail](Tracks-–-Collision-parameters).
 
-### Integrity verification:
+### Integrity verification
 
 Track can verify integrity of some of its files:
 
@@ -47,7 +47,7 @@ CHECKSUM = …      ; SHA256 checksum
 
 You can use an online tool [like this]( https://emn178.github.io/online-tools/sha256_checksum.html) to generate a checksum.
 
-### Permissions:
+### Permissions
 
 Tracks with extended physics can grant additional permissions to other things like Lua scripts:
 
@@ -67,7 +67,7 @@ ALLOW_CUSTOM_AI_MANIPULATION = 0  ; Set to 1 to allow custom AIs on this track
 
 More information about custom AIs is available [here](Other-Things-–-Custom-AI).
 
-### Miscellaneous:
+### Miscellaneous
 
 For goofing around you can change the gravity, although currently that change would not apply online to make sure things are fair:
 

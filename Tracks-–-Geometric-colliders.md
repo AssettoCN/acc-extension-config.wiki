@@ -1,6 +1,6 @@
 Originally, only type of collider available for tracks in AC is mesh collider, which is good for things like track surface and walls, but with some other kinds of obstacles, like, for example, lamp poles, it might not work the best. Also, if you, for example, have a bunch of buildings or thin double-sided walls, replacing mesh containing all of their walls with box colliders might provide some performance and stability improvements.
 
-### Syntax:
+### Syntax
 
 ```ini
 ; data/surfaces.ini:

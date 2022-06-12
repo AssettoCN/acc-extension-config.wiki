@@ -1,6 +1,6 @@
 Smart Mirror extension adds a few useful things for rear view mirrors. Main is, of course, Real Mirrors by henter, amazing feature replacing single reflection for all mirrors with separate, adding visible car in those reflections and even accurately correcting for camera position.
 
-### Syntax:
+### Syntax
 
 There are a few tweaks for cars available:
 
@@ -26,7 +26,7 @@ MONITOR_SHADER_TYPE = 0          ; set to 1 to use IPS matrix for monitor, witho
 
 Players can later readjust real mirrors the way they like it.
 
-### Guessing:
+### Guessing
 
 - If any of real mirrors have `IS_MONITOR = 1`, simple tilting effect will be disabled by default;
 - IPS matrix is set as default for any car manufactured after 2015.

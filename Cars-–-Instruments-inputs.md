@@ -2,7 +2,7 @@ With **v0.1.25-preview183**, a better way of setting up instruments was created.
 
 Existing code for old extended instruments was rewritten to avoid having three separate systems running, but I tried to keep things compatible. Still, if you would notice anything breaking, please let me know.
 
-### Syntax:
+### Syntax
 
 In order to keep things compatible, the way to pick an input might vary for different cases. For example:
 
@@ -53,7 +53,7 @@ INPUT = BODY_DAMAGE
 ...
 ```
 
-### Input parameters:
+### Input parameters
 
 With all those types of inputs, as you can see, you have a section defining the thing. That’s where you can configure input in almost any way you might need.
 
@@ -120,7 +120,7 @@ INPUT_DEBUG = 30
 
 In most cases, you don’t need to set those values, patch has some defaults, but it might be useful for some cases.
 
-### Available inputs:
+### Available inputs
 
 Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (which could be smoothed with lag settings).
 
@@ -176,7 +176,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `HORN` (flag): is horn active?
 - `POSITION`: car leaderboard position
 
-##### From emissives set:
+##### From emissives set
 
 - `LIGHT` (alias: `HEADLIGHTS`, flag): are headlights on?
 - `BRAKE` (alias: `BRAKE_LIGHTS`, flag): are brake lights on?
@@ -201,7 +201,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `OPENDOORS` (flag): are doors opened?
 - `SEATBELT` (flag): is seatbelt set?
 
-##### Separate gears for compatibility and just in case:
+##### Separate gears for compatibility and just in case
 
 - `GEAR_R` (flag): is reverse gear on?
 - `GEAR_N` (flag): is neutral gear on?
@@ -216,7 +216,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `GEAR_8` (flag): is eight gear on?
 - `GEAR_9` (flag): is nineth gear on?
 
-##### Extra physics stuff not working in replays for now:
+##### Extra physics stuff not working in replays for now
 
 - `BRAKEBIAS`: brake bias, from  0.0 to 1.0;
 - `ABS` (flag): is ABS on or off?
@@ -242,7 +242,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `TURBO_BOOST`: turbo boost (could be negative for [extended turbos with `EXT_SPIN_DELAY`](Cars-–-Extra-turbo-options)), has value for each turbo (allowing to set needles bound to specific turbos);
 - `TURBO_WASTEGATE`: current turbo wastegate, has value for each turbo (allowing to set needles bound to specific turbos);
 
-##### Extended physics:
+##### Extended physics
 
 - `USER_SPEEDLIMITER` (flag): is user speed limiter (set with custom physics in electronics.ini) active?
 - `ENGINE_MAP`: index of currently selected engine map;
@@ -257,7 +257,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `TC2`;
 - `FUELMAP`;
 
-##### Extra numbers added by patch:
+##### Extra numbers added by patch
 
 - `DRIVEN_TOTAL`: total odometer, value in km (with initial value loaded from Odometer app or Sidekick, or being passed from CM);
 - `DRIVEN_SESSION`: odometer within current session, value in km;
@@ -267,12 +267,12 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `OIL_TEMPERATURE`: estimated oil temperature;
 - `EXHAUST_TEMPERATURE`: estimated exhaust temperature;
 
-##### Wipers:
+##### Wipers
 
 - `WIPERS_MODE`: 0 when wipers are off, otherwise, their current mode;
 - `WIPERS_PROGRESS`: progress of wipers animation;
 
-##### Some extras for rare cases (maybe for some monitor?):
+##### Some extras for rare cases (maybe for some monitor?)
 
 - `DRIFT_VALID` (flag): is current drifting valid (for example, not offroad)?
 - `DRIFT_BONUS_ON` (flag): is drift combo bonus on?
@@ -282,7 +282,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `TRACK_PROGRESS`: track progress from 0 to 1;
 - `COMPASS`: car direction in degrees, 0° is for North, 90° for East, default format is `COMPASS`;
 
-##### Fuel consumption stuff (WIP, formulas might be reworked):
+##### Fuel consumption stuff (WIP, formulas might be reworked)
 
 - `FUEL_BURNT`: fuel burnt in liters, in this session;
 - `FUEL_BURNT_TOTAL`: fuel burnt in liters, in total;
@@ -301,7 +301,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `FUEL_ESTIMATE_LAPS`: estimate distance in laps, from session average consumption;
 - `FUEL_ESTIMATE_LAPS_TOTAL`: estimate distance in laps, from total average consumption;
 
-#### Racing things:
+#### Racing things
 
 - `POSITION`: position in the race, starting from 1;
 - `LAP_TIME`: current lap time in seconds, default format for this and other times is “LAP_TIME”;
@@ -311,7 +311,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `LAPS_COUNT`: amount of laps driven;
 - `FLAG_TYPE`: type of currently shown racing flag (exactly the same as the one in track conditions);
 
-##### Not related to car:
+##### Not related to car
 
 - `AMBIENT_TEMPERATURE`: ambient (air) temperature, °C;
 - `ROAD_TEMPERATURE`: road temperature, °C;
@@ -323,11 +323,11 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `TIME_MINUTES`: numbers of minutes, with `INPUT_MOD = 60` by default;
 - `TIME_SECONDS`: numbers of seconds, with `INPUT_MOD = 60` by default.
 
-### Format:
+### Format
 
 To use certain types of inputs, like the ones returning lap times, properly for digital displays, some formatting is necessary. Such types usually have it set by default, but you can override that behaviour, or make regular input formatted. More information is available [here](Cars-–-Digital-instruments).
 
-### More complex expressions:
+### More complex expressions
 
 With CSP 0.1.77 it is now possible to have inputs referring to other inputs and using expressions. First of all, to refer to another input you can create new shared inputs:
 

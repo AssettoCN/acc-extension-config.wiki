@@ -1,6 +1,6 @@
 Tracks now can override collision parameters for different meshes. Apart from obvious uses like making low-friction wall or super-bouncy ground mesh, more importantly this also can be useful for adjusting collision softness. Softer collision can be a better approximation of, for example, a tyre wall, but harded collision in a different case can help with cars falling through objects if colliding at high speeds.
 
-### Syntax:
+### Syntax
 
 All the parameters are optional (but if you’re using `MAX_DEPTH`, add at least one other parameter, at least `INTENSITY = 1`):
 

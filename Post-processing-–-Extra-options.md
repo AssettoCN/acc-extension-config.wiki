@@ -4,7 +4,7 @@ Assetto Corsa uses YEBIS for post-processing, and although post-processing filte
 
 <a href="https://gfycat.com/MerryGrandGuineafowl"><img src="https://thumbs.gfycat.com/MerryGrandGuineafowl-size_restricted.gif" width="400" ></a>
 
-### Adjust size of metering area for auto-exposure:
+### Adjust size of metering area for auto-exposure
 
 ```ini
 [EXT_AUTO_EXPOSURE]
@@ -13,7 +13,7 @@ METERING_AREA_OFFSET = 0.0, 0.1  ; offset from center, same units
 METERING_AREA_DEBUG = 0          ; set to 1 to see that area highlighted
 ```
 
-### Color grading (aka color look up tables):
+### Color grading (aka color look up tables)
 
 ```ini
 [EXT_COLOR_GRADING]
@@ -24,7 +24,7 @@ FILE = 'data:image/png;base64,iVBORw0KGgoAAAAN…'
 
 For `FILE`, you can either use file name of a PNG image located in “system/cfg/ppfilters”, or you can encode it in [base64](http://b64.io/) and use that base64 PNG URL. Image can be either in common CM-compatible format, [like so](http://api.unrealengine.com/udk/Three/rsrc/Three/ColorGrading/RGBTable16x1.png), or it could be a HaldCLUT image. If it doesn’t load, try saving it in more regular PNG format, like 24 bpp (48 bpp is supported with 0.1.41).
 
-### Extra color transformations:
+### Extra color transformations
 
 Unlike color grading, which is applied to LDR image (after tonemapping, where brightest area is regular white), these transformations are applied before tonemapping, to HDR image. Order matters, set by section indices.
 

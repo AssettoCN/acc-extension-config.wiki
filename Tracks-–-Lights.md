@@ -1,6 +1,6 @@
 There are two ways to add a light source to a track: simply specify `[LIGHT_...]` with position and direction for a single light source or use `[LIGHT_SERIES_...]` to automatically generate a bunch of lights based on geometry (for example, one for each lamp post).
 
-### Syntax for single light:
+### Syntax for single light
 
 There are three ways of setting a single light. Firstly, with position and direction (you can use Object Inspector to quickly find out position, just click anywhere and copy coordinates):
 
@@ -35,7 +35,7 @@ With all three ways, default direction is down:
 DIRECTION = 0, -1, 0
 ```
 
-### Syntax for light series:
+### Syntax for light series
 
 With lights series approach, lights can be generated from meshes, or you can list a bunch of them at once. Here is the second way. In this example, all lights will be pointing downwards:
 
@@ -88,7 +88,7 @@ DIRECTION_OFFSET = 0, -0.4, 0
 
 Value of `DIRECTION_OFFSET` would simply be added to the resulting direction, skewing it slightly. `DIRECTION_ALTER`, on the other hand, sort of re-orients the whole thing. With `DIRECTION_ALTER = 0, 0, -1` lights would be turned 180° and work backwards, with `DIRECTION_ALTER = 1, 0, 0` lights would turn 90° along vertical axis, with `DIRECTION_ALTER = 0, 1, 0` 90° along horizontal axis.
 
-### Syntax for both light series and regular lights with their default values:
+### Syntax for both light series and regular lights with their default values
 
 ```ini
 [LIGHT_..., LIGHT_SERIES_...]
@@ -171,7 +171,7 @@ SHADOWS_EXTRA_BLUR =
   - `SHADOWS_EXP_FACTOR`: exponential factor for shadows;
   - `SHADOWS_EXTRA_BLUR `: set to 1 to apply extra blur to shadows.
 
-### About splitting into groups:
+### About splitting into groups
 
 Both `[LIGHT_...]` with mesh and `[LIGHT_SERIES_...]` with meshes split their meshes into groups. The basic principle is simple: starting with zero groups, for each vertex, find nearest group. If it’s closer than certain distance, add it to that group. Instead, create a new group. That threshold distance can be controlled:
 
@@ -190,13 +190,13 @@ UV_FILTER_1 = 0.8, 0.81, 0.1, 0.1
 
 First two values define coordinates of left top corner of an area, and second two are for the size of that area. Only vertices within that area will be taken into account.
 
-### Light Maker:
+### Light Maker
 
 There is a small app which can help you set individual lights called Light Maker. It was originally added to showcase [bounced light capabilities](https://youtu.be/R9gsC5vB1Eg?t=44), but it could be useful for setting up lights in general as well. You can copy resulting light to clipboard and paste it to the config, or copy a light from config and paste it to Light Maker (simply focus its window and press Ctrl+V).
 
 I’ll add a more advanced editor a bit later.
 
-### About performance:
+### About performance
 
 Key thing about performance is that amount of lights is not an issue in itself, the main problem comes from how many pixels on a screen are affected by how many lights. 10 lights each affecting just a few percents of a screen area are better than a single light affecting whole screen. And by "affecting" I don’t mean only "lighting up" — think of [a box encoding a light source and aligned with world coordinates](https://www.shadertoy.com/view/WdjSRK). Any pixels within that box will be affected by the light. For that reason, please keep lights smaller, and especially avoid combining wide angles and long distances, those cause that box to grow fast.
 
@@ -207,7 +207,7 @@ A few other tips:
 - Volumetric lights and long speculars are expensive;
 - Shadows are not only expensive, but also limited in number, so it’s better to disable them where possible or switch them to static and lower resolution.
 
-### About shadows:
+### About shadows
 
 Shadows are only available for spot lights with an angle below 180°. If you have a light with an angle above 180°, you can get shadows by using `SHADOWS_SPOT` to override and set a smaller angle only for shadows, although it’s only applicable in rare cases where there would be no shadows outside of that `SHADOWS_SPOT`. Here is example of a such light:
 
@@ -225,7 +225,7 @@ So, as usual, it’s all about compromises and finding that middle ground that w
 
 Keep in mind that there are only 15 slots for high resolution shadows and 16 slots for low resolution ones, so it might be a good idea to set some lights with low resolution shadows to make sure there’ll be a free slot. If there would be way too many lights with shadows, only closest to camera ones would get shadows.
 
-### About moving lights:
+### About moving lights
 
 You can get light to move with [animated objects](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Tracks-%E2%80%93-Animated-objects):
 

@@ -6,7 +6,7 @@ Whole configuration consists of two parts, first is for general display setup (t
 
 Hint: to light it up at night, use the material in a separate MATERIALS_ADJUSTMENT section with some emissive, use the mesh in DISPLAY section
 
-### Syntax (general):
+### Syntax (general)
 
 ```ini
 [DISPLAY_...]
@@ -35,7 +35,7 @@ OUTPUT_CHROMATIC_ABERRATION = 0.0 ; increase to add that nasty chromatic aberrat
 
 And then, for the whole thing to work, in the same section add mode settings.
 
-### Syntax (camera mode):
+### Syntax (camera mode)
 
 ```ini
 [DISPLAY_...]
@@ -67,11 +67,11 @@ CAMERA_2_FOV = 35
 
 Currently, active camera is the nearest one. The way it works, let’s say, for example, you have a bunch of TVs all over the track. You can set them with a single `[DISPLAY_...]` and then add a camera next to each of those TVs. Having nearest camera active ensures driver would get a proper view for whatever TV they’re closest to currently, and yet at its core it’s a single entity, single rendering pass, single texture combination, so everything is clean and optimized.
 
-### About processing distance:
+### About processing distance
 
 Cameras and displays only work if they’re not too far away from camera. You can’t have a camera showing things from 10 km away, that’s a pretty important limitation and is entirely intentional. Even now, AC has all those optimizations with LODs and what not, and those cameras need to consider that and not just make whole thing visible, otherwise it would be terrible for performance. Plus, CSP recently got that chunk optimization simply removing remote geometry from scene tree to save some time on processing, and I hope later I could add more things there, ideally unloading resources from VRAM or maybe even RAM too. Of course, having cameras showing stuff from 10 km away would break all that.
 
-### Digital screen shader:
+### Digital screen shader
 
 As you can see on that introduction GIF, it’s not just showing an image, but also has that pixel pattern, messes up colors with grazing angles and what not. That is not because of `[DISPLAY_...]`, but because of custom material `[Material_DigitalScreen]` from `common/materials_track.ini`.
 
@@ -109,7 +109,7 @@ AreaMaskTotalSize = 2048, 2048
 ScreenScale = 1024
 ```
 
-### Features to add later:
+### Features to add later
 
 - More modes: something programmable, slideshow, ideally also would be great to be able to play a video;
 - More camera modes and movements;

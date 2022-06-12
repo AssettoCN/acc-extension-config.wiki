@@ -1,6 +1,6 @@
 Model replacements allow to remove, replace or insert bits of 3D models. For example, could be useful for tweaking original Kunos models without editing any KN5 files (for example, adding street lights). Another possible application is to replace car parts for certain skins, so, for example, certain skin could have something like different rims.
 
-### Syntax:
+### Syntax
 
 ```ini
 [MODEL_REPLACEMENT_...]
@@ -38,7 +38,7 @@ If you’re replacing some exterior part of a car, keep in mind lower LOD models
 
 *Config templates are configs with some helpful stuff in them, allowing to set things up faster and easier, generating most of boilerplate automatically.*
 
-### Custom rims (common/custom_rims.ini):
+### Custom rims (common/custom_rims.ini)
 
 Helps to quickly replace rims for a car, needs a KN5 with a single wheel, which should be aligned like that:
 

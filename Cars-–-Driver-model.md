@@ -1,6 +1,6 @@
 Few options affecting driver model.
 
-### Shadowed driver:
+### Shadowed driver
 
 If you’re not using [vertex ambient occlusion](https://github.com/ac-custom-shaders-patch/acc-bakeryoptix), another way to stop driver head from glowing (without occlusion it looks way too bright from exterior cameras) is to set a virtual occlusion sphere above driver head:
 
@@ -12,7 +12,7 @@ RADIUS_INNER = 1    ; inner fully shadowed radius
 RADIUS_OUTER = 1.6  ; outer not-at-all shadowed radius
 ```
 
-### Replace driver model:
+### Replace driver model
 
 This particular tweak can be useful for a custom skin using a different driver model:
 

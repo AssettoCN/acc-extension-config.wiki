@@ -1,6 +1,6 @@
 You can set new analog instruments with extended config, unlimited amount, with various customizations. Any input from [this list](Cars-–-Instruments-inputs) is supported.
 
-### Syntax:
+### Syntax
 
 ```ini
 [ANALOG_INDICATOR_...]
@@ -41,7 +41,7 @@ MIN_VALUE = 60
 
 Keep in mind that new inputs system has a lot of other options like `INPUT_MIN`, `INPUT_MAX`, `INPUT_MOD` and `INPUT_STALLED_VALUE` allowing to make that needle move more accurately. 
 
-### Tips:
+### Tips
 
 - Use `INPUT_DEBUG` to make sure input values map to dials properly;
 - With `POS_OFFSET_START` and `POS_OFFSET_END`, you can fix positioning of needle, or add movement. Or even replace rotation with movement alone;

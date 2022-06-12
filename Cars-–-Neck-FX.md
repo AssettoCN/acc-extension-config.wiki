@@ -1,6 +1,6 @@
 With these options, you can alter how head of the driver moves in first person view, with Neck FX enabled.
 
-### Syntax:
+### Syntax
 
 ```ini
 [NECK]
@@ -13,6 +13,6 @@ PAN_LIMIT = 0.15, 0.1               ; boundary for panning, in X and Y direction
 
 You can change those settings during the race or replay to adjust them more nicely.
 
-### Guessing:
+### Guessing
 
 Y value of `LOOK_BACK_OFFSET` for open wheelers is 0.07 by default. Also, `PAN_LIMIT` is 0.08, 0.06. Everything else is how it shows in **Syntax** section.

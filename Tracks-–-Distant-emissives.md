@@ -4,7 +4,7 @@ New glow consists of two parts, smaller dot in the center and much larger billbo
 
 ![img](https://acstuff.ru/patch/screens/03_Distant%20emissives%20in%20fog.jpg)
 
-### Syntax:
+### Syntax
 
 ```ini
 [INCLUDE: common/materials_track.ini]

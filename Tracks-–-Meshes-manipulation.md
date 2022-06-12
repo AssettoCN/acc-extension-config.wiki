@@ -1,6 +1,6 @@
 Ideally these things would be done in 3D editor instead, but sometimes it might not be possible, like when making a track for an existing track.
 
-### Smoothing normals:
+### Smoothing normals
 
 Helps to fix an issue with some of surfaces of a track not being smooth. It becomes especially noticeable with Rain FX where reflections in puddles break apart. Now there is a quick and easy way to fix it with a config.
 
@@ -23,7 +23,7 @@ PRECISION = 0.01
 NORMAL_CONTRIBUTION = 0
 ```
 
-### Normals alteration:
+### Normals alteration
 
 This one, for example, can be used to reorient normals of tree leaves so they would face upwards.
 
@@ -43,7 +43,7 @@ MESHES = flat.trees.?
 OFFSET = 0, 1e9, 0
 ```
 
-### Meshes splitting:
+### Meshes splitting
 
 Splits meshes into separate elements. Use with extreme caution: it would increase number of draw calls, which isn’t always a good idea.
 
@@ -72,7 +72,7 @@ MESHES = PitwallSpotLightsGlass
 NAME_FORMAT = PitwallSpotLightsGlass_{NearestPitStop}
 ```
 
-### Meshes subdivision:
+### Meshes subdivision
 
 With distant geometry some huge low-poly meshes acting both as distant geometry and underlying ground can cause issues, like on Shuto. This thing can help.
 
@@ -91,7 +91,7 @@ MESHES = material:mat_main_background
 ITERATIONS = 2
 ```
 
-### Wrapping meshes:
+### Wrapping meshes
 
 For animating objects their meshes have to be wrapped in nodes, but if track KN5 was saved as track everything will be flatten. In general I would recommend to save dynamic objects in separate KN5 saved as car, but if that’s not an option you can instead wrap existing flattened meshes into a node:
 

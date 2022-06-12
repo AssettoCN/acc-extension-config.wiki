@@ -40,7 +40,7 @@ In appearing window, pick the type and enter the ID (which is the name of the fo
 - **Clean installation** option: turn it on to suggest users to use clean installation for the new update (will make it a default option);
 - Switch in the top right corner: turn it off to hide entry from registry completely.
 
-### Very important tip:
+### Very important tip
 
 If you want users to be able to download updates automatically, I would like to ask you to use something Content Manager is able to download from smoothly and reliably. Here are some of recommended ways:
 
@@ -55,7 +55,7 @@ If you want users to be able to download updates automatically, I would like to 
 
 Of course, there are a few websites for hosting mods for Assetto Corsa, but unfortunately they’re not compatible with Content Manager, so if reuploading is not an option, it might be better to set updates to work in limited mode. But I would highly recommend to reupload updates in such case.
 
-### Other tips:
+### Other tips
 
 - If you have several cars, tracks or apps in the same archive, create an entry only for the first one, and put others in “Other IDs” section. Or, of course, you could set separate entries if you have extra time, but there wouldn’t be a lot of advantage.
 - Content Manager caches information about updates in “%LOCALAPPDATA%\AcTools Content Manager\Temporary\CUP” (just copy-paste this path to Windows Explorer, it’ll find the right folder) for a few hours. To check if update works, delete that folder and restart the app.

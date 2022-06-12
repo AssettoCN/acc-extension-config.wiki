@@ -1,6 +1,6 @@
 Originally, AC has `lights.ini` allowing you to make things glow depending on conditions (two conditions, in fact, headlights and brake lights). But if you’d like to set things in more details, now patch has more options.
 
-### Syntax:
+### Syntax
 
 ```ini
 [EMISSIVE_REVERSE_0]
@@ -13,7 +13,7 @@ LOCATION = REAR             ; light location used for damage and light guessing,
 ACT_AS_HEADLIGHTS = 0       ; if set to 1, emissiveness is raised when camera is caught in car’s headlights
 ```
 
-### Supported types:
+### Supported types
 
 - `EMISSIVE_LIGHT_N`: headlights, default location is FRONT;
 - `EMISSIVE_BRAKE_N`: brake lights, default location is REAR;
@@ -26,7 +26,7 @@ ACT_AS_HEADLIGHTS = 0       ; if set to 1, emissiveness is raised when camera is
 - `EMISSIVE_HIGHBEAM_N`: active only with lights in low beam state (either of them added would automatically disable patch trying to tweak emissiveness of `lights.ini` lights for low/high beams);
 - `EMISSIVE_EXTRA_A_N`, `EMISSIVE_EXTRA_B_N`, `EMISSIVE_EXTRA_C_N`, `EMISSIVE_EXTRA_D_N`: four extra emissive objects for any custom need, each with its own shortcut to switch on an off, with replay and online support.
 
-### Supported types for interior indicators (default location is `NONE`):
+### Supported types for interior indicators (default location is `NONE`)
 
 - `EMISSIVE_HAZARD_N`: hazards (like that red button on dashboard);
 - `EMISSIVE_HANDBRAKE_N`: handbrake indicator;
@@ -45,7 +45,7 @@ ACT_AS_HEADLIGHTS = 0       ; if set to 1, emissiveness is raised when camera is
 - `EMISSIVE_GEAR_…_N`: triggered with a specific 1…9 gear;
 - `EMISSIVE_OPENDOORS_N`: triggered if doors are opened.
 
-### Custom inputs:
+### Custom inputs
 
 Emissives support custom inputs. You can find more information [here](Cars-–-Instruments-inputs).
 
@@ -61,7 +61,7 @@ COLOR = 25, 0, 0
 
 Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGHT_N` syntax for now, until I rewrite guesser to work with new emissive types. That part is such a mess at the moment.
 
-### Other parameters:
+### Other parameters
 
 - `TOGGLE_VISIBILITY = 0`: set to 1 and mesh would disappear if inactive;
   - `TOGGLE_VISIBILITY_INVERSE = 0`: set to 1 to inverse behavior of `TOGGLE_VISIBILITY`;
@@ -83,7 +83,7 @@ edit 28.01.2021:
 
 With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a single mesh to act as turning signal, brakes light and parking (rear) light. Or, with `FALLBACK_BRAKES_COLOR` and `FALLBACK_BRAKES_COLOR_HIGHER`, you can set a mesh to act as reverse light, but once brake pedal is pressed, reverse light would turn red.
 
-### Blinking, option A:
+### Blinking, option A
 
 It so happened that now, there are two ways to make emissive blink. Should’ve named the second (B) option differently… First one is good to use with turn signals or indicators: unless some opposite input is triggered, it would finish blinking loop with given amount of times (in most cases, 1). Second option would just shut down emissive without finishing the sequence.
 
@@ -94,7 +94,7 @@ It so happened that now, there are two ways to make emissive blink. Should’ve 
 
 (`REPEAT_FREQUENCY_HZ` and `REPEAT_FREQUENCY_HAZARDS_HZ` are wrong, patch accidentally divides their values by two, that behavior is kept for compatibility.)
 
-### Blinking, option B:
+### Blinking, option B
 
 That option won’t finish a sequence once light is off, and with LUT support is meant for something more visual, like slowly fading in and out neon lights:
 
@@ -103,7 +103,7 @@ That option won’t finish a sequence once light is off, and with LUT support is
 
 Here is an example on how to use blinking pattern: [config of BMW E30 Drift](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/bmw_m3_e30_drift.ini#L21).
 
-### Animated turn signals:
+### Animated turn signals
 
 For animated turn signals, you can set a range of meshes to work (similar to how RPM series instrument works, just split your turn signal mesh into pieces). To specify them, use either:
 
@@ -125,7 +125,7 @@ Which would search for same three meshes, but with `RANGE_NAMES`, you can use di
 - `SMOOTH_IN = 1`: turn on in animated fashion;
 - `SMOOTH_OUT = 0`: turn off in animated fashion (cars usually don’t do that).
 
-### Couple of small hints:
+### Couple of small hints
 
 - Each time patch parses color value, it checks for fourth number and multiplies color by it, so, if you want to make it brighter, just add fourth value different from 1;
 - Although you could use `BLINKING_PATTERN` for extra lights as well, it’s better to use `BOUND_TO` instead, as it would ensure lights are in sync with emissives;

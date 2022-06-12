@@ -7,7 +7,7 @@ New shader for brake discs, with anisotropic lighting, dynamic wear and new heat
 
 Patch would go and find all meshes using `ksBrakeDisc` shader, and switch it to `ksBrakeDiscFX`, adding a few parameters for the whole thing to work. If you’re using `ksBrakeDisc` for something else, you can disable the whole thing with settings:
 
-### Basic settings (recommended to change if needed):
+### Basic settings (recommended to change if needed)
 
 ```ini
 [BRAKEDISC_FX]
@@ -35,7 +35,7 @@ RIM_HEIGHT = 0.2   ; distance between surface of brake disc and vertical surface
 
 To customize front or rear discs separately, use `[BRAKEDISC_FX_FRONT]` or `[BRAKEDISC_FX_REAR]`. Settings given as an example are default values in most cases.
 
-### Debug settings:
+### Debug settings
 
 ```ini
 [BRAKEDISC_FX]
@@ -50,7 +50,7 @@ WEAR_FORCE = 0.5  ; force certain wear level
 GLOW_FORCE = 0.5  ; force certain glow level
 ```
 
-### Other settings (not that recommended to change):
+### Other settings (not that recommended to change)
 
 ```ini
 OVERRIDE_NORMAL_MAP = 1   ; set to 0 to use original normal map
@@ -68,10 +68,10 @@ SPECULAR = 0.5, 1               ; specular intensity
 
 Please avoid editing those, especially material settings, unless you need to recreate some unusual material. If it’s a regular metal or ceramic disc and default settings are not good, let’s discuss it instead. I would really want to see AC content becoming more standardised.
 
-### Guessing:
+### Guessing
 
 By default, patch would assign ceramic brakes to racing cars and open wheelers no earlier than 1990, and some sporty cars made after 2004–2010.
 
-### Features to add later:
+### Features to add later
 
 - Adjust wear intensity.

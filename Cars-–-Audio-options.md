@@ -1,6 +1,6 @@
 With patch, you can alter volume or pitch of specific audio events, alter events’ input parameters, or use extra parameters in your soundbank.
 
-### Syntax:
+### Syntax
 
 That’s how volumes can be adjusted:
 
@@ -98,7 +98,7 @@ ENGINE_EXT_BOOST = 1  ; for exterior engine sound, “boost” input, same as in
 ENGINE_INT_BOOST = 1  ; for interior engine sound, “boost” input, same as in turbo event
 ```
 
-### New sound events:
+### New sound events
 
 Patch adds new car sound event as well:
 
@@ -112,7 +112,7 @@ Also, there are some events which could be customized in soundbank, but if they�
 - `/wiper_int`: sound of moving wipers car for interior cameras; 
   - Parameters: `state` for animation status, to sync wipers movement with sound.
 
-### Features to add later:
+### Features to add later
 
 - More events to adjust;
 - New car sound events (?);

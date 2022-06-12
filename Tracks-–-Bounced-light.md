@@ -20,7 +20,7 @@ So here is the first drawback: for tunnels and underpasses to work, light map sh
 
 Second drawback is of similar nature: whole thing works primarily with a single layer tracks. I think that’s why no other game really used that trick, as long as you get, like, two stories building, whole thing falls apart. Thankfully in AC 98% of tracks are flat, so it works just fine. And there is a few extra options that might help to deal with some of more complicated cases, but it’s far from perfect, at least at the moment.
 
-### Syntax:
+### Syntax
 
 For any `…_MATERIALS`, there is also `…MESHES`, like `SURFACE_MESHES`; both could be used at the same time.
 
@@ -61,13 +61,13 @@ CLIP_BASE_Y = 500
 That’s all for basic setup! Hopefully any of that made sense. Oh, and one important tip: please make sure to add anything that is not contributing to bounced light to `OBJECT_MATERIALS`, that might save a lot of time when rendering light map.
 
 
-### Features to add later:
+### Features to add later
 
 - Option for track light to keep it enabled only if bounced light is disabled, as a fix for tunnels.
 
 # Extras
 
-### Caustics:
+### Caustics
 
 <img src="https://files.acstuff.ru/shared/SOUG/20220611-180033.png" width=380>
 
@@ -79,7 +79,7 @@ CAUSTICS = 1
 CAUSTICS_SCALE = 1  ; optionally, adjust caustics intensity
 ```
 
-### Extra clip planes:
+### Extra clip planes
 
 As a strange solution for multi-level tracks, with bridges and what not, there is one possible solution at the moment: define a new clip plane with new clip points, limited in space. If camera would end up below that plane, extra clip points will be added. Here is an example, let’s say I want to make this tunnel on Nordschleife to have a nice bounced light on the ceiling while still not breaking bounced light for everything above it.
 
@@ -107,7 +107,7 @@ And as soon as camera would move below that plane, its points would get applied 
 
 This hack is far from ideal, but I believe in general it might work all right, for example, with camera bound to a car which would either move above or below the bridge. Also, that jump might be smoothed out later on.
 
-### Height map:
+### Height map
 
 For the whole thing to look nicer, it needs to know distance to surface at any given point. Now, imagine there are holes in surface, or, for example, you forgot to mark some parked car as object mesh, and it’s being perceived like a major bump affecting bounced light. To try and combat this issue, Custom Shaders Patch expands depth map: basically, for each pixel, it would check all the neighbours in a certain radius and pick lower, but non-zero value (to deal with holes). But in some cases, it might reduce quality of bounced light on steep surfaces. This is how you can change that behaviour:
 

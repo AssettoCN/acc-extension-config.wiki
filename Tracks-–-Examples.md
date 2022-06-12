@@ -1,6 +1,6 @@
 Some examples of bits of track configs.
 
-### Pit doors opening if cars are present:
+### Pit doors opening if cars are present
 
 <img src="https://files.acstuff.ru/shared/DSpT/20220611-180514-g333_sachsenring-ks_bmw_m4.jpg" width=380>
 

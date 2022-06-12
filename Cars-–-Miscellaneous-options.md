@@ -1,12 +1,12 @@
 A bunch of small things that might be interesting to configure.
 
-### Windscreen banners:
+### Windscreen banners
 
 <img src="https://files.acstuff.ru/shared/PR4w/20220611-193050.png" width=380>
 
 If your car has a semi-transparent windscreen banner, consider using `[Material_WindscreenBanner]` from “materials_interior.ini”. It would arrange everything including proper RainFX integration, optional background blurring, colorful shadows and ambient and masking pass.
 
-### Meshes with delayed render for interior cameras:
+### Meshes with delayed render for interior cameras
 
 ```ini
 [INTERIOR_DELAYED_RENDER]
@@ -16,7 +16,7 @@ MATERIALS = shader:ksWindscreen?, shader:ksBrokenGlass?
 
 These meshes would be rendered last, that way they wouldn’t cause problems with ExtraFX and such.
 
-### Side bits of glass:
+### Side bits of glass
 
 <a href="https://acstuff.ru/u/comparison/APi" title="Click to see the comparison"><img src="https://files.acstuff.ru/shared/bhrc/20220611-211044-ks_silverstone1967-lotus_49.jpg" width=380></a>
 

@@ -4,7 +4,7 @@ Main difference from things like `[MATERIAL_ADJUSTMENT_...]` for tracks or `[EMI
 
 One consequence of that difference though is that, if you change config and remove a `[SHADER_REPLACEMENT_...]` section, it wouldn’t restore original values.
 
-### Syntax:
+### Syntax
 
 ```ini
 [SHADER_REPLACEMENT_...]
@@ -88,9 +88,9 @@ DISABLE_FAR_PLANE_CLIPPING = 1  ;* when checking visibility against camera frust
 ; * — per-object tweaks, those will not create new materials if you’re using MESHES and nothing but them.
 ```
 
-### Different modes:
+### Different modes
 
-#### Blend modes (`BLEND_MODE = …`):
+#### Blend modes (`BLEND_MODE = …`)
 
 - `OPAQUE`: regular opaque mode;
 - `ALPHA_TEST`: regular alpha test;
@@ -101,7 +101,7 @@ DISABLE_FAR_PLANE_CLIPPING = 1  ;* when checking visibility against camera frust
 
 Keep in mind, opaque and alpha test ones are the fastest, others slow things down. All but `OPAQUE`, `ALPHA_TEST` and `TRANSPARENT_AS_BLACK` might need transparency flag for the mesh (but only if you can’t move all the meshes that could be behind it above it in rendering queue, otherwise, please, avoid using transparency flag to both save performance and improve visual quality, as usual).
 
-#### Cull modes (`CULL_MODE = …`):
+#### Cull modes (`CULL_MODE = …`)
 
 - `FRONT`: regular mode, culling back side;
 - `BACK`: show back side and hide front side;
@@ -111,7 +111,7 @@ Keep in mind, opaque and alpha test ones are the fastest, others slow things dow
 
 Double sided mode will affect performance negatively by increasing surface to shade.
 
-#### Depth modes (`DEPTH_MODE = …`):
+#### Depth modes (`DEPTH_MODE = …`)
 
 - `NORMAL`: normal distance-to-camera-based occlusion mode;
 - `NORMAL_FORCED`: by default any transparent meshes (with transparent flag) ignore depth mode, which can lead to artifacts in some cases, and this value might help with it, but use it carefully, it’s not a perfect solution and has its own issues (helps with windows on Brands Hatch though);
@@ -122,7 +122,7 @@ Double sided mode will affect performance negatively by increasing surface to sh
 
 I suspect `LESSEQUAL` might be perfect for stickers on cars added with a second layer, as it wouldn’t require any offset for them to work properly.
 
-### Colors for filling missing textures:
+### Colors for filling missing textures
 
 - `txDiffuse`: white;
 - `txMaps`: white;
@@ -135,7 +135,7 @@ I suspect `LESSEQUAL` might be perfect for stickers on cars added with a second 
 - `txNormalB`: flat normal (127, 127, 255);
 - `txNormalA`: flat normal (127, 127, 255).
 
-### New parameters:
+### New parameters
 
 Custom Shaders Patch adds a few more parameters for various shaders to tweak their behavior, and `[SHADER_REPLACEMENT_...]` is perfect for setting those.
 
@@ -191,7 +191,7 @@ Supported by:
 
 Variable sets the intensity of that bounced back light. An extra tip: there is this light maker app, it can help to quickly create a spot light at camera position directed forward, just increase the range and, possibly, intensity. Great for testing here.
 
-### Comparison images:
+### Comparison images
 
 - [Regular shadows vs `DOUBLE_FACE_SHADOW_BIASED = 1`](https://acstuff.ru/u/comparison/Uab);
 - [Regular tree shadows vs `SEMITRANSPARENT_SHADOWS = 1`](https://acstuff.ru/u/comparison/i27).

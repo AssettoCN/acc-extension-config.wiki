@@ -10,7 +10,7 @@ Animations can work in two different modes:
 
   If bound to gas pedal, for example, for half-pressed pedal animation progress would be set to 50%. [LUTs and other `INPUT` options](Cars-–-Instruments-inputs) are available to scale behavior and add things like snapping to certain points of the animation).
 
-### Syntax:
+### Syntax
 
 ```ini
 [ANIMATION_...]
@@ -31,6 +31,6 @@ AFFECTS_INTERIOR_SHAPE = 0  ; force to update interior reflections mask if anima
 
 Default values are as listed above, so for minimum, you would only need `INPUT` and `FILE`. With `INPUT_AS_PROGRESS`, loop options won’t have any effect.
 
-### Features to add later:
+### Features to add later
 
 - Blending between animations (?).

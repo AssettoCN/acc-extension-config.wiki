@@ -4,7 +4,7 @@ First of all, important note: if you’re making a new track and want to animate
 
 Here is an example of an animated track, the one used in [this video](https://youtu.be/XOIRDhoIm6c): [link](https://drive.google.com/uc?id=1UywohUEgZcfv0u9-MVw49TrB-50mMfqi). Thanks to Soyo for preparing it!
 
-### Syntax:
+### Syntax
 
 Whole thing starts with this:
 
@@ -23,7 +23,7 @@ Before we move further, just a couple of things to note:
 
 - For some of those behaviours, you can use value from condition instead of a number. I marked those values with `*`. Just put a condition name instead of a number there and it’ll work.
 
-### Windmill:
+### Windmill
 
 ```ini
 [ANIMATED_...]
@@ -45,7 +45,7 @@ SPEED_MULT = 1               ; spinning speed multiplier*
 
 ² Meant for those modern windmills generating electricity. They don’t speed if wind is too strong, to make sure they wouldn’t spin to pieces.
 
-### Weather vane:
+### Weather vane
 
 ```ini
 [ANIMATED_...]
@@ -61,7 +61,7 @@ ANGLE_OFFSET = 0           ; angle offset just in case
 
 ¹ It’s all very similar to according windmill params, but since weather vanes usually react to anything, default value here is 0.
 
-### Clock needle:
+### Clock needle
 
 ```ini
 [ANIMATED_...]
@@ -73,7 +73,7 @@ SPIN_AXIS = 0, 0, 1  ; spinning axis
 LAG = 0.67           ; lag for smoother movement
 ```
 
-### Keyframe animation:
+### Keyframe animation
 
 ```ini
 [ANIMATED_...]
@@ -86,7 +86,7 @@ DURATION = 10                 ; animation duration in seconds*
 
 ¹ `PROGRESS` is meant to link animation to a certain condition instead of just looping it with a given interval. This way, you can tie animation to things like time of day, sun angle and more.
 
-### Train:
+### Train
 
 ```ini
 [ANIMATED_...]
@@ -121,13 +121,13 @@ PROGRESS_CONDITION_INPUT = MyNewCondition_TrainProgress
 
 ² `PROGRESS` is meant to link travel to a certain condition. This way, you can link it to things like time of day, sun angle and more. Not sure if it would be helpful for trains, but there could be other things traveling along certain path, right?
 
-#### Few tips on using trains from @John514:
+#### Few tips on using trains from @John514
 
 - Align trains on the Y axis;
 - Train car No. 1 must be on the bottom (towards Y');
 - The moving objects need to be rotated by 90d on the X axis.
 
-### Conditional animation:
+### Conditional animation
 
 This one would be chosen if either `POSITION`, `ROTATION` or `SCALE` is set. Here, position, scale and rotation angle all can be set using track condition or expression.
 

@@ -103,7 +103,7 @@ DISPLAY_VALUE_IN_BRACKETS=0 ; 1 - displays value in brackets next to name in set
 
 ---
 
-### Steering ratio setup adjustments** (note: breaks AI and animations, so not recommended)
+### Steering ratio setup adjustments** (note breaks AI and animations, so not recommended)
 #### Broken/unsupported as of May 2022
 
 Example implementation:
@@ -157,7 +157,7 @@ HELP=NULL
 
 ---
 
-### Damper Lookup tables for cars using DWB2 suspension (Note: motion ratio will be applied to dampers)
+### Damper Lookup tables for cars using DWB2 suspension (Note motion ratio will be applied to dampers)
 Example implementation:
 
 *suspensions.ini*

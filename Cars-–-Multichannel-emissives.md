@@ -28,14 +28,14 @@ This new parameter is the main part of the whole multi-channel emissive thing. N
 
 So if you’re working on let’s say a new car, instead of separating the mesh in pieces, you now can just draw a custom `txEmissive` and make a mask brake lights in red channel, rear lights in green, reverse in blue and turning lights in alpha, and that’s it! And you can also, of course, make it blurry or something like that, to add some nice falloff towards boundaries.
 
-### How to use it:
+### How to use it
 
 There are two general ways to use it. 
 
 - If you’re making new car and creating new `txEmissive` to it, easiest way might be to just install those new shaders for ksEditor and even vanilla AC as well. You can get them [here](https://github.com/ac-custom-shaders-patch/sdk-shaders) (look at `X releases` link at the top to download);
 - Or, you can use config to define areas procedurally. No need for extra textures, and including `common/custom_emissive.ini` template can make it much easier to work with. But I think if you’re making a new car, creating a small `txEmissive` texture could be easier, more flexible and, possibly, produce better results.
 
-### Mirroring:
+### Mirroring
 
 Left and right turning signals should be independant, how to fit all that in four channels? Well, those meshes are usually symmetrical, so what we can do here, we can highlight both turning lights on texture in alpha-channel (for `ksEmissive3`) and then enable a special parameter `emMirrorChannel3As4`, setting it to 1. Then, shader will use `ksEmissive4` instead of `ksEmissive3` for those pieces of mesh which are located on the right side of a car.
 
@@ -44,12 +44,12 @@ Another thing to consider here though: it might have a problem locating that rig
 - `emMirrorDir`: direction to which mirroring should occur. Set to `(1, 0, 0)` for default right-left mirroring. But again, that direction is relative to mesh orientation (first value is for X, second for Y and third for Z);
 - `emMirrorOffset`: offset for mirroring. For example, that piece of dashboard with left/right turning lights might need a value like 0.5 here, so mirroring plane would go in-between the indicators.
 
-### Other parameters:
+### Other parameters
 
 - `emSkipDiffuseMap`: set to 1 to not take diffuse color into account when calculating emissive color. With it, you can make black surfaces glow! And, of course, you can use it with `emChannelsMode` set to 0 as well, so `txEmissive` will set color.
 - `emAlphaFromDiffuse`: by default shader will take alpha from `txNormal`, acting similar to `ksPerPixelNM`. With this parameter set to 1, it will instead take alpha from `txDiffuse`.
 
-### How to use those channels in config:
+### How to use those channels in config
 
 For tracks, as you might imagine, it’s as straightforward as it can be. Just use a different variable name in your `MATERIAL_ADJUSTMENT` section:
 
@@ -139,14 +139,14 @@ Two more things before we dive in:
 
 - I recommend to use something more advanced for editing configs than regular notepad. My personal favourite at the moment is [Visual Studio Code](https://code.visualstudio.com/), free and with a lot of extensions. Install [this one](https://marketplace.visualstudio.com/items?itemName=acarreiro.calculate), bind it to some hotkey and you’ll be able to calculate selected text right here without needing to copy it to some calculator. Not that it’s needed often, but when it is needed, saves quite a lot of time.
 
-### Basic `[CustomEmissive]` parameters:
+### Basic `[CustomEmissive]` parameters
 
 - `Debug` (default value is 0.0): increase to add different colored emissive values to different channels, to see what’s what;
 - `MirrorDir` (default value is `(1, 0, 0)`): sets direction for mirroring;
 - `MirrorOffset` (default value is 0.0): sets offset for mirroring;
 - `CompatibleWithPBRGlass` (default value is 0): set to 1 to make the whole thing compatible with `[Material_Glass]`;
 
-### Extra helpful mixins for `[CustomEmissive]`:
+### Extra helpful mixins for `[CustomEmissive]`
 
 - `@ = CustomEmissive_SkipDiffuseMap`: skips diffuse map, setting `SkipDiffuseMap` to 1.
 
@@ -185,7 +185,7 @@ Two more things before we dive in:
 - `@ = AlphaFromTxDiffuse`: sets `emAlphaFromDiffuse` to 1, to use alpha-channel from txDiffuse.
   
 
-### Procedural masks:
+### Procedural masks
 
 There are three main types of masks. You can define one area of each type for each channel. Channels go from 0 to 3, all channels except 0 could be marked as mirrored.
 
@@ -267,7 +267,7 @@ Types are:
 
   - `Opacity`: this value goes from 0 to 1, altering intensity multiplier of resulting area.
 
-### Additional vertex masks:
+### Additional vertex masks
 
 For some extra mind bending cases, there is a fourth option, vertex masks. Sometimes, rarely, there might be a particularly nasty mesh with no unique UV mapping. Can’t really do much with those, but with `CustomEmissive_VertexMask`, it’s possible to define up to a four points, one for each channel. The way it would work, shader will find a point given piece of mesh is closer to and use corresponding channel in there. You would need to use something like `StartWithWhite = 1` or `@ = CustomEmissive_CoverAll` on top of that for both channels, so it would cover everything and then get limited by `CustomEmissive_VertexMask`. If point for channel is not defined in `CustomEmissive_VertexMask` parameters, that channel won’t be affected. Example for rear turning lights of Mustang 2015:
 
@@ -277,7 +277,7 @@ For some extra mind bending cases, there is a fourth option, vertex masks. Somet
 
 Points are set in mesh coordinates, I find it quickest to just try and guess those values.
 
-### How masks are applied step by step, and how it could be changed:
+### How masks are applied step by step, and how it could be changed
 
 How much trouble instead of just making a texture, heh. And there is more. Different types of masks can combine in different ways. To visualize it, keep it mind how the whole thing is calculated, step by step:
 
@@ -315,7 +315,7 @@ How much trouble instead of just making a texture, heh. And there is more. Diffe
 
 - And, for last step, it would apply masks based on diffuse luminocity or alpha, set by `@ = CustomEmissive_UseDiffuseLuminocity` or `@ = CustomEmissive_UseDiffuseAlpha`.
 
-### Overlapping or not overlapping masks:
+### Overlapping or not overlapping masks
 
 Another thing, you can change how masks interact with each other. By default, all masks are acting separately, meaning they can overlap, and one area can act as both, let’s say, turning light and reverse light. In some specific cases though, it’s handy to be able to change this behaviour with those settings:
 
@@ -332,7 +332,7 @@ PolySubtractNext = 1
 @ = CustomEmissive_Poly, Channel = 1, P1 = "133, -10", P2 = "178, 328", P3 = "600, 328", P4 = "600, -10" ; apart from an area with turning lights
 ```
 
-### Rectangular areas as one general mask:
+### Rectangular areas as one general mask
 
 You saw that E30 dashboard, right? With that smooth circular backlit, [a few paragraphs ago](https://i.imgur.com/I6QzTGZ.jpg)? It wouldn’t really work like that: if those areas would be set in subtractive mode, they would only subtract area for a certain channel. Well, there is another option to change that: `UseAreasAsMask = 1`. With it, rectangular areas will be used as a simple mask for the whole thing. And there is another mixin to make using it even simpler, `@ = CustomEmissive_AreaMask`. You don’t even need to set channels with it, just use it up to four times to mask whole emissive thing. And it sets `StartWithWhite` and `UseAreasAsMask` automatically. So here is actual E30 config:
 
@@ -386,7 +386,7 @@ Turning lights have some special parameters too:
 - `HeadlightsIntensity`: emissive intensity with turning lights off, but headlights on;
 - `BrakingLightsIntensity`: emissive intensity with turning lights off, but brakes on.
 
-### Other lights:
+### Other lights
 
 - `@ = Headlights`;
 - `@ = ParkingLights`: the ones at the back active with headlights;
@@ -398,7 +398,7 @@ Turning lights have some special parameters too:
 
 More types and options will be added soon.
 
-### Dashboard lights:
+### Dashboard lights
 
 All dashboard lights mixins are based on `@ = DashIndicator` mixin, with these parameters:
 
@@ -468,7 +468,7 @@ Also, there is no need to track emissive channels: mixin “MultiItem” automat
 
 Just as a reminder, you can use Object Inspector to quickly find out coordinates for those areas. Saves massive amount of time.
 
-### Other options:
+### Other options
 
 - `UseEmissive0AsFallback` (default is 0): set to 1 to use everything untouched by other items as mask for channel #0, or set to `COVER_ALL` for channel #0 to affect everything;
 - `SkipEmissiveMap` (default is 1): skip emissive map completely;
@@ -502,6 +502,6 @@ There was a problem with some indicators on texture which are not being used (so
   <a href="https://i.imgur.com/Gi7wOIa.png" target="_blank"><img src="https://i.imgur.com/Gi7wOIa.png" width="240" /></a>
   <a href="https://i.imgur.com/kNvWvbI.png" target="_blank"><img src="https://i.imgur.com/kNvWvbI.png" width="240" /></a>
 
-### Conclusion:
+### Conclusion
 
 If you read all the way through here, I’m surprised and impressed, and if not, I completely understand. Considering how bad I am at writing things in English (writing this took me at least four hours), I hope at least 1/3 of it made any sense… If you have any suggestions on how to rewrite it to make it easier to understand, please let me know.

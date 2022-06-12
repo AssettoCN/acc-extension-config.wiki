@@ -4,7 +4,7 @@ Look, behavior and lifespan of particles could be adjusted for different collide
 
 Since most settings are collider-specific, you can also set them in data/colliders.ini.
 
-### Syntax for extended config:
+### Syntax for extended config
 
 ```ini
 [PARTICLES_FX]
@@ -17,10 +17,10 @@ COLLIDER_1_SPARKS_AS = IRON ; material tags for COLLIDER_0 in colliders.ini
 
 POST_COMMENT
 
-### Guessing:
+### Guessing
 
 Settings listed in **Syntax** paragraph are the ones used by default for all cars.
 
-### Features to add later:
+### Features to add later
 
 - LIST_OF_FEATURES.

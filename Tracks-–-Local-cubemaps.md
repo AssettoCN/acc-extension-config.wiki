@@ -8,7 +8,7 @@ And this is how this glass looks with local cubemap:
 
 <a href="https://gfycat.com/CooperativeDelectableGrunion"><img src="https://thumbs.gfycat.com/CooperativeDelectableGrunion-size_restricted.gif" width="400" ></a>
 
-### Syntax:
+### Syntax
 
 ```ini
 [LOCAL_CUBEMAP_...]
@@ -45,7 +45,7 @@ POSITION_2 = 10, 1, 300  ; position of third mirror
 
 And cubemap will move to the position which is closer to viewer.
 
-### Important tips:
+### Important tips
 
 - Don’t worry about static cubemaps with changing time of day: even static ones will update from time to time to follow changing lighting conditions.
 - Please remember about performance. Avoid using high resolution, dynamic, lighting or cars unless needed.

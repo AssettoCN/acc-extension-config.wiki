@@ -1,6 +1,6 @@
 Some settings related to wheels.
 
-### Base tyre dimensions:
+### Base tyre dimensions
 
 By default CSP uses physics dimensions to estimate tyre size, but those don’t always match visuals. With these settings it’s possible to override those. Dimensions will be used, for example, by Skidmarks FX and Particles FX, so it’s a good idea to make sure they match.
 
@@ -16,7 +16,7 @@ RIM_OFFSET = 0.05     ; Rim offset
 ; DEBUG = 1           ; Uncomment to show debug outlines, helps with calibrating dimensions
 ```
 
-### Skidmarks FX:
+### Skidmarks FX
 
 ```ini
 [SKIDMARKS_FX]
@@ -36,14 +36,14 @@ COLOR_BASE = '#131419'  ; Base color
 COLOR = '#131419'       ; Accent color
 ```
 
-### Tyres FX:
+### Tyres FX
 
 TODO
 
-### Procedural normal textures:
+### Procedural normal textures
 
 TODO
 
-### Shadowed wheels:
+### Shadowed wheels
 
 TODO

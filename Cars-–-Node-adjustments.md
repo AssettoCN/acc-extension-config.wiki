@@ -1,6 +1,6 @@
 Could be used to activate or deactivate nodes (think of them as parents to meshes and other nodes) or move them somewhere else. For example, one good use is to move to COCKPIT_HR some interior mesh which was accidentally left “outside”.
 
-### Syntax:
+### Syntax
 
 ```ini
 [NODE_ADJUSTMENT_...]

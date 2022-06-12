@@ -1,6 +1,6 @@
 This is a temporary and somewhat hacky approach, doesn’t allow to define new digital instruments, but instead, only to replace text on original Kunos instruments defined in “data/digital_instruments.ini”.
 
-### Syntax:
+### Syntax
 
 ```ini
 [DI_DRIVEN_TOTAL_...]
@@ -27,7 +27,7 @@ Other values (in application order):
 - `UPPER_BOUND`: optionally limits maximum value to avoid overflowing;
 - `OUTPUT_MULTIPLIER`: multiplier for value (and again, `INPUT_MULT` might be a better option);
 
-### Formats:
+### Formats
 
 With `DIGITAL_ITEM_NUMBER_FORMAT` you can set format for value. It could be one of keywords for specially prepared formats, or basic C-style format string. Or, even more basic, in case “%” sign is missing, it’s parsed as follows:
 
@@ -70,6 +70,6 @@ Special formats:
   ```
 
 
-### Features to add later:
+### Features to add later
 
 - Add new digital instruments implementation not relying on original one.

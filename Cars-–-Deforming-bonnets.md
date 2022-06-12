@@ -2,7 +2,7 @@ Simple trick of moving vertices of bonnets and boot lids, giving them that damag
 
 ![In action](https://i.imgur.com/3nGbge1.png)
 
-### Syntax:
+### Syntax
 
 ```ini
 [DEFORMING_HOOD]
@@ -28,11 +28,11 @@ All sizes are in meters. As usual with visual stuff, nothing physically accurate
 
 Be careful, noise gets offset from car to car to keep it more varied, so don’t rely on its specific arrangement too much.
 
-### Guessing:
+### Guessing
 
 Some cars don’t need it as they have wide front bumpers, for example. Safer to set it by hand, it doesn’t take a lot of time to do too. So, no guessing.
 
-### Features to add later:
+### Features to add later
 
 - Doors?
 - Bumpers?

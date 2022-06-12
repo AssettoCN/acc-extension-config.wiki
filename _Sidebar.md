@@ -36,7 +36,7 @@
 - [About Guessed Configs](Cars-–-About-guessed-configs)
 - [Tips and Tricks](Cars-–-Tips-and-tricks)
 
-##### Instruments:
+##### Instruments
 
 - [General Options](Cars-–-Instruments-options)
 - [Analog Instruments](Cars-–-Analog-instruments)
@@ -49,7 +49,7 @@
 - [Multichannel Emissives](Cars-–-Multichannel-emissives)
 - [Vintage Tachometers](Cars-–-Vintage-tachometers)
 
-##### Miscellaneous:
+##### Miscellaneous
 
 - [Audio](Cars-–-Audio-options)
 - [Brake Disc FX](Cars-–-Brake-Disc-FX)

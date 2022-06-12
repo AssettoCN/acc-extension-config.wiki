@@ -1,6 +1,6 @@
 Track configs can define conditions and use them as inputs for intensity of dynamic lights, blending between different values of material variables, parameters for custom audio events and more.
 
-### Syntax:
+### Syntax
 
 ```ini
 [CONDITION_...]
@@ -34,7 +34,7 @@ LUTs can be referring to a file instead of being inlined, with the same format o
 
 For more examples check out “config/tracks/common/conditions.ini”.
 
-### Complex expressions:
+### Complex expressions
 
 When referring a condition, or setting INPUT value of a condition, it’s now possible to refer to other previously defined conditions in an expression form:
 
@@ -88,7 +88,7 @@ Available functions:
   - `clamp(x, min, max)`: returns `x` if it’s between `min` and `max`, otherwise returns `min` or `max`, whatever is closer;
   - `remap(x, a, b, c, d)`: if `x` equals `a`, returns `c`, if it’s `b`, returns `d`, otherwise linearly interpolates between `c` and `d` (without clamping).
 
-### Available inputs:
+### Available inputs
 
 - `TIME`: time of day in seconds from 00:00 to 23:59, rounded.
 

@@ -57,7 +57,7 @@ FIX_WINDSCREENS = 1  ; By default CSP would try to automatically find and apply 
                      ; shader for windscreen materials, set this to 0 to disable
 ```
 
-### Extra switches parameters:
+### Extra switches parameters
 
 ```ini
 [EXTRA_SWITCHES]
@@ -73,7 +73,7 @@ Available flags:
 - `NEURAL_GEAR_ONLY`: switch can be toggled (or held) only while car is in neutral gear;
 - `REQUIRES_BRAKE`: switch requires brakes to be pressed to change its state.
 
-### Lighting tweaks:
+### Lighting tweaks
 
 ```ini
 [LIGHTING]

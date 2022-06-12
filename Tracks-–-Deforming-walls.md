@@ -1,6 +1,6 @@
 Visually deforming walls can be a good thing to set if you’re using [soft wall colliders](Tracks-–-Collision-parameters) on your track. Note that for them to work you need to enable [extended track physics](Tracks-–-Enabling-extended-physics).
 
-### Syntax:
+### Syntax
 
 ```ini
 ; data/surfaces.ini:

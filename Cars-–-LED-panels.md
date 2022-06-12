@@ -4,7 +4,7 @@ LED panels can help to set those things showing race position and driver name an
 
 Unlike original “digital_panels.ini”, this option would work in replays (also, it supports [any other input type](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Cars-%E2%80%93-Instruments-inputs)). But the main difference is that it uses dynamic texture instead of floating digits, so it can fit bent surfaces better, and doesn’t require special parent nodes for digits placement.
 
-### Important note:
+### Important note
 
 Before we move further, I would first like to go into a bit of depth on how it works and how to use it. The way it works, it’s a dynamic texture, background is transparent and digits or letters use a specified color. This means there are two ways you can get it to work:
 
@@ -12,7 +12,7 @@ Before we move further, I would first like to go into a bit of depth on how it w
 
 - Instead, you can use `ksPerPixelMultiMap_emissive` shader, and assign dynamic texture to `txEmissive` slot! You don’t need to change model to replace shader, simple `[SHADER_REPLACEMENT_...]` tweak would work nicely. This way, you wouldn’t need to edit any models. You might wander how it could work if `txDiffuse` would be applied to resulting emissive breaking LEDs shape — well, good news, there is a parameter to disable that `txDiffuse` interference!
 
-### Syntax:
+### Syntax
 
 ```ini
 [LED_PANEL_...]
@@ -45,7 +45,7 @@ ROLE_1 = POSITION     ; second role
 ROLE_DURATION = 3     ; how much time in seconds each role lasts
 ```
 
-### About LED masks and `MASKS_PACK`:
+### About LED masks and `MASKS_PACK`
 
 Masks are black and white textures marking with white areas to glow. They’re very similar to textures used in `texture\display_panel` (although they will be drawn on a dynamic texture instead of appearing in 3D space). However, because now letters can also be used, they have an extra feature added to save both space on disk and VRAM during the race. You can prepare a single high-resolution mask with all the LEDs and then make masks for letter and digits in much lower resolution, just roughly covering areas with target LEDs. It can save a lot of bytes without any sacrifice of quality, and might even make preparing masks easier. [Here is an example pack](https://drive.google.com/uc?id=1q2o7dgODEJGCIlz9i_2YZdid3DDmbSgS) from [RSS GT-M Bayro 6](https://racesimstudio.com/gtm-bayro-6) (thanks to Scott Shaw for the permission to use it as an example).
 
@@ -63,7 +63,7 @@ For flashing stage, approach is similar:
 - If `FLASHING_APPLY_MASK` is set to 1, it would use mask similar to non-flashing stage;
 - Otherwise, it would just use a texture as if mask isn’t there.
 
-### About roles:
+### About roles
 
 Currently, there are three types of roles:
 
@@ -94,7 +94,7 @@ Currently, there are three types of roles:
   ROLE_0_NUMBER_FORMAT = 3.0
   ```
 
-### About `ksPerPixelMultiMap_emissive` and shader replacement:
+### About `ksPerPixelMultiMap_emissive` and shader replacement
 
 Here is an example of how you can change a shader and set it to glow with a config:
 
@@ -109,7 +109,7 @@ PROP_... = ksEmissive, 100, 100, 100
 
 For more information on the whole thing, [take a look at this](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/General-%E2%80%93-Shader-replacements).
 
-### Few tips:
+### Few tips
 
 - If you want to make flashing color brighter, simply reduce brightness of base color and raise emissive;
 - If there was some old texture in texture slot, digits would be drawn on top of it;

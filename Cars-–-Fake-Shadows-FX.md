@@ -2,7 +2,7 @@ Since v0.1.37, Fake Shadows FX in Custom Shaders Patch bakes car shadows (which 
 
 By default CSP caches shadows for cars (so every skin would use the same shadow), and use all non-transparent shadow casting meshes for baking.
 
-### Syntax:
+### Syntax
 
 ```ini
 [FAKE_SHADOWS_FX]

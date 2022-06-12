@@ -3,7 +3,7 @@ On the right-hand side you can see all the prepared documentation for some of th
 ### For a list of all available `CONDITION`s
  [conditions.ini](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/tracks/common/conditions.ini)
 
-### Configs with comments to read through:
+### Configs with comments to read through
   <sub>_These configs are auto-downloaded, you likely have a copy of them in `assettocorsa\extension\config\tracks\loaded`_ </sub>
 
 <p>These can act as a reference for implementing certain features, if their documentation doesn't make sense to you</p>
