@@ -1,4 +1,4 @@
-Some general extended physics options. All of these should go to “surfaces.ini”:
+Some general extended physics options. All of these are for “surfaces.ini”:
 
 ```ini
 [_EXTENSION]

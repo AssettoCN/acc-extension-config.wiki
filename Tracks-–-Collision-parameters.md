@@ -2,9 +2,11 @@ Tracks now can override collision parameters for different meshes. Apart from ob
 
 ### Syntax:
 
-Add this in `surfaces.ini`. All the parameters are optional (but if you’re using `MAX_DEPTH`, add at least one other parameter, at least `INTENSITY = 1`):
+All the parameters are optional (but if you’re using `MAX_DEPTH`, add at least one other parameter, at least `INTENSITY = 1`):
 
 ```ini
+; data/surfaces.ini:
+
 [COLLISION_PARAMS_...]
 MESHES = ?WALL?        ; Names of meshes to get new parameters
 COLLIDERS = CAPSULE_?  ; Names of geometric colliders

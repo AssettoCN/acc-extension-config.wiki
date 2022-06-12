@@ -3,6 +3,8 @@ Originally, only type of collider available for tracks in AC is mesh collider, w
 ### Syntax:
 
 ```ini
+; data/surfaces.ini:
+
 [_EXTENSION]
 COLLIDER_DEBUG = 1  ; If set to 1, outlines of colliders will be highlighted (also, if set, live
                     ; reload for colliders would be available as well)

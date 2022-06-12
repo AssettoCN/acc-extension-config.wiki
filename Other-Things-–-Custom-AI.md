@@ -142,7 +142,7 @@ struct cai_car_public_data {
   float3 look;
   float3 up;
   float3 position;
-  std::array<float, 5> car_damage;
+  float car_damage[5];
   bool is_braking;
 }
 ```
