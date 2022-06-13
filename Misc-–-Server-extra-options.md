@@ -32,8 +32,8 @@ NO_BACK_TO_PITS_OUTSIDE_OF_PITS = 1  ; Same, but only if car is not in its pits 
 ; Available since 0.1.78:
 INVALIDATE_LAP_TIME_IN_PITS = 1      ; Invalidate lap time if car ever goes through pits (for tracks with
                                      ; pitlane surfaces not marked as invalid)
-REQUIRED_MODULES = weather_fx        ; Optional list of required modules (just use the names of their 
-                                     ; configs), if set, live setting changes are disabled
+REQUIRED_MODULES = lighting_fx, weather_fx  ; Optional list of required modules (just use the names of
+                                     ; their configs), if set, live setting changes are disabled
 REQUIRE_NEW_LAP_FOR_DRIVETHROUGH_PENALTY = 1 ; If set, drivers getting drivethrough penalty wouldn’t be
                                      ; able to just reverse back and do it here and now
 HIDE_MAP = 1                         ; Hides default AC map app (users could still use third-party apps)

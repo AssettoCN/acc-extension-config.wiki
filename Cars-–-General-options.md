@@ -57,22 +57,6 @@ FIX_WINDSCREENS = 1  ; By default CSP would try to automatically find and apply 
                      ; shader for windscreen materials, set this to 0 to disable
 ```
 
-### Extra switches parameters
-
-```ini
-[EXTRA_SWITCHES]
-SWITCH_A = Fog lights
-SWITCH_B = Secondary horn   ; Specify roles of different switches for them to be shown during 
-                            ; loading
-SWITCH_B_FLAGS = HOLD_MODE  ; Comma-separated switch flags
-```
-
-Available flags:
-- `HOLD_MODE`: switch is active only while button is held;
-- `STATIONARY_ONLY`: switch can be toggled (or held) only while car is stationary;
-- `NEURAL_GEAR_ONLY`: switch can be toggled (or held) only while car is in neutral gear;
-- `REQUIRES_BRAKE`: switch requires brakes to be pressed to change its state.
-
 ### Lighting tweaks
 
 ```ini

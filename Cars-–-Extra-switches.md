@@ -6,8 +6,8 @@ Since 0.1.76, extra switches can also be configurable:
 
 ```ini
 [EXTRA_SWITCHES]
-SWITCH_A = Role   ; role of a switch shown during loading (optional)
-SWITCH_A_FLAGS =  ; switch flags (optional)
+SWITCH_A = Role   ; Role of a switch shown during loading (optional)
+SWITCH_A_FLAGS =  ; Switch flags (optional)
 ```
 
 Available switch flags:
