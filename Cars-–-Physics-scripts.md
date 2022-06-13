@@ -94,4 +94,4 @@ More functions will be added soon.
 
 ### Lua introduction
 
-[Here](https://github.com/ac-custom-shaders-patch/acc-lua-sdk) is an introduction in Lua scripting. Some more examples can be found [here](https://github.com/ac-custom-shaders-patch/acc-lua-examples).
+[Here](https://github.com/ac-custom-shaders-patch/acc-lua-sdk) is an introduction in Lua scripting. Some more examples can be found [here](https://github.com/ac-custom-shaders-patch/acc-lua-examples/tree/main/cars_physics).
