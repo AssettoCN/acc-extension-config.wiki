@@ -113,12 +113,12 @@ Double sided mode will affect performance negatively by increasing surface to sh
 
 #### Depth modes (`DEPTH_MODE = …`)
 
-- `NORMAL`: normal distance-to-camera-based occlusion mode;
 - `NORMAL_FORCED`: by default any transparent meshes (with transparent flag) ignore depth mode, which can lead to artifacts in some cases, and this value might help with it, but use it carefully, it’s not a perfect solution and has its own issues (helps with windows on Brands Hatch though);
-- `OFF`: mesh can’t be occluded or wouldn’t occlude anything, if it’s rendered last, it would show on top, if it’s rendered first, everything would be drawn over it;
-- `NOWRITE`: mesh can be occluded by others, but it itself wouldn’t occlude anything;
-- `LESSEQUAL`: mesh can occlude other meshes if they’re in exactly the same spot (replacing regular `<` in "new distance to camera < old distance to camera" by `≤`);
-- `LESSEQUAL_NOWRITE`: same as `NOWRITE`, but with `≤`.
+- `OFF`: or 'DEPTH_OFF' - mesh can’t be occluded or wouldn’t occlude anything, if it’s rendered last, it would show on top, if it’s rendered first, everything would be drawn over it;
+- `NOWRITE`: or 'DEPTH_NOWRITE' or 'READONLY' or 'READ_ONLY' mesh can be occluded by others, but it itself wouldn’t occlude anything;
+- `LESSEQUAL`: or 'DEPTH_LESSEQUAL' mesh can occlude other meshes if they’re in exactly the same spot (replacing regular `<` in "new distance to camera < old distance to camera" by `≤`);
+- `LESSEQUAL_NOWRITE`: or 'DEPTH_LESSEQUAL_NOWRITE' or 'LESSEQUAL_READONLY' or 'LESSEQUAL_READ_ONLY'
+- `NORMAL`: !!! (not sure if this works) - normal distance-to-camera-based occlusion mode
 
 I suspect `LESSEQUAL` might be perfect for stickers on cars added with a second layer, as it wouldn’t require any offset for them to work properly.
 
