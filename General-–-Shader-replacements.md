@@ -118,9 +118,10 @@ Double sided mode will affect performance negatively by increasing surface to sh
 - `NOWRITE`: or 'DEPTH_NOWRITE' or 'READONLY' or 'READ_ONLY' mesh can be occluded by others, but it itself wouldn’t occlude anything;
 - `LESSEQUAL`: or 'DEPTH_LESSEQUAL' mesh can occlude other meshes if they’re in exactly the same spot (replacing regular `<` in "new distance to camera < old distance to camera" by `≤`);
 - `LESSEQUAL_NOWRITE`: or 'DEPTH_LESSEQUAL_NOWRITE' or 'LESSEQUAL_READONLY' or 'LESSEQUAL_READ_ONLY'
-- `NORMAL`: !!! (not sure if this works) - normal distance-to-camera-based occlusion mode
+- `NORMAL`: !!! (not sure if this works) - normal distance-to-camera-based occlusion mode (edit by leBluem: its not mentioned in code)
 
 I suspect `LESSEQUAL` might be perfect for stickers on cars added with a second layer, as it wouldn’t require any offset for them to work properly.
+
 
 ### Colors for filling missing textures
 
