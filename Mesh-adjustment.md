@@ -14,10 +14,10 @@ CAST_SHADOWS = 1
 ```
 
 For nodes:
-'''ini
+```ini
 [NODE_ADJUSTMENT_...]
 NODES = some_node
 MOVE_TO = some_other_node         ; this or 
 MOVE_IN_FRONT = some_other_node   ; that
 IS_ACTIVE = 1
-'''
+```
