@@ -92,9 +92,11 @@ struct cai_car_data {
   uint lap_time_ms;
   uint best_lap_time_ms;
   float drivetrain_torque;
-  float spline_position;   /* position on AI spline (fast_lane.ai) */
-  float collision_depth;   /* current collision depth in meters */
-  uint collision_counter;  /* increments on collisions */
+  float spline_position;      /* position on AI spline (fast_lane.ai) */
+  float collision_depth;      /* current collision depth in meters */
+  uint collision_counter;     /* increments on collisions */
+  uint wheels_valid_surface;  /* if Nth bit is set, Nth wheel is on valid 
+      track surface; 15 (1|2|4|8) if all wheels are on valid surface */
 }
 
 struct cai_wheel_data {
