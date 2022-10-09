@@ -55,7 +55,7 @@ struct cai_car_controls {
   bool autoblip_active;
 
   float3 teleport_pos; /* three floats, 12 bytes in total */
-  float3 teleport_dir;
+  float3 teleport_dir; /* note: wrongly inverted before 0.1.79 */
 }
 ```
 
@@ -96,7 +96,8 @@ struct cai_car_data {
   float collision_depth;      /* current collision depth in meters */
   uint collision_counter;     /* increments on collisions */
   uint wheels_valid_surface;  /* if Nth bit is set, Nth wheel is on valid 
-      track surface; 15 (1|2|4|8) if all wheels are on valid surface */
+      track surface; 15 (1|2|4|8) if all wheels are on valid surface; added
+      in 0.1.79. */
 }
 
 struct cai_wheel_data {
