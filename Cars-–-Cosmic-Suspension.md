@@ -171,6 +171,7 @@ New headers:
 ```
 
 *bumpstops.ini* (please see base documentation in Cars - Suspension)
+
 New headers:
 ```ini
 [FRONT_C0] ;FRONT_0 format for simple dampers, add the C for coilover, make sure index matches suspensions.ini index
@@ -186,6 +187,7 @@ LUT=stillsameasbasedocs.lut
 ---
 
 *setup.ini*
+
 To go along with above suspensions.ini example:
 ```ini
 [SPRING_RATE_LR_C0] ;C0 for coilover 0
