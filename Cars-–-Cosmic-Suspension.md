@@ -9,16 +9,16 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 Example implementation (note: may not load in-game if copy and pasted directly, it is simply to show the parameters):
 ```ini
 [_EXTENSION]
-TORQUE_MODE_EX=2 ;highly recommended
+TORQUE_MODE_EX=2                ;highly recommended
 
-;[ODE] ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
+;[ODE]                          ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
 ;ERP=0.3 ;this should be the AC default
 ;CFM=1 ;*10^-7
 
 [REAR] ;or front
 TYPE=COSMIC
 RIM_OFFSET=0.00                 ;same as KS
-BASEY=0.0	                ; Distance of CG from the center of the wheel in meters. Rear Wheel Radius+BASEY=Rear CoG Actual CG height =(FWR+FBasey)+(RWR+Rbasey))/CG_LOCATION%      ;same as KS
+BASEY=0.0	                ;Distance of CG from the center of the wheel in meters. Rear Wheel Radius+BASEY=Rear CoG Actual CG height =(FWR+FBasey)+(RWR+Rbasey))/CG_LOCATION%      ;same as KS
 TRACK=1.5                       ;same as KS
 HUB_MASS=50                     ;same as KS *but see notes below
 TOE_OUT=0.0004                  ;nearly same as KS (increases length of tie rod instead of moving it)
