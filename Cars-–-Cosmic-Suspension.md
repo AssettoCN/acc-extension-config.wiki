@@ -2,6 +2,8 @@
 
 Note: only recommended for adept physics developers - cosmic removes many development boundaries, but this means it is quite easy to overstep them (and e.g. cause the game to crash). Additionally, Assetto Corsa's (relatively low) default physics rate means that certain suspension types will not function well. The more complicated and stiff the linkage, the more difficulty the (Open Dynamics Engine) physics solver will have. Visit the CSP Discord for development support.
 
+Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or Cphys code (see Suspension docs).
+
 *suspensions.ini*
 
 Example implementation (note: may not load in-game if copy and pasted directly, it is simply to show the parameters):
