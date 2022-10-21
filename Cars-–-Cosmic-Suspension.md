@@ -1,5 +1,4 @@
-### New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
-
+### CSP v1.80+ New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
 *suspensions.ini*
 
 Example implementation (note: may not load in-game if copy and pasted directly, it is simply to show the parameters):
