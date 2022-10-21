@@ -169,7 +169,7 @@ New headers:
 
 [FRONT_0_BLOWOFF]
 ```
-
+---
 *bumpstops.ini* (please see base documentation in Cars - Suspension)
 
 New headers:
