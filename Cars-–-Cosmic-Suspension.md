@@ -1,7 +1,3 @@
-Placeholder
-
----
-
 ### New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
 
 *suspensions.ini*
@@ -136,7 +132,7 @@ END_VMAX=0.10
 BUMPSTOP_GAP=0.020
 PARITY=0                        ;not mirrored as there's only one heave spring
 ELECT_LOG=HEAVE
-FLIP_PRELOAD=1 ;this can flip the sign of the preload and bumpstop gaps in the setup menu so that they stay positive (recommended for a pull-damper)
+FLIP_PRELOAD=1 ;this can flip the sign of the preload in the setup menu, see setup.ini entry below for explanation
 
 ;[REAR_SPRING_0] ;simple springs can also be added
 ;PULL_FORCE=1
@@ -162,4 +158,95 @@ FLIP_PRELOAD=1 ;this can flip the sign of the preload and bumpstop gaps in the s
 ;END_RATE=1000000
 ;END_VTAPER=0.02
 ;END_VMAX=0.10
+```
+
+---
+
+*dampers.ini* (please see base documentation in Cars - Suspension)
+New headers:
+```ini
+[FRONT_0] ;increase index for every damper on the car (including both coilovers and simple dampers)
+
+[FRONT_0_BLOWOFF]
+```
+
+*bumpstops.ini* (please see base documentation in Cars - Suspension)
+New headers:
+```ini
+[FRONT_C0] ;FRONT_0 format for simple dampers, add the C for coilover, make sure index matches suspensions.ini index
+DEFAULT=1 ;same as base docs
+STACK=2 ;same as base docs
+
+[FRONT_C0_0]
+LUT=sameasbasedocs.lut
+[FRONT_C0_1]
+LUT=stillsameasbasedocs.lut
+```
+
+---
+
+*setup.ini*
+To go along with above suspensions.ini example:
+```ini
+[SPRING_RATE_LR_C0] ;C0 for coilover 0
+SHOW_CLICKS=0
+TAB=SUSPENSION
+NAME=Spring Rate LR
+LUT=suspension_springs.lut
+POS_X=0
+POS_Y=8
+HELP=Null
+
+[DJ4_LENGTH_OFFSET_LR]
+SHOW_CLICKS=0
+TAB=SUSPENSION
+NAME=Pushrod Length Rear
+MIN=-100 ;0.1mm
+MAX=100  ;0.1mm
+STEP=2   ;0.1mm
+POS_X=0.5
+POS_Y=7
+HELP=NULL
+
+[SPRING_PRELOAD_LR_C1] ; spring gap flipped sign 0.1mm - can use preload inversely to gap a spring, in this case, "preload" actually is being used for the spring gap, hence the flipped value in the suspensions.ini
+SHOW_CLICKS=0
+TAB=SUSPENSION HEAVE
+NAME=Spring Gap
+MIN=-200 ;0.1mm
+MAX=700
+STEP=1
+POS_X=0
+POS_Y=4
+HELP=HELP_HF_TRAVEL_RANGE
+
+[BUMPSTOP_LR_C1] ; rubber
+SHOW_CLICKS=0
+TAB=SUSPENSION HEAVE
+NAME=Bump Rubber R
+LUT=bs_setup.lut
+POS_X=1
+POS_Y=3
+HELP=HELP_HR_WHEELRATE
+
+[BUMPSTOP_GAP_LR_C1] ; rubber gap
+SHOW_CLICKS=0
+TAB=SUSPENSION HEAVE
+NAME=Bump Rubber Gap
+MIN=0  ;mm
+MAX=70 ;mm
+STEP=1 ;mm
+POS_X=1
+POS_Y=4
+HELP=HELP_HF_TRAVEL_RANGE
+
+[BUMPSTOP_NUM_LR_C1] ; rubber stack #
+SHOW_CLICKS=0
+TAB=SUSPENSION HEAVE
+NAME=Bump Rubber Stack
+MIN=1
+MAX=4
+STEP=1
+POS_X=0.5
+POS_Y=5
+HELP=Null
 ```
