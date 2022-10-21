@@ -1,4 +1,4 @@
-### CSP v1.80+ New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
+### CSP v1.79+ New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
 *suspensions.ini*
 
 Example implementation (note: may not load in-game if copy and pasted directly, it is simply to show the parameters):
@@ -31,7 +31,7 @@ BODY_1_POS=0.8, 0.2, 0.4
 
 HJ0=ROCKER_HINGE ; hinge joints can be used for many different things, in this case, as a rocker arm hinge
 HJ0_BODY_B=ROCKER ; if BODY_A is not listed, it is assumed to be CHASSIS, and if BODY_B is not listed, it is assumed to be HUB_L. This is true for all joint types
-HJ0_POS0=0.6, 0, 1 ;POS_A and POS_B will alternatively work in CSP v1.81 and later. Position relative to wheel (same as KS)
+HJ0_POS0=0.6, 0, 1 ;POS_A and POS_B will alternatively work in CSP v1.80 and later. Position relative to wheel (same as KS)
 HJ0_POS1=0.6, 0.1, 1
 PARITY=-1 ;-1 means mirrored left and right, 0 means left only, 1 means right only
 
@@ -62,7 +62,7 @@ DJ3_KP=1 ; indicate that this joint is kingpin top - used for steering axis
 
 STEER_JOINT_0=STEER_LINK ;tie rods
 ;STEER_JOINT_0_BODY_A=CHASSIS2
-STEER_JOINT_0_POS0=0.7, 0.0, -0.2 ;car side (body A is chassis in this case). POS_A & POS_B will work in 1.81
+STEER_JOINT_0_POS0=0.7, 0.0, -0.2 ;car side (body A is chassis in this case). POS_A & POS_B will work in 1.80
 STEER_JOINT_0_POS1=0.05, 0.0, -0.2 ;tire side (body B is the hub)
 
 DJ4=PUSHROD ;distance joint being used as a pushrod from the hub to the rocker
@@ -103,7 +103,7 @@ RATE=200000			;N/m
 BODY_B=ROCKER                   ;HUB_L by default
 PRELOAD=0.0			;meters
 PRELOAD_FORCE=2400		;N - this can be used in cases where spring length is desired to always be the same at static ride height, regardless of the spring used. In this case, the car is using a pushrod for ride height and it is desired that the dampers stay at "design" length, so preload force is used.
-POS0=0.5, 0.1, 0.5	        ;POS_A and POS_B in 1.81+
+POS0=0.5, 0.1, 0.5	        ;POS_A and POS_B in 1.80+
 POS1=0.7, 0.1, 0.1
 MIN_LENGTH=0.3		;minimum length of the damper (where it hits the hard stops and limits suspension travel)
 MAX_LENGTH=0.5		;maximum length of the damper
