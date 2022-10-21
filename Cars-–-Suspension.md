@@ -337,7 +337,7 @@ HELP=HELP_LF_TRAVEL_RANGE
 *suspensions.ini*
 
 Example implementation (note: may not load in-game if copy and pasted directly, it is simply to show the parameters):
-```
+```ini
 [REAR] ;or front
 TYPE=COSMIC
 RIM_OFFSET=0.00 ;same as KS
