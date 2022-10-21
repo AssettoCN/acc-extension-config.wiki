@@ -329,5 +329,4 @@ POS_X=0
 POS_Y=2
 HELP=HELP_LF_TRAVEL_RANGE
 ```
-
-```
+---
