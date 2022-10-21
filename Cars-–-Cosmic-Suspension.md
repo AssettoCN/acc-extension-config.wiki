@@ -7,7 +7,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 ---
 *suspensions.ini*
 
-Example implementation (note: may not load in-game if copy and pasted directly, it is simply to show the parameters):
+Example implementation (note: may not load in-game if copy and pasted directly, as the geometry coordinates were blindly altered, it is simply to show the parameters):
 ```ini
 [_EXTENSION]
 TORQUE_MODE_EX=2                ;highly recommended
