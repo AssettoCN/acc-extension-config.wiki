@@ -17,28 +17,28 @@ TORQUE_MODE_EX=2 ;highly recommended
 
 [REAR] ;or front
 TYPE=COSMIC
-RIM_OFFSET=0.00 ;same as KS
-BASEY=0.0	 ; Distance of CG from the center of the wheel in meters. Rear Wheel Radius+BASEY=Rear CoG Actual CG height =(FWR+FBasey)+(RWR+Rbasey))/CG_LOCATION% ;same as KS
-TRACK=1.5 ;same as KS
-HUB_MASS=50 ;same as KS *but see notes below
-TOE_OUT=0.0004 ;nearly same as KS (increases length of tie rod instead of moving it)
-STATIC_CAMBER=-2 ;same as KS
+RIM_OFFSET=0.00                 ;same as KS
+BASEY=0.0	                ; Distance of CG from the center of the wheel in meters. Rear Wheel Radius+BASEY=Rear CoG Actual CG height =(FWR+FBasey)+(RWR+Rbasey))/CG_LOCATION%      ;same as KS
+TRACK=1.5                       ;same as KS
+HUB_MASS=50                     ;same as KS *but see notes below
+TOE_OUT=0.0004                  ;nearly same as KS (increases length of tie rod instead of moving it)
+STATIC_CAMBER=-2                ;same as KS
 
-BODY_0_NAME=ROCKER ;rigid bodies can be defined starting from #0. Pre-existing bodies include HUB_L, HUB_R, and CHASSIS.
-BODY_0_MASS=0.2 ;mass of body in kg
-BODY_0_INERTIA=0.1, 0.05, 0.1 ;inertia box of body - not particularly necessary for most applications
-BODY_0_POS=0.6, 0.1, 0.1 ;typically best to put this at the body's center of mass. Coordinates are relative to the wheel.
-BODY_0_MIRROR=1 ;0 to disable mirroring to the other side of the car laterally
+BODY_0_NAME=ROCKER              ;rigid bodies can be defined starting from #0. Pre-existing bodies include HUB_L, HUB_R, and CHASSIS.
+BODY_0_MASS=0.2                 ;mass of body in kg
+BODY_0_INERTIA=0.1, 0.05, 0.1   ;inertia box of body - not particularly necessary for most applications
+BODY_0_POS=0.6, 0.1, 0.1        ;typically best to put this at the body's center of mass. Coordinates are relative to the wheel.
+BODY_0_MIRROR=1                 ;0 to disable mirroring to the other side of the car laterally
 
 BODY_1_NAME=T_BAR
-BODY_1_MASS=0.1 ;mass doesn't necessarily have to match real component, sometimes it's better to have lighter/heavier parts for solver stability. If the part is unsprung, it is good practice to remove it from HUB_MASS in the proportion that makes sense (e.g. a wishbone would have approximately 50% of its mass removed from HUB_MASS. This is done to ensure that the unsprung mass of the car stays accurate to the desired value)
+BODY_1_MASS=0.1        ;mass doesn't necessarily have to match real component, sometimes it's better to have lighter/heavier parts for solver stability. If the part is unsprung, it is good practice to remove it from HUB_MASS in the proportion that makes sense (e.g. a wishbone would have approximately 50% of its mass removed from HUB_MASS. This is done to ensure that the unsprung mass of the car stays accurate to the desired value)
 BODY_1_INERTIA=0.0, 0.0, 0.0
 BODY_1_POS=0.8, 0.2, 0.4
 
 ;BODY_2_NAME=CHASSIS2 
-;BODY_2_MASS=500 ; all masses automatically adjust CHASSIS mass to ensure car.ini mass is obeyed			
+;BODY_2_MASS=500             ;all masses automatically adjust CHASSIS mass to ensure car.ini mass is obeyed			
 ;BODY_2_INERTIA=1,1,1
-;BODY_2_CARPOS=0,0.0,0 ; carpos is in the car reference frame, in this case, the body is being placed at the car's origin (sprung CoG)
+;BODY_2_CARPOS=0,0.0,0       ;carpos is in the car reference frame, in this case, the body is being placed at the car's origin (sprung CoG)
 ;ENGINE_TORQUE_BODY=CHASSIS2 ; this line tells the solver which body that reaction torque from the engine/wheels should get applied to. Useful and necessary for live axle designs, etc.
 
 HJ0=ROCKER_HINGE ; hinge joints can be used for many different things, in this case, as a rocker arm hinge
