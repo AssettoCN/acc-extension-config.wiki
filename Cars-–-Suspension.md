@@ -345,7 +345,7 @@ BASEY=0.0	 ; Distance of CG from the center of the wheel in meters. Rear Wheel R
 TRACK=1.5 ;same as KS
 HUB_MASS=50 ;same as KS *but see notes below
 TOE_OUT=0.0004 ;nearly same as KS (increases length of tie rod instead of moving it)
-STATIC_CAMBER=-1.7 ;same as KS
+STATIC_CAMBER=-2 ;same as KS
 
 BODY_0_NAME=ROCKER ;rigid bodies can be defined starting from #0. Pre-existing bodies include HUB_L, HUB_R, and CHASSIS.
 BODY_0_MASS=0.2 ;mass of body in kg
