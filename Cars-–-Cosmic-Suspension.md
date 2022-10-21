@@ -11,7 +11,7 @@ Example implementation (note: may not load in-game if copy and pasted directly, 
 [_EXTENSION]
 TORQUE_MODE_EX=2 ;highly recommended
 
-;[ODE] ;optional - tuning these parameters can help with stability. See [Open Dynamics Engine Manual](http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
+;[ODE] ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
 ;ERP=0.3 ;this should be the AC default
 ;CFM=1 ;*10^-7
 
