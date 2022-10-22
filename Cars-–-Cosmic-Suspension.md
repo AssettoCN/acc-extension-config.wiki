@@ -4,10 +4,10 @@ Note: only recommended for adept physics developers - cosmic removes many develo
 
 Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cphys code (see general Suspension docs).
 
-**Known Bugs:**
-* Slider joint is broken in 1.79. Fixed for 1.8.
+> **Known Bugs:**
+> * Slider joint is broken in 1.79. Fixed for 1.8.
 
---
+---
 ***Scroll to the bottom for helpful general tips.***
 
 ---
