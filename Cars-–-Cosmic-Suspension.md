@@ -8,7 +8,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 * Slider joint is broken in 1.79. Fixed for 1.8.
 
 
-**Scroll to the bottom for helpful general tips.**
+***Scroll to the bottom for helpful general tips.***
 
 ---
 Make sure to read through the entirety of each of these examples, as they have important information spread throughout.
