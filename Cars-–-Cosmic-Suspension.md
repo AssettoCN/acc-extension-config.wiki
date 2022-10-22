@@ -46,7 +46,7 @@ HJ0=ROCKER_HINGE                ;hinge joints can be used for many different thi
 HJ0_BODY_B=ROCKER               ;if BODY_A is not listed, it is assumed to be CHASSIS, and if BODY_B is not listed, it is assumed to be HUB_L. This is true for all joint types
 HJ0_POS0=0.6, 0, 1              ;POS_A and POS_B will alternatively work in CSP v1.80 and later. Position relative to wheel (same as KS)
 HJ0_POS1=0.6, 0.1, 1
-PARITY=-1                       ;-1 means mirrored left and right, 0 means left only, 1 means right only
+HJ0_PARITY=-1                       ;-1 means mirrored left and right, 0 means left only, 1 means right only
 
 ;HJ1=CHASSIS_HINGE              ;you can use hinges to create a rudimentary version of chassis flex by connecting the main chassis and sub chassis bodies with a torsion bar (shown later)
 ;HJ1_BODY_B=CHASSIS2 
