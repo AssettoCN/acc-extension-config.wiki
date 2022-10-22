@@ -8,6 +8,8 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 
 > **Known Bugs:**
 > * Slider joint is broken in 1.79. Fixed for 1.8.
+> * "Simple" damper values do not work on coilovers in 1.79. Fixed for 1.8.
+> * Coilovers require USE_DAMPER_LUTS and dampers.ini as of 1.79. Fixed for 1.8 via allowing above option.
 
 ---
 Make sure to read through the entirety of each of these examples, as they have important information spread throughout.
@@ -18,7 +20,7 @@ Example implementation (note: may not load in-game if copy and pasted directly, 
 ```ini
 [_EXTENSION]
 TORQUE_MODE_EX=2                ;highly recommended
-USE_DAMPER_LUTS=1               ;required for coilovers as of v1.79
+USE_DAMPER_LUTS=1               ;required for coilovers as of v1.79, not required as for v1.80+
 
 ;[ODE]                          ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
 ;ERP=0.3                        ;this is the AC default
@@ -156,6 +158,12 @@ BUMPSTOP_GAP=0.020
 PARITY=0                        ;not mirrored as there's only one heave spring
 ELECT_LOG=HEAVE
 FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the setup menu, see setup.ini entry below for explanation
+;DAMP_BUMP=5000                 ;N sec/m 
+;DAMP_FAST_BUMP=1000            ;Note: these lines do not work as of v1.79 but will be functional in v1.80+
+;DAMP_FAST_BUMPTHRESHOLD=0.05
+;DAMP_REBOUND=10000
+;DAMP_FAST_REBOUND=2000
+;DAMP_FAST_REBOUNDTHRESHOLD=0.10
 
 ;[REAR_SPRING_0]                ;simple springs can also be added
 ;PULL_FORCE=1                   ;this works differently to how coilovers work. It pulls from both negative and positive deflection. On coilovers, the sign is simply flipped
@@ -168,7 +176,7 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ;BUMPSTOP_LUT=(0=0|0.03=5000|0.06=20000) ;deflection(m)=force(N) lut for rubber bumpstops
 ;BUMPSTOP_GAP=0.25
 
-;[FRONT_DAMPER_0]               ;as well as simple dampers
+;[REAR_DAMPER_0]               ;as well as simple dampers
 ;DAMP_BUMP=5000                 ;N sec/m
 ;DAMP_FAST_BUMP=1000
 ;DAMP_FAST_BUMPTHRESHOLD=0.05
