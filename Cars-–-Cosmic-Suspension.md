@@ -128,7 +128,7 @@ J0_PARITY=0                     ;intentionally not mirrored as there is only one
 ;HINGE=CHASSIS_HINGE            ;hinge that torsion bar is attached to
 
 [REAR_COILOVER_0]               ;a coilover being used as a corner damper. Coilovers combine springs and dampers (with some other features). dampers.ini is required for use as of v1.79.
-PULL_FORCE=0			;1 for pull spring/damper
+PULL_FORCE=0			;1 for pull spring/damper, default 0 (normally-compressed spring/damper)
 INSTALL_RATE=4000000		;optional - installation stiffness of the coilover assembly, N/m
 RATE=200000			;N/m
 ;BODY_A=CHASSIS2                ;CHASSIS by default
@@ -172,7 +172,7 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ;DAMP_FAST_REBOUNDTHRESHOLD=0.10
 
 ;[REAR_SPRING_0]                ;simple springs can also be added
-;PULL_FORCE=1                   ;this works differently to how coilovers work. It pulls from both negative and positive deflection. On coilovers, the sign is simply flipped
+;PULL_FORCE=1                   ;default 0, this works differently to how coilovers work. It pulls from both negative and positive deflection. On coilovers, the sign is simply flipped
 ;POS0=0.7, 0.1, 0.1 	        ;chassis (body A)
 ;POS1=0.7, 0.2, 0.4	        ;t-bar
 ;BODY_A=ROCKER
