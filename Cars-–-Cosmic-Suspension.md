@@ -177,12 +177,12 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ;POS1=0.7, 0.2, 0.4	        ;t-bar
 ;BODY_A=ROCKER
 ;BODY_B=T_BAR
-;RATE=1
-;SPRING_LUT=(0.2=0|0.3=1230|0.4=2500)    ;m|N
-;BUMPSTOP_LUT=(0=0|0.03=5000|0.06=20000) ;deflection(m)=force(N) lut for rubber bumpstops
+;RATE=1                         ;N/m
+;SPRING_LUT=(0.2=0|0.3=1230|0.4=2500)    ;Optional, m|N
+;BUMPSTOP_LUT=(0=0|0.03=5000|0.06=20000) ;Optional, deflection(m)=force(N) lut for rubber bumpstops
 ;BUMPSTOP_GAP=0.25
 
-;[REAR_DAMPER_0]               ;as well as simple dampers
+;[REAR_DAMPER_0]                ;as well as simple dampers
 ;DAMP_BUMP=5000                 ;N sec/m
 ;DAMP_FAST_BUMP=1000
 ;DAMP_FAST_BUMPTHRESHOLD=0.05
