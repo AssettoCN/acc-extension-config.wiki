@@ -129,6 +129,7 @@ J0_PARITY=0                     ;intentionally not mirrored as there is only one
 ;RATE=30000                     ;Nm/deg
 ;PRELOAD=0                      ;Nm of preload to apply to hinge
 ;HINGE=CHASSIS_HINGE            ;hinge that torsion bar is attached to
+;PARITY=0
 
 [REAR_COILOVER_0]               ;a coilover being used as a corner damper. Coilovers combine springs and dampers (with some other features). dampers.ini is required for use as of v1.79.
 PULL_FORCE=0			;1 for pull spring/damper, default 0 (normally-compressed spring/damper)
