@@ -161,7 +161,7 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ;BODY_B=T_BAR
 ;RATE=1
 ;SPRING_LUT=(0.2=0|0.3=1230|0.4=2500)    ;m|N
-;BUMPSTOP_LUT=(0=0|0.03=5000|0.06=20000) ; deflection(m)=force(N) lut for rubber bumpstops
+;BUMPSTOP_LUT=(0=0|0.03=5000|0.06=20000) ;deflection(m)=force(N) lut for rubber bumpstops
 ;BUMPSTOP_GAP=0.25
 
 ;[FRONT_DAMPER_0]               ;as well as simple dampers
