@@ -11,6 +11,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 > * "Simple" damper values do not work on coilovers in 1.79. Fixed for 1.8.
 > * Coilovers require USE_DAMPER_LUTS and dampers.ini as of 1.79. Fixed for 1.8 via allowing above option.
 > * Cars with excessive necessary coilover preload will not work in 1.79. Fixed for 1.8.
+> * FLIP_PRELOAD accidentally defaults to 1. Set FLIP_PRELOAD=0 for normal behavior. Will default to 0 for 1.8.
 
 Make sure to read through the entirety of each of the following examples, as they have important information spread throughout.
 
