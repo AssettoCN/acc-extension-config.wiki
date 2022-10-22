@@ -116,6 +116,12 @@ J0_BODY_B=T_BAR
 J0_POS=0.8, 0.0, 0.4
 J0_PARITY=0                     ;intentionally not mirrored as there is only one of these parts on the car
 
+;SLIDER_0=TOOLBOX_PATH          ;slider locks 2 rigidbodies into moving along a single axis.
+;SLIDER_0_BODY_B=TOOLBOX        ;can either directly define AXIS or use POS0, POS1 to calculate it
+;SLIDER_0_AXIS=0.0,0.0,1.0
+;SLIDER_0_POS0=0,0,0            ;generated axis takes precedence over AXIS, either are fine to use
+;SLIDER_0_POS1=0,0,1
+
 ;[REAR_TORSION_0]               ;torsion bars can be used for chassis flex
 ;RATE=30000                     ;Nm/deg
 ;PRELOAD=0                      ;Nm of preload to apply to hinge
@@ -296,3 +302,5 @@ HELP=Null
 * Be mindful of movement constraints when "designing" a cosmic suspension. Ball joints only constrain translation, so rotation must be controlled by something else (another ball joint limits the rotation to only 1 axis, and another limits relative movement entirely). Distance joints are just two ball joints that are connected, so the same principles apply. Hinges are essentially just two ball joints as well (but with a memory framework that stores the axis and angle, etc).
 
 * If doing geometry that has the spring/damper connecting to one of the control arms (e.g. most DWB designs), the correct approach is to create a rigid body at the CoG of the control arm (a fair approximation is the average of the 3 corner coordinates) and then connect that body to the chassis and hub via ball joints. This is only needed if something needs to be attached to the control arm. If not, it can just be made from distance joints.
+
+* Strut suspension can be made with a slider joint, a rigid body, and a ball joint. The ball joint attaches the strut top (body) to the chassis, and the slider joint attaches the hub to the strut top.
