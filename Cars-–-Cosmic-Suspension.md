@@ -4,6 +4,8 @@ Note: only recommended for adept physics developers - cosmic removes many develo
 
 Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cphys code (see general Suspension docs).
 
+Note: Take advantage of default values! Cosmic suspension files can get very long very quickly, but many of the parameters are fine left to their defaults, which can shorten the file significantly.
+
 ---
 *suspensions.ini*
 
@@ -33,7 +35,7 @@ BODY_0_MIRROR=1                 ;0 to disable mirroring to the other side of the
 
 BODY_1_NAME=T_BAR
 BODY_1_MASS=0.1                 ;mass doesn't necessarily have to match real component, sometimes it's better to have lighter/heavier parts for solver stability. If the part is unsprung, it is good practice to remove it from HUB_MASS in the proportion that makes sense (e.g. a wishbone would have approximately 50% of its mass removed from HUB_MASS. This is done to ensure that the unsprung mass of the car stays accurate to the desired value)
-BODY_1_INERTIA=0.0, 0.0, 0.0
+BODY_1_INERTIA=0.0, 0.0, 0.0    ;0,0,0 is default
 BODY_1_POS=0.8, 0.2, 0.4
 
 ;BODY_2_NAME=CHASSIS2 
