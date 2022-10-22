@@ -23,7 +23,7 @@ TORQUE_MODE_EX=2                ;highly recommended
 USE_DAMPER_LUTS=1               ;required for coilovers as of v1.79, not required as for v1.80+
 
 ;[ODE]                          ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
-;ERP=0.3                        ;this is the AC default
+;ERP=0.9                        ;this is the AC default for certain joint types, others (and global value) are 0.3
 ;CFM=1                          ;*10^-7 - just did this to keep numbers more reasonable
 
 [REAR] ;or front
