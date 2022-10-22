@@ -154,7 +154,7 @@ ELECT_LOG=HEAVE
 FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the setup menu, see setup.ini entry below for explanation
 
 ;[REAR_SPRING_0]                ;simple springs can also be added
-;PULL_FORCE=1
+;PULL_FORCE=1                   ;this works differently to how coilovers work. It pulls from both negative and positive deflection. On coilovers, the sign is simply flipped
 ;POS0=0.7, 0.1, 0.1 	        ;chassis (body A)
 ;POS1=0.7, 0.2, 0.4	        ;t-bar
 ;BODY_A=ROCKER
