@@ -18,6 +18,7 @@ Example implementation (note: may not load in-game if copy and pasted directly, 
 ```ini
 [_EXTENSION]
 TORQUE_MODE_EX=2                ;highly recommended
+USE_DAMPER_LUTS=1               ;required for coilovers as of v1.79
 
 ;[ODE]                          ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
 ;ERP=0.3                        ;this is the AC default
@@ -118,9 +119,9 @@ J0_PARITY=0                     ;intentionally not mirrored as there is only one
 ;PRELOAD=0                      ;Nm of preload to apply to hinge
 ;HINGE=CHASSIS_HINGE            ;hinge that torsion bar is attached to
 
-[REAR_COILOVER_0]               ;a coilover being used as a corner damper. Coilovers are a combo of simple springs and simple dampers (with some other features).
+[REAR_COILOVER_0]               ;a coilover being used as a corner damper. Coilovers combine springs and dampers (with some other features). dampers.ini is required for use as of v1.79.
 PULL_FORCE=0			;1 for pull spring/damper
-INSTALL_RATE=4000000		;installation stiffness of the coilover assembly, N/m
+INSTALL_RATE=4000000		;optional - installation stiffness of the coilover assembly, N/m
 RATE=200000			;N/m
 ;BODY_A=CHASSIS2                ;CHASSIS by default
 BODY_B=ROCKER                   ;HUB_L by default
