@@ -9,7 +9,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 > **Known Bugs:**
 > * Slider joint is broken in 1.79. Fixed for 1.8.
 > * "Simple" damper values do not work on coilovers in 1.79. Fixed for 1.8.
-> * Coilovers require USE_DAMPER_LUTS and dampers.ini as of 1.79. Fixed for 1.8 via allowing above option.
+> * Coilovers require DAMPER_LUTS and dampers.ini as of 1.79. Fixed for 1.8 via allowing above option.
 > * FLIP_PRELOAD accidentally defaults to 1. Set FLIP_PRELOAD=0 for normal behavior. Will default to 0 for 1.8.
 
 Make sure to read through the entirety of each of the following examples, as they have important information spread throughout.
@@ -22,7 +22,7 @@ Example implementation (note: may not load in-game if copy and pasted directly, 
 ```ini
 [_EXTENSION]
 TORQUE_MODE_EX=2                ;highly recommended
-USE_DAMPER_LUTS=1               ;required for coilovers as of v1.79, not required as for v1.80+
+DAMPER_LUTS=1                   ;required for coilovers as of v1.79, not required as for v1.80+
 
 ;[ODE]                          ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
 ;ERP=0.9                        ;this is the AC default for certain joint types, others (and global value) are 0.3
