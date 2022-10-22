@@ -243,7 +243,16 @@ POS_X=0
 POS_Y=8
 HELP=Null
 
-[DJ4_LENGTH_OFFSET_LR]
+;[SPRING_RATE_LR_0] ;0 for simple spring 0
+;SHOW_CLICKS=0
+;TAB=SUSPENSION
+;NAME=Spring Rate LR
+;LUT=suspension_springs.lut
+;POS_X=0
+;POS_Y=8
+;HELP=Null
+
+[DJ4_LENGTH_OFFSET_LR] ;works for any distance joint. Adjust length via setup, 0 is design length.
 SHOW_CLICKS=0
 TAB=SUSPENSION
 NAME=Pushrod Length Rear
