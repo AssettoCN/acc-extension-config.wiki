@@ -178,6 +178,7 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ;BODY_A=ROCKER
 ;BODY_B=T_BAR
 ;RATE=1                         ;N/m
+;INSTALL_RATE=4000000		;optional - installation stiffness of the spring, N/m
 ;SPRING_LUT=(0.2=0|0.3=1230|0.4=2500)    ;Optional, m|N
 ;BUMPSTOP_LUT=(0=0|0.03=5000|0.06=20000) ;Optional, deflection(m)=force(N) lut for rubber bumpstops
 ;BUMPSTOP_GAP=0.25
