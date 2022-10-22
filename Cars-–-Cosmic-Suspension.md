@@ -6,6 +6,8 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 
 Note: Take advantage of default values! Cosmic suspension files can get very long very quickly, but many of the parameters are fine left to their defaults, which can shorten the file significantly.
 
+**Scroll to the bottom for general tips.**
+
 ---
 Make sure to read through the entirety of each of these examples, as they have important information spread throughout.
 
@@ -271,3 +273,10 @@ POS_X=0.5
 POS_Y=5
 HELP=Null
 ```
+
+---
+
+### General Tips
+
+* If doing geometry that has the spring/damper connecting to one of the control arms (e.g. most DWB designs), the correct approach is to create a rigid body at the CoG of the control arm (a fair approximation is the average of the 3 corner coordinates) and then connect that body to the chassis and hub via ball joints. This is only needed if something needs to be attached to the control arm. If not, it can just be made from distance joints.
+
