@@ -11,8 +11,9 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 > * "Simple" damper values do not work on coilovers in 1.79. Fixed for 1.8.
 > * Coilovers require USE_DAMPER_LUTS and dampers.ini as of 1.79. Fixed for 1.8 via allowing above option.
 
+Make sure to read through the entirety of each of the following examples, as they have important information spread throughout.
+
 ---
-Make sure to read through the entirety of each of these examples, as they have important information spread throughout.
 
 *suspensions.ini*
 
@@ -299,6 +300,8 @@ HELP=Null
 ### General Tips
 
 * Take advantage of the default values! Cosmic suspension files can get very long very quickly, but many of the parameters are fine left to their defaults, which can shorten the file significantly.
+
+* All rates, forces, et cetera are at the component level. Meaning no more wheel rates, spring rates are the rates of the springs themselves, same for dampers and their crossover velocities.
 
 * Be mindful of movement constraints when "designing" a cosmic suspension. Ball joints only constrain translation, so rotation must be controlled by something else (another ball joint limits the rotation to only 1 axis, and another limits relative movement entirely). Distance joints are just two ball joints that are connected, so the same principles apply. Hinges are essentially just two ball joints as well (but with a memory framework that stores the axis and angle, etc).
 
