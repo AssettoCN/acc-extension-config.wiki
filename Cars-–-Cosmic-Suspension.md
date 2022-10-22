@@ -35,7 +35,7 @@ RIM_OFFSET=0.00                 ;same as KS
 BASEY=0.0	                ;Distance of CG from the center of the wheel in meters. Rear Wheel Radius+BASEY=Rear CoG Actual CG height =(FWR+FBasey)+(RWR+Rbasey))/CG_LOCATION%      ;same as KS
 TRACK=1.5                       ;same as KS
 HUB_MASS=50                     ;same as KS *but see notes below
-TOE_OUT=0.0004                  ;nearly same as KS (increases length of tie rod instead of moving it)
+TOE_OUT=0.0004                  ;same as KS
 STATIC_CAMBER=-2                ;same as KS
 
 BODY_0_NAME=ROCKER              ;rigid bodies can be defined starting from #0. Pre-existing bodies include HUB_L, HUB_R, and CHASSIS.
