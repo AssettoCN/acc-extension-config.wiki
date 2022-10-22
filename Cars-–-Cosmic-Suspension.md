@@ -50,7 +50,8 @@ HJ0_POS0=0.6, 0, 1              ;POS_A and POS_B will alternatively work in CSP 
 HJ0_POS1=0.6, 0.1, 1
 HJ0_PARITY=-1                       ;-1 means mirrored left and right, 0 means left only, 1 means right only
 
-;general note about bodies: if you list the same name for Body A and Body B, the code will assume you are connecting the left and right side's mirrored bodies (if available). If, for example, you have a heave spring that connects to the rocker arm on each side, you simply put _BODY_A=ROCKER and _BODY_B=ROCKER, and it will make the connection without further intervention.
+;important note about body assignment:
+;if you list the same name for Body A and Body B, the code will assume you are connecting the left and right side's mirrored bodies (if available). If, for example, you have a heave spring that connects to the rocker arm on each side, you simply put _BODY_A=ROCKER and _BODY_B=ROCKER, and it will make the connection without further intervention. This applies to joints/springs/dampers/coilovers/etc.
 
 ;HJ1=CHASSIS_HINGE              ;you can use hinges to create a rudimentary version of chassis flex by connecting the main chassis and sub chassis bodies with a torsion bar (shown later)
 ;HJ1_BODY_B=CHASSIS2 
