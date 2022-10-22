@@ -130,7 +130,7 @@ MAX_LENGTH=0.5		        ;maximum length of the damper
 END_RATE=1000000		;spring rate of hard stops
 END_VTAPER=0.02			;velocity at which rate tapers off in rebound
 END_VMAX=0.10			;velocity where end limit adds 0 force in rebound (these parameters help with energy loss to avoid bouncing after crash landings)
-BUMPSTOP_GAP=0.035              ;the gap to the bumpstop (when suspension is at the design length of the damper - ie sqrt((pos0-pos1)^2))
+BUMPSTOP_GAP=0.035              ;the gap to the bumpstop (when suspension is at the design length of the damper - ie sqrt((pos0-pos1)^2)). Alt: travel above 0 design where bumpstop begins
 ELECT_LOG=CORNER                ;CORNER or HEAVE ; only use this once per axle, it designates that the coilover travel should be logged to certain channels as the designated corner/heave damper travel for the axle
 
 [REAR_COILOVER_1] ;heave damper
@@ -160,6 +160,9 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ;BODY_A=ROCKER
 ;BODY_B=T_BAR
 ;RATE=1
+;SPRING_LUT=(0.2=0|0.3=1230|0.4=2500)    ;m|N
+;BUMPSTOP_LUT=(0=0|0.03=5000|0.06=20000) ; deflection(m)=force(N) lut for rubber bumpstops.  SPRING_LUT also available
+;BUMPSTOP_GAP=0.25
 
 ;[FRONT_DAMPER_0]               ;as well as simple dampers
 ;DAMP_BUMP=5000                 ;N sec/m
