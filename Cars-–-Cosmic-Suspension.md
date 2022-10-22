@@ -6,9 +6,9 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 
 Note: Take advantage of default values! Cosmic suspension files can get very long very quickly, but many of the parameters are fine left to their defaults, which can shorten the file significantly.
 
-Make sure to read through the entire examples as they have important information spread throughout.
-
 ---
+Make sure to read through the entirety of each of these examples, as they have important information spread throughout.
+
 *suspensions.ini*
 
 Example implementation (note: may not load in-game if copy and pasted directly, as the geometry coordinates were blindly altered, it is simply to show the parameters):
