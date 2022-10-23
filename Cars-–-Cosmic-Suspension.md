@@ -208,7 +208,8 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ---
 
 *dampers.ini* (please see base documentation in Cars - Suspension)
-New headers (1.79):
+
+New headers (**1.79 only**):
 ```ini
 [FRONT_0] ;increase index for every damper on the car (including both coilovers and simple dampers - all simple dampers come first, then coilovers)
 
