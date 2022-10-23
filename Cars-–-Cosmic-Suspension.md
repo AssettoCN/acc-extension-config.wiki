@@ -125,7 +125,7 @@ J0_PARITY=0                     ;intentionally not mirrored as there is only one
 ;SLIDER_0_POS0=0,0,0            ;generated axis takes precedence over AXIS, either are fine to use
 ;SLIDER_0_POS1=0,0,1
 
-;[REAR_TORSION_0]               ;torsion bars can be used for chassis flex
+;[REAR_TORSION_0]               ;torsion bars can be used for chassis flex - make sure you don't make an undamped spring!
 ;RATE=30000                     ;Nm/deg
 ;PRELOAD=0                      ;Nm of preload to apply to hinge
 ;HINGE=CHASSIS_HINGE            ;hinge that torsion bar is attached to
