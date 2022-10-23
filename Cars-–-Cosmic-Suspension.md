@@ -214,7 +214,7 @@ New headers (1.79):
 
 [FRONT_0_BLOWOFF]
 ```
-*1.8+*:
+**1.80+**:
 ```ini
 [FRONT_0] ;for simple dampers
 
