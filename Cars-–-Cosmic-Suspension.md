@@ -246,6 +246,15 @@ LUT=stillsameasbasedocs.lut
 
 To go along with above suspensions.ini example:
 ```ini
+[TORSION_RATE_LF_0] ;per corner, same indices as supension.ini
+SHOW_CLICKS=0
+TAB=SUSPENSION
+NAME=Torsion Bar LF
+LUT=suspension_bars_t.lut ;can use normal MIN/MAX/STEP or a lut
+POS_X=0
+POS_Y=0
+HELP=HELP_LF_WHEELRATE
+
 [SPRING_RATE_LR_C0] ;C0 for coilover 0
 SHOW_CLICKS=0
 TAB=SUSPENSION
