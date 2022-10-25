@@ -16,6 +16,7 @@
 - [Physics Scripts](Cars-–-Physics-scripts)
 - [Setup Items Driven By Controllers](Cars-–-Setup-controllers)
 - [Suspension](Cars-–-Suspension)
+- [Cosmic Suspension](Cars-–-Cosmic-Suspension)
 
 ## Track Physics
 
