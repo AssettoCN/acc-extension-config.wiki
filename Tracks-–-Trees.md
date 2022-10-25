@@ -110,7 +110,7 @@ SEASON_AUTUMN_1 = tree_pine?, tree_big_pine.bin, 0
 
 # Baking and compiling
 
-After everything else is ready you can use vertex AO bakery to compile tree lists into a single binary file which should help noticeably speed up loading. It also adds ambient shadows from trees to the track and computes directional ambient shadows on trees, helping to add depth to dense forests. To set it up simply bake your track with new VAO bakery (v17+). Make sure your track folder is in AC root folder and CSP 0.1.79 is installed: bakery will run Assetto Corsa in headless mode a few times to help with data processing.
+After everything else is ready you can use [vertex ambient occlusion bakery](https://github.com/ac-custom-shaders-patch/acc-bakeryoptix) to compile tree lists into a single binary file which should help noticeably speed up loading. It also adds ambient shadows from trees to the track and computes directional ambient shadows on trees, helping to add depth to dense forests. To set it up simply bake your track with new VAO bakery ([v17+](https://github.com/ac-custom-shaders-patch/acc-bakeryoptix/releases)). Make sure your track folder is in AC root folder and CSP 0.1.79 is installed: bakery will run Assetto Corsa in headless mode a few times to help with data processing.
 
 After compiling, a new file “compiled_trees.bin” will be created in the track directory. Simply move it to wherever you’d prefer it to be located (for example, in “content/tracks/&lt;yourtrack&gt;/extension” folder) and change config to:
 
