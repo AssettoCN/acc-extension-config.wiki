@@ -9,10 +9,12 @@
 
 - [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
 - [Aerodynamics](Cars-–-Aerodynamics)
+- [Custom Suspension Joints](Cars-–-Custom-suspension-joints)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [More Clutch Damage](Cars-–-More-clutch-damage)
 - [New Inputs for Dynamic Controllers](Cars-–-New-inputs-for-dynamic-controllers)
 - [Physics Scripts](Cars-–-Physics-scripts)
+- [Setup Items Driven By Controllers](Cars-–-Setup-controllers)
 - [Suspension](Cars-–-Suspension)
 
 ## Track Physics
@@ -88,6 +90,7 @@
 - [Meshes Manipulation](Tracks-–-Meshes-manipulation)
 - [Miscellaneous Options](Tracks-–-Miscellaneous-options)
 - [Rain FX](Tracks-–-RainFX)
+- [Trees](Tracks-–-Trees)
 - [Water Shader](Tracks-–-Water-shader)
 
 ## Post-processing Filters
