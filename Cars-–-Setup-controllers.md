@@ -26,3 +26,5 @@ DOWN_LIMIT=0
 (In this particular example I tied suspension height to brake button so car would jump when brakes are pressed [like so](https://files.acstuff.ru/shared/RK9e/20210907-175443.mp4).)
 
 *Note: currently the system doesn’t work with new setup items added by CSP, fix is coming with 0.1.80.*
+
+*Pro tip: if you’re tying things to extra A/B/C/D/E/F switches, you can get them to work [in toggle or hold-to-activate mode, or block them from changing in some conditions](Cars-–-Extra-switches) (for example, if car is moving). Something like this could be used to recreate top speed switch of a Bugatti, for example.*
