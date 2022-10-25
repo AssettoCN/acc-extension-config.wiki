@@ -56,6 +56,8 @@ struct cai_car_controls {
 
   float3 teleport_pos; /* three floats, 12 bytes in total */
   float3 teleport_dir; /* note: wrongly inverted before 0.1.79 */
+
+  bool autoshift_active;
 }
 ```
 
