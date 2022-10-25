@@ -37,6 +37,9 @@ REQUIRED_MODULES = lighting_fx, weather_fx  ; Optional list of required modules 
 REQUIRE_NEW_LAP_FOR_DRIVETHROUGH_PENALTY = 1 ; If set, drivers getting drivethrough penalty wouldn’t be
                                      ; able to just reverse back and do it here and now
 HIDE_MAP = 1                         ; Hides default AC map app (users could still use third-party apps)
+
+; Available since 0.1.79:
+SLIPSTREAM_MULT = 1                  ; Can be used to increase or decrease the intensity of slipstream effect
 ```
 
 ### Pit speed limiter settings
@@ -231,6 +234,7 @@ Filters use regular expressions with case-independent partial matching (so to ma
 ; Available since 0.1.75:
 SCALE = 1.0  ; Scales world for Mumble voice chat
 CONTEXT = …  ; Optional context for Mumble; default is server IP and port
+AUTOCONNECT = 'mumble://…' ; Optional autoconnect to a certain Mumble channel when joining a server
 ```
 
 ### Replay clips

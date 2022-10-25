@@ -30,6 +30,7 @@
 ## Car & Track Configs
 
 - [Extra FX Flags](General-–-Extra-FX-flags)
+- [Extra FX Emissive](General-–-Extra-FX-emissive)
 - [Model Replacements](General-–-Model-replacements)
 - [Shader Replacements](General-–-Shader-replacements)
 - [Mesh Adjustments](Mesh-adjustment)
