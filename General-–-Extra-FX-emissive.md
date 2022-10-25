@@ -12,6 +12,8 @@ DIGITAL_INSTRUMENTS = ?  ; filters for digital instruments (for most of them,
     ; names of sections in “digital_instruments.ini”), only for cars
 RANGE = 0.1              ; range in meters (by default 0.08 for cars and 5 for tracks)
 COLOR = 1                ; optional brightness multiplier (could be an RGBA value)
+DIRECTED = …             ; set for 0 for point light and 1 for directed light, or to 
+    ; something in-between (by default guessed based on mesh shape)
 
 ; Optional optimization flags for cars:
 INTERIOR_ONLY = 1        ; show up for interior views only
@@ -24,11 +26,17 @@ MIP_BIAS = 0             ; MIP bias for texture (increase for smoother light)
 IGNORE_TEXTURE_COLOR = 0 ; set to 1 to use COLOR and emissive color only
 
 ; Optional distribution settings (can affect performance):
-COVERAGE = 3
-SAMPLES_LIMIT = 100
-SPLIT_ELEMENTS = 0
-SPLIT_THRESHOLD = …
-NORMAL_SHIFT = 0
+COVERAGE = 3             ; samples density, by default 3 for cars and 2 for tracks (actual
+    ; number of samples is controlled by mesh area, light range and coverage)
+SAMPLES_LIMIT = 100      ; upper limit for number of samples to make sure generation won’t
+    ; take huge amount of time, by default 400 for tracks
+SPLIT_ELEMENTS = 0       ; split meshes into elements before generating samples, 
+    ; by default 1 for tracks
+SPLIT_THRESHOLD = …      ; set to something above 0 to weld vertices within that distance
+    ; before splitting elements
+NORMAL_SHIFT = 0         ; increase to move light producing samples away from surface alogn
+    ; normals (use it if surroundings are too dark)
+COVERED_BY = …           ; stop emissive if a mesh with given name is visible
 ```
 
 ### Important notes
@@ -45,5 +53,5 @@ NORMAL_SHIFT = 0
 
 - When working on tracks, don’t use the effect for large lights illuminating most of the screen, instead consider using it for something like windows glowing at night or colorful advertising signs. When camera is covered by such light, some visual glitches might occus, and performance might get worse. Here are some possible use cases on Spa: [1](https://acstuff.ru/u/comparison/9d8), [2](https://acstuff.ru/u/comparison/fr2).
 
-
+- If you’re setting up glow from car LEDs, you might run into problem with LEDs covering each other (for example, the case with 488 GT3). Use `COVERED_BY = …` (like `COVERED_BY = RPM_LED_LIMITER_1`) to stop underlying LED from illuminating things up when covered.
 
