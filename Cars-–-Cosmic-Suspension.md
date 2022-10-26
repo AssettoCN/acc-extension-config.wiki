@@ -7,6 +7,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 ***Scroll to the bottom for helpful general tips.***
 
 > **Known Bugs:**
+>
 >**1.79**
 > * Slider joint is broken. Fixed for 1.8.
 > * "Simple" damper values do not work on coilovers. Fixed for 1.8.
