@@ -45,13 +45,13 @@ STATIC_CAMBER=-2                ;same as KS
 
 BODY_0_NAME=ROCKER              ;rigid bodies can be defined starting from #0. Pre-existing bodies include HUB_L, HUB_R, and CHASSIS.
 BODY_0_MASS=0.2                 ;mass of body in kg
-BODY_0_INERTIA=0.1, 0.05, 0.1   ;inertia box of body - not particularly necessary for most applications
+BODY_0_INERTIA=0.1, 0.05, 0.1   ;inertia box of body - not particularly necessary for most applications, default 0,0,0
 BODY_0_POS=0.6, 0.1, 0.1        ;typically best to put this at the body's center of mass. Coordinates are relative to the wheel.
-BODY_0_MIRROR=1                 ;0 to disable mirroring to the other side of the car laterally
+BODY_0_MIRROR=1                 ;0 to disable mirroring to the other side of the car laterally, default 0
 
 BODY_1_NAME=T_BAR
 BODY_1_MASS=0.1                 ;mass doesn't necessarily have to match real component, sometimes it's better to have lighter/heavier parts for solver stability. If the part is unsprung, it is good practice to remove it from HUB_MASS in the proportion that makes sense (e.g. a wishbone would have approximately 50% of its mass removed from HUB_MASS. This is done to ensure that the unsprung mass of the car stays accurate to the desired value)
-BODY_1_INERTIA=0.0, 0.0, 0.0    ;0,0,0 is default
+BODY_1_INERTIA=0.0, 0.0, 0.0
 BODY_1_POS=0.8, 0.2, 0.4
 
 ;BODY_2_NAME=CHASSIS2 
@@ -61,10 +61,10 @@ BODY_1_POS=0.8, 0.2, 0.4
 ;ENGINE_TORQUE_BODY=CHASSIS2    ; this line tells the solver which body that reaction torque from the engine/wheels should get applied to. Useful and necessary for live axle designs, etc.
 
 HJ0=ROCKER_HINGE                ;hinge joints can be used for many different things, in this case, as a rocker arm hinge
-HJ0_BODY_B=ROCKER               ;if BODY_A is not listed, it is assumed to be CHASSIS, and if BODY_B is not listed, it is assumed to be HUB_L. This is true for all joint types
+HJ0_BODY_B=ROCKER               ;if BODY_A is not listed, it is assumed to be CHASSIS, and if BODY_B is not listed, it is assumed to be HUB_L. This is true for all joint types. HUB_R also available, L is default.
 HJ0_POS0=0.6, 0, 1              ;POS_A and POS_B will alternatively work in CSP v1.80 and later. Position relative to wheel (same as KS)
 HJ0_POS1=0.6, 0.1, 1
-HJ0_PARITY=-1                       ;-1 means mirrored left and right, 0 means left only, 1 means right only
+HJ0_PARITY=-1                       ;-1 means mirrored left and right, 0 means left only, 1 means right only, default -1
 
 ;important note about body assignment:
 ;if you list the same name for Body A and Body B, the code will assume you are connecting the left and right side's mirrored bodies (if available). If, for example, you have a heave spring that connects to the rocker arm on each side, you simply put _BODY_A=ROCKER and _BODY_B=ROCKER, and it will make the connection without further intervention. This applies to joints/springs/dampers/coilovers/etc.
@@ -82,7 +82,7 @@ DJ1=WB_BOTTOM_REAR
 ;DJ1_BODY_A=CHASSIS2
 DJ1_POS0=0.6, -0.1, -0.1
 DJ1_POS1=0.05, -0.1, 0.0
-DJ1_KP=0                        ;indicate that this joint is kingpin bottom - used for steering axis
+DJ1_KP=0                        ;indicate that this joint is kingpin bottom (also works for ball joints) - used for steering axis - POS1+BODY_B is the designated coordinate/body combination
 
 DJ2=WB_TOP_FRONT
 ;DJ2_BODY_A=CHASSIS2
@@ -92,9 +92,9 @@ DJ3=WB_TOP_REAR
 ;DJ3_BODY_A=CHASSIS2
 DJ3_POS0=0.6, 0.0, 0.1
 DJ3_POS1=0.1, 0.05, 0.1
-DJ3_KP=1                        ;indicate that this joint is kingpin top - used for steering axis
+DJ3_KP=1                        ;indicate that this joint is kingpin top
 
-STEER_JOINT_0=STEER_LINK        ;tie rods
+STEER_JOINT_0=STEER_LINK        ;tie rods - only difference to distance joints is toe setup + they're steered
 ;STEER_JOINT_0_BODY_A=CHASSIS2
 STEER_JOINT_0_POS0=0.7, 0.0, -0.2 ;car side (body A is chassis in this case). POS_A & POS_B will work in 1.80
 STEER_JOINT_0_POS1=0.05, 0.0, -0.2 ;tire side (body B is the hub)
