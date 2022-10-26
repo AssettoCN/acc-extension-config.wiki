@@ -331,7 +331,7 @@ POS_X=0.5
 POS_Y=5
 HELP=Null
 
-[DAMPER_BUMP_LF_C0] ;1.80+
+[DAMPER_BUMP_LF_C0] ;1.80+ the index now matches the suspensions ini index instead of the "true" index on the car. e.g. If there's a parity=0 damper at index 1 in the suspensions.ini, LF_1 will exist and RF_1 will not.
 SHOW_CLICKS=2
 TAB=DAMPERS
 NAME=Bump
