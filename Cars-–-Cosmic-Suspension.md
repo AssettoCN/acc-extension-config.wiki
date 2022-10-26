@@ -1,4 +1,4 @@
-### CSP v1.79+ New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
+### [Beta] CSP v1.79+ New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
 ---
 Note: only recommended for adept physics developers - cosmic removes many development boundaries, but this means it is quite easy to overstep them (and e.g. cause the game to crash). Additionally, Assetto Corsa's (relatively low) default physics rate means that certain suspension types will not function well. The more complicated and stiff the linkage, the more difficulty the Open Dynamics Engine physics solver will have. Visit the CSP Discord for development support or to make documentation suggestions.
 
@@ -12,6 +12,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 > * Coilovers require DAMPER_LUTS and dampers.ini as of 1.79. Fixed for 1.8 via allowing above option.
 > * FLIP_PRELOAD accidentally defaults to 1. Set FLIP_PRELOAD=0 for normal behavior. Will default to 0 for 1.8.
 > * Damper luts potentially broken on 1.79. Good on 1.8.
+> * "Strut" steer axis issue in 1.79. Fixed for 1.8
 
 Make sure to read through the entirety of each of the following examples, as they have important information spread throughout.
 
@@ -325,6 +326,30 @@ STEP=1
 POS_X=0.5
 POS_Y=5
 HELP=Null
+
+[DAMPER_BUMP_LF_C0] ;1.80+
+SHOW_CLICKS=2
+TAB=DAMPERS
+NAME=Bump
+MIN=0
+MAX=41
+STEP=1
+DEFAULT=13
+POS_X=0
+POS_Y=0
+HELP=HELP_LF_DAMPER_BUMP
+
+;[DAMPER_BUMP_LF_0] ;1.80+
+;SHOW_CLICKS=2
+;TAB=DAMPERS
+;NAME=Bump
+;MIN=0
+;MAX=41
+;STEP=1
+;DEFAULT=13
+;POS_X=0
+;POS_Y=0
+;HELP=HELP_LF_DAMPER_BUMP
 ```
 
 ---
