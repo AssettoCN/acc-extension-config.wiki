@@ -4,7 +4,7 @@
 
 ```ini
 [_EXTENSION]
-TORQUE_MODE_EX=0 ; options: 0, 1, 2 --- 0 is default, 1 is broken, 2 recommended
+TORQUE_MODE_EX=0 ; options: 0, 1, 2 --- 0 is default, 1 is broken, 2 recommended and should be physically accurate
 ```
 
 ---
