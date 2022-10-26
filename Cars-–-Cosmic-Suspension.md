@@ -16,6 +16,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 > * Damper luts potentially broken. Good on 1.8.
 > * "Strut" steer axis issue. Fixed for 1.8
 > * Rim offset not working. Working in 1.8, see docs for functionality (different to KS).
+> * Whole world of a mess with damper/spring setup options. All sorted on 1.8.
 
 Make sure to read through the entirety of each of the following examples, as they have important information spread throughout.
 
