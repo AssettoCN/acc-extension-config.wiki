@@ -7,12 +7,14 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 ***Scroll to the bottom for helpful general tips.***
 
 > **Known Bugs:**
-> * Slider joint is broken in 1.79. Fixed for 1.8.
-> * "Simple" damper values do not work on coilovers in 1.79. Fixed for 1.8.
-> * Coilovers require DAMPER_LUTS and dampers.ini as of 1.79. Fixed for 1.8 via allowing above option.
+>**1.79**
+> * Slider joint is broken. Fixed for 1.8.
+> * "Simple" damper values do not work on coilovers. Fixed for 1.8.
+> * Coilovers require DAMPER_LUTS and dampers.ini. Fixed for 1.8 via allowing above option.
 > * FLIP_PRELOAD accidentally defaults to 1. Set FLIP_PRELOAD=0 for normal behavior. Will default to 0 for 1.8.
-> * Damper luts potentially broken on 1.79. Good on 1.8.
-> * "Strut" steer axis issue in 1.79. Fixed for 1.8
+> * Damper luts potentially broken. Good on 1.8.
+> * "Strut" steer axis issue. Fixed for 1.8
+> * Rim offset not working. Working in 1.8, see docs for functionality (different to KS).
 
 Make sure to read through the entirety of each of the following examples, as they have important information spread throughout.
 
@@ -34,7 +36,7 @@ DAMPER_LUTS=1                   ;required for coilovers as of v1.79, not require
 TYPE=COSMIC
 RIM_OFFSET=0.00                 ;same as KS
 BASEY=0.0	                ;Distance of CG from the center of the wheel in meters. Rear Wheel Radius+BASEY=Rear CoG Actual CG height =(FWR+FBasey)+(RWR+Rbasey))/CG_LOCATION%      ;same as KS
-TRACK=1.5                       ;same as KS
+TRACK=1.5                       ;track width @ rim offset corresponding to coordinates (if coords are measured from wheel center, this number is the track at wheel center. If using rim offset at all, it's recommended to measure coords/track from hub face and input real rim offset).
 HUB_MASS=50                     ;same as KS *but see notes below
 TOE_OUT=0.0004                  ;same as KS
 STATIC_CAMBER=-2                ;same as KS
