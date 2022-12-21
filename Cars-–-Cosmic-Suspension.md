@@ -133,7 +133,7 @@ J0_PARITY=0                     ;intentionally not mirrored as there is only one
 
 ;[REAR_TORSION_0]               ;torsion bars can be used for chassis flex - make sure you don't make an undamped spring!
 ;RATE=30000                     ;Nm/deg
-;PRELOAD=0                      ;Nm of preload to apply to hinge
+;PRELOAD_TORQUE=0                      ;Nm of preload to apply to hinge
 ;HINGE=CHASSIS_HINGE            ;hinge that torsion bar is attached to
 ;PARITY=0
 
