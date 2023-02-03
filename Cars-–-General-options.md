@@ -55,6 +55,10 @@ COMMENT = Additional comment
 [EXTRA_GUESSING]
 FIX_WINDSCREENS = 1  ; By default CSP would try to automatically find and apply ksWindscreen 
                      ; shader for windscreen materials, set this to 0 to disable
+
+[VAO]
+OPACITY = 0.9     ; override opacity of VAO patch if set
+MULTIPLIER = 1.0  ; override brightness multiplier of VAO patch if set
 ```
 
 ### Lighting tweaks
