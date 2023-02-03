@@ -31,8 +31,8 @@ This one, for example, can be used to reorient normals of tree leaves so they wo
 [ALTER_NORMALS_...]
 MESHES = mesh0, …         ; List of affected meshes
 MATERIALS = material0, …  ; List of affected materials (use of these, or both)
-OFFSET = X, Y, Z          ; Optional offset
-ALTER = X, Y, Z           ; Optional reorientation of a normal vector (turns vector along provided vector)
+ALTER = 0, 1, 0           ; Optional reorientation of a normal vector (turns vector along provided vector)
+; OFFSET = 0, -0.01, 0          ; Optional offset
 ```
 
 Example:
