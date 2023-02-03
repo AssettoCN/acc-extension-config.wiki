@@ -52,7 +52,7 @@ Splits meshes into separate elements. Use with extreme caution: it would increas
 MESHES = mesh0, …               ; List of affected meshes
 MATERIALS = material0, …        ; List of affected materials (use of these, or both)
 NAME_FORMAT = '{Name}.{Index}'  ; Names for new meshes
-ORDER_PIVOT = X, Y, Z           ; Ordering of detached nodes would start from this position (closest
+ORDER_PIVOT = X, Z, Y           ; Ordering of detached nodes would start from this position (closest
                                 ; detached mesh would get an index 0)
 ```
 
@@ -99,11 +99,11 @@ For animating objects their meshes have to be wrapped in nodes, but if track KN5
 [WRAP_MESHES_...]
 NAME = node          ; Name of a new node
 MESHES = mesh0, …    ; List of meshes to add
-PIVOT_POS = X, Y, Z  ; Pivot position of the created node
+PIVOT_POS = X, Z, Y  ; Pivot position of the created node
 
 ; Optionally, node orientation can be set with vectors:
-PIVOT_DIR = X, Y, Z  ; Direction of its Z axis (or use PIVOT_DIR_POINT with world coordinates for node to look at)
-PIVOT_UP = X, Y, Z   ; Direction of its Y axis (or use PIVOT_UP_POINT with world coordinates)
+PIVOT_DIR = X, Z, Y  ; Direction of its Z axis (or use PIVOT_DIR_POINT with world coordinates for node to look at)
+PIVOT_UP = X, Z, Y   ; Direction of its Y axis (or use PIVOT_UP_POINT with world coordinates)
 
 ; Or, with angles (in radians):
 PIVOT_HEADING = …
