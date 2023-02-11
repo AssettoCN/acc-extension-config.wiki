@@ -19,6 +19,9 @@ On the right-hand side you can see all the prepared documentation for some of th
  
 ### For car configs please use these examples as reference
   <sub>_These configs are auto-downloaded, you likely have a copy of them in `assettocorsa\extension\config\cars\loaded`_ </sub>
+  <sub>_Some cars have a `ext_config.ini` in `assettocorsa\content\cars\the_car\extension\`_ </sub>
+
+
   - The most complete ones are "ruf_yellowbird" and the "bmw_m3_e30"
 
   [RUF Yellowbird](https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/master/config/cars/kunos/ruf_yellowbird.ini)
