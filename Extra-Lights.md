@@ -1,5 +1,8 @@
-LIGHT_EXTRA_1 to ..._4 for the 4 extra buttons
+-You can add LIGHT_EXTRA_1 to ..._4 for the 4 extra buttons, like this:
 
+### Syntax
+
+```ini
 [LIGHT_EXTRA_1]
 LINE_FROM=0.422, 0.1, -0.9
 LINE_TO=0.422, 0.1, 0.9
@@ -23,3 +26,4 @@ SELF_LIGHTNING=1
 EXTERIOR_ONLY=1
 INTERIOR_ONLY=0
 FADE_FAKE_SHADOW=0.8
+```
