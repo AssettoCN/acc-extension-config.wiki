@@ -62,6 +62,7 @@
 - [Driver Model](Cars-–-Driver-model)
 - [Exhaust Smoke](Cars-–-Exhaust-smoke)
 - [Exhaust Flames](Cars-–-Exhaust-flames)
+- [Extra-Lights](Cars---Extra-Lights)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local Cubemaps](Cars-–-Local-cubemaps)
 - [Mesh Splitting](Cars-–-Meshes-splitting)
