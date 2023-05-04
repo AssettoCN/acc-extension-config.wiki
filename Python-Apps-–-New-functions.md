@@ -37,6 +37,8 @@ def ac.ext_setG27Thresholds(minRpm: float, maxRpm: float):
 
 def ac.ext_patchVersion() -> str:
 def ac.ext_patchVersionCode() -> int:
+
+def ac.ext_weatherDebugText() -> str:
   
 def ac.ext_setStrictMode():    # activates strict mode with better error reporting, recommended
 def ac.ext_pauseWhenHidden():  # allows app to pause when it’s not active
