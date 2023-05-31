@@ -16,7 +16,7 @@ TESSELLATION = 1                 ; Set to 1 to use tessellation (usually those w
 TESSELLATION_DISTANCE = 20, 100  ; Tessellation distances from camera; first value for maximum 
                                  ; tessellation, second for minimum
 TESSELLATION_FACTOR = 10, 3      ; Maximum and minimum tessellation factor
-ALPHA_MODE
+ALPHA_MODE = OPAQUE              ; ...
 ```
 
 When collision occurs, CSP would check for any deforming meshes in the vicinity, and if anything is found would activate temporary deformation with optional tessellation. Once deformation is faded out (based on `RESTORATION_LAG`), it’ll switch back to normal shader. You can use `[SHADER_REPLACEMENT_...] CULL_MODE = WIREFRAME` to see tessellation in action.
