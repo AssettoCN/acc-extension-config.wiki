@@ -49,8 +49,8 @@ FORCE_POINT_SAMPLER = 1   ; forces pixel texture sampler, if you have tiny textu
                           ; want to make it sharp and pixelated, not blurry
 
 ; Material parameters (for details, scroll to "Different modes" section):
-BLEND_MODE = ALPHA_BLEND   ; OPAQUE, ALPHA_TEST, ALPHA_BLEND, …
-CULL_MODE = OFF            ; FRONT, BACK, DOUBLESIDED, …
+BLEND_MODE = ALPHA_BLEND   ; OPAQUE, ALPHA_TEST, ALPHA_BLEND, TRANSPARENT_AS_BLACK, ADD or ALPHA_ADD, MULTIPLY or ALPHA_MULTIPLY
+CULL_MODE = OFF            ; FDOUBLESIDED, FRONT_NO_MS, WIREFRAME, WIREFRAME_AA, FRONT_BIASED, SHADOWS_DOUBLE, SHADOWS_FRONT
 DEPTH_MODE = NORMAL_FORCED ; NOWRITE, OFF, LESSEQUAL, LESSEQUAL_NOWRITE, NORMAL_FORCED
 
 ; Shadow parameters:
