@@ -15,6 +15,7 @@ Animations can work in two different modes:
 ```ini
 [ANIMATION_...]
 INPUT = REVERSE             ; bind to reverse gear
+; BIND_TO = REVERSE           ; or this
 FILE = animation.ksanim     ; file name of new animation in “animations” folder
 TIME = 0.5                  ; animation time
 INPUT_AS_PROGRESS = 0       ; set to 1 to switch to that second input-as-progress mode
@@ -27,6 +28,9 @@ TICK_TOCK_MODE = 0          ; only for “LOOP_WHILE_ACTIVE”: loop as 0% → 1
                             ; of jumping from 100% to 0%
 AFFECTS_INTERIOR_SHAPE = 0  ; force to update interior reflections mask if animation is 
                             ; playing (slower)
+HOLD_STATE = 1              ; for hoods and such
+BLEND_STATE = 0.3           ; smth for HOLD_STATE?
+LUT = ...                   ; yes you can do here too
 ```
 
 Default values are as listed above, so for minimum, you would only need `INPUT` and `FILE`. With `INPUT_AS_PROGRESS`, loop options won’t have any effect.
