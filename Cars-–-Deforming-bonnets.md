@@ -7,7 +7,7 @@ Simple trick of moving vertices of bonnets and boot lids, giving them that damag
 ```ini
 [DEFORMING_HOOD]
 NAME = MOTORHOOD          ; name of parenting node containing all meshes to deform
-MAX_DAMAGE=40             ; km/h, 40 is default
+MAX_DAMAGE = 40           ; km/h, 40 is default
 OFFSET_Y_MIDDLE = 0.04    ; how high would it offset in the center at full damage
 OFFSET_Y_END = 0.02       ; how high would it offset at the far end at full damage
 OFFSET_Z_END = 0.06       ; how far would it offset at the far end

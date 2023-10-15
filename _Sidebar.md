@@ -31,9 +31,10 @@
 
 - [Extra FX Flags](General-–-Extra-FX-flags)
 - [Extra FX Emissive](General-–-Extra-FX-emissive)
+- [Mesh Adjustments](Mesh-adjustment)
 - [Model Replacements](General-–-Model-replacements)
 - [Shader Replacements](General-–-Shader-replacements)
-- [Mesh Adjustments](Mesh-adjustment)
+- [Scene Queries](General-–-Scene-queries)
 
 ## Car Configs
 

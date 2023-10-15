@@ -2,7 +2,7 @@ With this CSP feature, you can animate objects in various ways. Move clock needl
 
 First of all, important note: if you’re making a new track and want to animate something, it would be much easier to export things you want to animate in a separate KN5 and save it using “Save KN5/Car” option. Saving KN5 as track means its whole hierarchy would get collapsed into a single list of meshes. Faster to render and with working physics, but meshes can’t be moved unless they are within their own nodes. Otherwise, you would have to wrap meshes in nodes with a config, in some cases it might get a bit too complicated (especially if “.ksanim“ files are involved). I described the process farther.
 
-Here is an example of an animated track, the one used in [this video](https://youtu.be/XOIRDhoIm6c): track-[link](https://drive.google.com/uc?id=1UywohUEgZcfv0u9-MVw49TrB-50mMfqi). Thanks to Soyo for preparing it!
+Here is an example of an animated track, the one used in [this video](https://youtu.be/XOIRDhoIm6c): [track link](https://drive.google.com/uc?id=1UywohUEgZcfv0u9-MVw49TrB-50mMfqi). Thanks to Soyo for preparing it!
 
 ### Syntax
 
