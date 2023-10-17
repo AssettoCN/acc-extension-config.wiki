@@ -31,7 +31,7 @@ USE_DWB2=1
 
 [FRONT]
 MOTION_RATIO=motion_ratio_f.lut    ;motion ratio lookup table (deflection from zero-point|motion ratio)
-BUMP_STOP_LUT=bsf.lut    ;deflection|force - setup adjustments to come - *note:* legacy implementation. See further down the page for the current implementation.
+BUMP_STOP_LUT=bsf.lut    ;deflection|force - must start with 0|0 - *note:* legacy implementation. See further down the page for the current implementation.
 
 [HEAVE_FRONT]
 MOTION_RATIO=motion_ratio_hf.lut
@@ -244,7 +244,7 @@ DEFAULT=1
 STACK=3
 
 [FRONT_0] ;can have as many as needed
-LUT=filename.lut ; deflection in meters|force in newtons
+LUT=filename.lut ; deflection in meters|force in newtons. Must begin with 0|0 (a "spring" should not produce force at 0 deflection in any case)
 [FRONT_1]
 LUT=filename.lut
 
