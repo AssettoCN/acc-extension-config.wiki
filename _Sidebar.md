@@ -9,7 +9,9 @@
 
 - [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
 - [Aerodynamics](Cars-–-Aerodynamics)
+- [Body Flex](Cars-–-Body-flex)
 - [Custom Suspension Joints](Cars-–-Custom-suspension-joints)
+- [Driver Weight Shift for Karts](Cars-–-Driver-weight-shift)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [More Clutch Damage](Cars-–-More-clutch-damage)
 - [New Inputs for Dynamic Controllers](Cars-–-New-inputs-for-dynamic-controllers)
