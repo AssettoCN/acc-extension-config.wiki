@@ -27,9 +27,10 @@ RESOURCE_FILE_0 = my_texture_pack.zip::stickers.dds
 
 Property `extStickersMode` is a bunch of flags, as in, just sum the values you need to get the required behaviour. Currenly supported:
 
-- `1`: activate the stickers layer (although any other flag activates it too);
+- `1`: activate the stickers layer (although any other flag activates it too, and it’s always active with `nePerPixelMultiMap_AT_NMDetail_stickers` shader);
 - `2`: alpha of stickers will affect alpha of diffuse texture too, meaning details texture will be hidden by stickers;
-- `4`: use additional `txStickersMaps` slot to alter `txMaps` as well (only in places where alpha of `txStickersMaps` is non-zero).
+- `4`: use additional `txStickersMaps` slot to alter `txMaps` as well (only in places where alpha of `txStickersMaps` is non-zero);
+- `8`: available to `nePerPixelMultiMap_AT_NMDetail_stickers` only, use additional `txStickersNormals` slot to alter `txNormal`, added in v0.1.80-preview446.
 
 So if, for example, you want to use both details hiding and `txStickersMaps`, just sum them all together giving you `1+2+4=7`. If you only need details hiding, use `1+2=3`.
 
