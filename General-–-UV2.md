@@ -20,6 +20,7 @@ For others, a shader replacement might look something like this:
 ```ini
 [SHADER_REPLACEMENT_...]
 MATERIALS = …
+SHADER = nePerPixelMultiMap_AT_NMDetail_stickers
 PROP_... = extStickersMode, 1
 RESOURCE_0 = txStickers
 RESOURCE_FILE_0 = my_texture_pack.zip::stickers.dds
