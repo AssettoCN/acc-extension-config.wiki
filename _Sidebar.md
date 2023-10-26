@@ -37,6 +37,7 @@
 - [Model Replacements](General-–-Model-replacements)
 - [Shader Replacements](General-–-Shader-replacements)
 - [Scene Queries](General-–-Scene-queries)
+- [UV2](General-–-UV2)
 
 ## Car Configs
 
