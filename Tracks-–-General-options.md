@@ -20,9 +20,8 @@ TERRAIN_SHADOWS_THRESHOLD = 0.0  ; ?
 FIREWORKS_POS_... = 12.4, 100.5, 340.0   ; x,y,z position for fireworks
 FIREWORKS_POS_... = 16.4, 101.0, 341.0   ; x,y,z another second position for fireworks
 
-[SHADERS_FALLBACK]
-; list of water materials using Stereo’s UV shader, for fallback if it’s missing (temporary)
-WATER = material1, material2
+[WEATHER_FX]
+SKY_BELOW_HORIZON = 1  ; how far should sky be rendered below the horizon (default value is 0.2115, set to 1 to have 360° sky)
 
 [SPECTATORS]
 ; list of meshes used for custom spectators (not "camera_facing.ini" thing), to hide if user chose to hide spectators in certain modes
