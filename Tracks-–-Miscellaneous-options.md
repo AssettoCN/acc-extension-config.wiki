@@ -140,7 +140,9 @@ Available for:
 
 ### Flammable materials
 
-![Some materials can be set on fire](https://thumbs.gfycat.com/ExcellentSoggyLadybird-size_restricted.gif)
+Some materials can be set on fire:
+
+https://github.com/ac-custom-shaders-patch/acc-extension-config/assets/3996502/4d9fe189-7c5c-4784-ab51-4ed6256f0a35
 
 To activate, add to your `[SHADER_REPLACEMENT_...]`:
 
