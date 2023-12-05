@@ -71,7 +71,7 @@ Flags:
 
 - `SMOOTH`: available since 0.1.78, smooths out motion for cars moving slow to prevent shaking on large tracks.
 
-Also, available since 0.1.78, enabled custom motion allows to disable colliders for remote cars on jumps (caused by connection issues). Nearby cars with colliders disabled would flash blue. Colliders would be disabled for some time, but kept disabled if there is an ongoing contact, so that cars wouldn’t fly away from each other. Here is [this feature in action](https://gfycat.com/fortunatewiltederne) (camera focused on remote “laggy” car losing connection for a bit, collisions in pits enabled).
+Also, available since 0.1.78, enabled custom motion allows to disable colliders for remote cars on jumps (caused by connection issues). Nearby cars with colliders disabled would flash blue. Colliders would be disabled for some time, but kept disabled if there is an ongoing contact, so that cars wouldn’t fly away from each other. Here is [this feature in action](https://files.acstuff.ru/shared/8pFk/20220427-225256.mp4) (camera focused on remote “laggy” car losing connection for a bit, collisions in pits enabled).
 
 ```ini
 [EXTRA_TWEAKS]
