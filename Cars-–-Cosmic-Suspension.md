@@ -19,6 +19,10 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 > * "Strut" steer axis issue. Fixed for 0.2
 > * Rim offset not working. Working in 0.2, see docs for functionality (different to KS).
 > * Whole world of a mess with damper/spring setup options. All sorted on 0.2.
+>
+>**0.2.0**
+> * Preload broken on coilovers using spring luts. Fixed for 0.2.1
+> * ENGINE_TORQUE_BODY not working 100% correctly when using TORQUE_MODE_EX=2 (one function still applying torque to the wrong body). Fixed with 0.2.1
 
 Make sure to read through the entirety of each of the following examples, as they have critical information spread throughout.
 
@@ -144,6 +148,8 @@ J0_PARITY=0                     ;intentionally not mirrored as there is only one
 PULL_FORCE=0			;1 for pull spring/damper, default 0 (normally-compressed spring/damper)
 INSTALL_RATE=4000000		;optional - installation stiffness of the coilover assembly, N/m
 RATE=200000			;N/m
+;HELPER_RATE=2000		;N/m of helper spring - new for 0.2.2 - does not work with spring lut at this time (spring lut acts in parallel with linear springs, not in series)
+;HELPER_TRAVEL=0.02		;m of deflection at which helper compresses fully - new for 0.2.2
 ;BODY_A=CHASSIS2                ;CHASSIS by default
 BODY_B=ROCKER                   ;HUB_L by default
 PRELOAD=0.0			;meters
