@@ -281,7 +281,7 @@ Available since 0.1.76. Specify a URL to a bit of code to run on client machines
 [SCRIPT_...]
 SCRIPT = path  ; Path can be either a web URL: for example, you can store your script 
                ; on https://gist.github.com and use the raw link, or you can set a path
-               ; relative to “assettocorsa/extension/lua” for development purposes and
+               ; relative to “assettocorsa/extension/lua/online” for development purposes and
                ; edit scripts live.
 … = …          ; Any other parameters set in this section can be accessed by the script,
                ; thus allowing to configure the same script to use with different servers.
