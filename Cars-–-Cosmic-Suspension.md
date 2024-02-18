@@ -1,4 +1,4 @@
-### [Beta] CSP v0.1.79+ New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
+### [Beta] CSP v0.1.79+ New "COSMIC" (Comprehensive Suspension with Modular Input of Configurations) suspension type allows for custom definition of suspension not otherwise available in AC
 
 Fully supported in CSP v0.20+
 
