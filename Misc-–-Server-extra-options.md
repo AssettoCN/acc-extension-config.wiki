@@ -40,6 +40,7 @@ HIDE_MAP = 1                         ; Hides default AC map app (users could sti
 
 ; Available since 0.1.79:
 SLIPSTREAM_MULT = 1                  ; Can be used to increase or decrease the intensity of slipstream effect
+DISABLE_RAIN_PHYSICS = 0             ; Set to 1 to disable rain physics 
 ```
 
 ### Pit speed limiter settings
