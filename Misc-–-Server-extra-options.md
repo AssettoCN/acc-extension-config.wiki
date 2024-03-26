@@ -266,12 +266,6 @@ WITH_PHYSICS = 1  ; Forcefully activates rain physics (make sure to enable custo
 ; Settings for rain racing line of RainFX.
 [RAIN_RACING_LINE_PREVIEW]
 … = …  ; Same keys and values as in “[RACING_LINE_DEV]” section of rain_fx.ini
-
-; Some old experiment in trying to set a new online mode with pursuits. Not sure
-; if functional, never really managed to test it properly. Very basic stuff,
-; more of a proof-of-concept to see if it would be interesting at all or not.
-[PURSUIT_MODE_PREVIEW]
-ACTIVE = 1
 ```
 
 ### Online scripts
