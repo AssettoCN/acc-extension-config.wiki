@@ -23,6 +23,9 @@ These meshes would be rendered last, that way they wouldn’t cause problems wit
 Material `[Material_Glass]` has an extra feature for rendering certain areas facing a local point differently. It can be useful for cars like Lotus Type 49, making edges of glass look differently by blurring things behind it. Here is how to set it up:
 
 ```ini
+[INCLUDE]
+INCLUDE = common/materials_glass.ini   ; template for it
+
 [Material_Glass]
 Materials = glass_material
 PROP_... = extEdgePosL, 0, 1, 0      ; look-at point

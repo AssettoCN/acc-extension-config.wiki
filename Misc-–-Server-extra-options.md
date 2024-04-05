@@ -40,6 +40,7 @@ HIDE_MAP = 1                         ; Hides default AC map app (users could sti
 
 ; Available since 0.1.79:
 SLIPSTREAM_MULT = 1                  ; Can be used to increase or decrease the intensity of slipstream effect
+DISABLE_RAIN_PHYSICS = 0             ; Set to 1 to disable rain physics 
 ```
 
 ### Pit speed limiter settings
@@ -71,7 +72,7 @@ Flags:
 
 - `SMOOTH`: available since 0.1.78, smooths out motion for cars moving slow to prevent shaking on large tracks.
 
-Also, available since 0.1.78, enabled custom motion allows to disable colliders for remote cars on jumps (caused by connection issues). Nearby cars with colliders disabled would flash blue. Colliders would be disabled for some time, but kept disabled if there is an ongoing contact, so that cars wouldn’t fly away from each other. Here is [this feature in action](https://gfycat.com/fortunatewiltederne) (camera focused on remote “laggy” car losing connection for a bit, collisions in pits enabled).
+Also, available since 0.1.78, enabled custom motion allows to disable colliders for remote cars on jumps (caused by connection issues). Nearby cars with colliders disabled would flash blue. Colliders would be disabled for some time, but kept disabled if there is an ongoing contact, so that cars wouldn’t fly away from each other. Here is [this feature in action](https://files.acstuff.ru/shared/8pFk/20220427-225256.mp4) (camera focused on remote “laggy” car losing connection for a bit, collisions in pits enabled).
 
 ```ini
 [EXTRA_TWEAKS]
@@ -265,12 +266,6 @@ WITH_PHYSICS = 1  ; Forcefully activates rain physics (make sure to enable custo
 ; Settings for rain racing line of RainFX.
 [RAIN_RACING_LINE_PREVIEW]
 … = …  ; Same keys and values as in “[RACING_LINE_DEV]” section of rain_fx.ini
-
-; Some old experiment in trying to set a new online mode with pursuits. Not sure
-; if functional, never really managed to test it properly. Very basic stuff,
-; more of a proof-of-concept to see if it would be interesting at all or not.
-[PURSUIT_MODE_PREVIEW]
-ACTIVE = 1
 ```
 
 ### Online scripts
@@ -281,7 +276,7 @@ Available since 0.1.76. Specify a URL to a bit of code to run on client machines
 [SCRIPT_...]
 SCRIPT = path  ; Path can be either a web URL: for example, you can store your script 
                ; on https://gist.github.com and use the raw link, or you can set a path
-               ; relative to “assettocorsa/extension/lua” for development purposes and
+               ; relative to “assettocorsa/extension/lua/online” for development purposes and
                ; edit scripts live.
 … = …          ; Any other parameters set in this section can be accessed by the script,
                ; thus allowing to configure the same script to use with different servers.

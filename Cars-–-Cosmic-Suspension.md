@@ -1,5 +1,6 @@
-### [Beta] CSP v1.79+ New "cosmic" suspension type (allows for custom definition of suspension not otherwise available in AC)
+### [Beta] CSP v0.1.79+ New "COSMIC" (Comprehensive Suspension with Modular Input of Configurations) suspension type allows for custom definition of suspension not otherwise available in AC
 
+Fully supported in CSP v0.20+
 
 Note: only recommended for adept physics developers - cosmic removes many development boundaries, but this means it is quite easy to overstep them (and e.g. cause the game to crash). Additionally, Assetto Corsa's (relatively low) default physics rate means that certain suspension types will not function well. The more complicated and stiff the linkage, the more difficulty the Open Dynamics Engine physics solver will have. Visit the CSP Discord for development support or to make documentation suggestions.
 
@@ -9,17 +10,21 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 
 > **Known Bugs:**
 >
->**1.79**
-> * Slider joint is broken. Fixed for 1.8.
-> * "Simple" damper values do not work on coilovers. Fixed for 1.8.
-> * Coilovers require DAMPER_LUTS and dampers.ini. Fixed for 1.8 via allowing above option.
-> * FLIP_PRELOAD accidentally defaults to 1. Set FLIP_PRELOAD=0 for normal behavior. Will default to 0 for 1.8.
-> * Damper luts potentially broken. Good on 1.8.
-> * "Strut" steer axis issue. Fixed for 1.8
-> * Rim offset not working. Working in 1.8, see docs for functionality (different to KS).
-> * Whole world of a mess with damper/spring setup options. All sorted on 1.8.
+>**0.1.79**
+> * Slider joint is broken. Fixed for 0.2.
+> * "Simple" damper values do not work on coilovers. Fixed for 0.2.
+> * Coilovers require DAMPER_LUTS and dampers.ini. Fixed for 0.2 via allowing above option.
+> * FLIP_PRELOAD accidentally defaults to 1. Set FLIP_PRELOAD=0 for normal behavior. Will default to 0 for 0.2.
+> * Damper luts potentially broken. Good on 0.2.
+> * "Strut" steer axis issue. Fixed for 0.2
+> * Rim offset not working. Working in 0.2, see docs for functionality (different to KS).
+> * Whole world of a mess with damper/spring setup options. All sorted on 0.2.
+>
+>**0.2.0**
+> * Preload broken on coilovers using spring luts. Fixed for 0.2.1
+> * ENGINE_TORQUE_BODY not working 100% correctly when using TORQUE_MODE_EX=2 (one function still applying torque to the wrong body). Fixed with 0.2.1
 
-Make sure to read through the entirety of each of the following examples, as they have important information spread throughout.
+Make sure to read through the entirety of each of the following examples, as they have critical information spread throughout.
 
 ---
 
@@ -29,7 +34,7 @@ Example implementation (note: may not load in-game if copy and pasted directly, 
 ```ini
 [_EXTENSION]
 TORQUE_MODE_EX=2                ;highly recommended
-DAMPER_LUTS=1                   ;required for coilovers as of v1.79, not required as for v1.80+
+DAMPER_LUTS=1                   ;required for coilovers as of v0.1.79, not required as for v0.2+
 
 ;[ODE]                          ;optional - tuning these parameters can help with stability. See Open Dynamics Engine Manual (http://ode.org/wiki/index.php/Manual#Joint_error_and_the_Error_Reduction_Parameter_.28ERP.29) for more information.
 ;ERP=0.9                        ;this is the AC default for certain joint types, others (and global value) are 0.3
@@ -63,8 +68,8 @@ BODY_1_POS=0.8, 0.2, 0.4
 
 HJ0=ROCKER_HINGE                ;hinge joints can be used for many different things, in this case, as a rocker arm hinge
 HJ0_BODY_B=ROCKER               ;if BODY_A is not listed, it is assumed to be CHASSIS, and if BODY_B is not listed, it is assumed to be HUB_L. This is true for all joint types. HUB_R also available, L is default.
-HJ0_POS0=0.6, 0, 1              ;POS_A and POS_B will alternatively work in CSP v1.80 and later. Position relative to wheel (same as KS)
-HJ0_POS1=0.6, 0.1, 1
+HJ0_POS_A=0.6, 0, 1              ;POS0 and POS1 were standard in v0.1.79. POS_A and POS_B will alternatively work in CSP v0.2 and later and will be standard. POS0 and POS1 still usable for backwards compatibility. Position relative to wheel (same as KS)
+HJ0_POS_B=0.6, 0.1, 1
 HJ0_PARITY=-1                       ;-1 means mirrored left and right, 0 means left only, 1 means right only, default -1
 
 ;important note about body assignment:
@@ -72,51 +77,53 @@ HJ0_PARITY=-1                       ;-1 means mirrored left and right, 0 means l
 
 ;HJ1=CHASSIS_HINGE              ;you can use hinges to create a rudimentary version of chassis flex by connecting the main chassis and sub chassis bodies with a torsion bar (shown later)
 ;HJ1_BODY_B=CHASSIS2 
-;HJ1_CARPOS0=0, 0, 1.5
-;HJ1_CARPOS1=0, 0, -1.5
+;HJ1_CARPOS_A=0, 0, 1.5
+;HJ1_CARPOS_B=0, 0, -1.5
 
 DJ0=WB_BOTTOM_FRONT             ;distance joints are what is used by e.g. DWB suspension in AC
 ;DJ0_BODY_A=CHASSIS2
-DJ0_POS0=0.6, -0.1, 0.4
-DJ0_POS1=0.05, -0.1, 0.0        ;if creating a 3-point wishbone (as shown here), make sure that its hub coordinates are shared or the solver will have issues
+DJ0_POS_A=0.6, -0.1, 0.4
+DJ0_POS_A_1=0.6, -0.11, 0.4      ;suspension geometry adjustment available in v0.2+, see setup.ini docs below
+DJ0_POS_B=0.05, -0.1, 0.0        ;if creating a 3-point wishbone (as shown here), make sure that its hub coordinates are shared or the solver will have issues
 DJ1=WB_BOTTOM_REAR
 ;DJ1_BODY_A=CHASSIS2
-DJ1_POS0=0.6, -0.1, -0.1
-DJ1_POS1=0.05, -0.1, 0.0
+DJ1_POS_A=0.6, -0.1, -0.1
+DJ1_POS_B=0.05, -0.1, 0.0
 DJ1_KP=0                        ;indicate that this joint is kingpin bottom (also works for ball joints) - used for steering axis - POS1+BODY_B is the designated coordinate/body combination
 
 DJ2=WB_TOP_FRONT
 ;DJ2_BODY_A=CHASSIS2
-DJ2_POS0=0.5, 0.0, 0.3
-DJ2_POS1=0.1, 0.05, 0.1
+DJ2_POS_A=0.5, 0.0, 0.3
+DJ2_POS_B=0.1, 0.05, 0.1
 DJ3=WB_TOP_REAR
 ;DJ3_BODY_A=CHASSIS2
-DJ3_POS0=0.6, 0.0, 0.1
-DJ3_POS1=0.1, 0.05, 0.1
+DJ3_POS_A=0.6, 0.0, 0.1
+DJ3_POS_B=0.1, 0.05, 0.1
 DJ3_KP=1                        ;indicate that this joint is kingpin top
 
 STEER_JOINT_0=STEER_LINK        ;tie rods - only difference to distance joints is toe setup + they're steered
 ;STEER_JOINT_0_BODY_A=CHASSIS2
-STEER_JOINT_0_POS0=0.7, 0.0, -0.2 ;car side (body A is chassis in this case). POS_A & POS_B will work in 1.80
-STEER_JOINT_0_POS1=0.05, 0.0, -0.2 ;tire side (body B is the hub)
+STEER_JOINT_0_POS_A=0.7, 0.0, -0.2 ;car side (body A is chassis in this case). POS_A & POS_B work in 0.2
+STEER_JOINT_0_POS_A_1=0.7, 0.0, -0.22
+STEER_JOINT_0_POS_B=0.05, 0.0, -0.2 ;tire side (body B is the hub)
 
 DJ4=PUSHROD                     ;distance joint being used as a pushrod from the hub to the rocker
 DJ4_BODY_A=ROCKER
-DJ4_POS0=0.6, 0.1, 0.05         ;rocker side
-DJ4_POS1=0.1, -0.2, 0.1         ;wheel side
+DJ4_POS_A=0.6, 0.1, 0.05         ;rocker side
+DJ4_POS_B=0.1, -0.2, 0.1         ;wheel side
 DJ4_LENGTH_OFFSET = 0.0         ; default length adjustment - in this case, the pushrod will be used to adjust ride height, so this is somewhat analogous to "rod_length" in vanilla suspension types. Most suspension, however, will use spring preload for this instead.
 
 DJ5=T_BAR_ROD
 DJ5_BODY_A=ROCKER
 DJ5_BODY_B=T_BAR
-DJ5_POS0=0.7, 0.1, 0.1          ;rocker side
-DJ5_POS1=0.7, 0.2, 0.4          ;t-bar side
+DJ5_POS_A=0.7, 0.1, 0.1          ;rocker side
+DJ5_POS_B=0.7, 0.2, 0.4          ;t-bar side
 
 DJ6=ARB_CONSTRAINT1             ;these distance joints are recreating a relatively complicated ARB/3rd spring linkage
 ;DJ6_BODY_A=CHASSIS2
 DJ6_BODY_B=T_BAR
-DJ6_POS0=0.5, 0.0, 0.4          ;chassis side
-DJ6_POS1=0.8, 0.2, 0.4          ;t-bar side
+DJ6_POS_A=0.5, 0.0, 0.4          ;chassis side
+DJ6_POS_B=0.8, 0.2, 0.4          ;t-bar side
 DJ6_PARITY=-1
 
 J0=T_BAR_BJ                     ;ball joints can be used to connect rigid bodies together to only allow for rotational degrees of freedom
@@ -126,14 +133,15 @@ J0_POS=0.8, 0.0, 0.4
 J0_PARITY=0                     ;intentionally not mirrored as there is only one of these parts on the car
 
 ;SLIDER_0=TOOLBOX_PATH          ;slider locks 2 rigidbodies into moving along a single axis.
-;SLIDER_0_BODY_B=TOOLBOX        ;can either directly define AXIS or use POS0, POS1 to calculate it
+;SLIDER_0_BODY_B=TOOLBOX        ;can either directly define AXIS or use POS_A, POS_B to calculate it
 ;SLIDER_0_AXIS=0.0,0.0,1.0
-;SLIDER_0_POS0=0,0,0            ;generated axis takes precedence over AXIS, either are fine to use
-;SLIDER_0_POS1=0,0,1
+;SLIDER_0_POS_A=0,0,0            ;generated axis takes precedence over AXIS, either are fine to use
+;SLIDER_0_POS_B=0,0,1
 
 ;[REAR_TORSION_0]               ;torsion bars can be used for chassis flex - make sure you don't make an undamped spring!
 ;RATE=30000                     ;Nm/deg
 ;PRELOAD_TORQUE=0                      ;Nm of preload to apply to hinge
+;PRELOAD=0                      ;degrees of preload to apply to hinge (additive with torque)
 ;HINGE=CHASSIS_HINGE            ;hinge that torsion bar is attached to
 ;PARITY=0
 
@@ -141,12 +149,14 @@ J0_PARITY=0                     ;intentionally not mirrored as there is only one
 PULL_FORCE=0			;1 for pull spring/damper, default 0 (normally-compressed spring/damper)
 INSTALL_RATE=4000000		;optional - installation stiffness of the coilover assembly, N/m
 RATE=200000			;N/m
+;HELPER_RATE=2000		;N/m of helper spring - new for 0.2.2 - does not work with spring lut at this time (spring lut acts in parallel with linear springs, not in series)
+;HELPER_TRAVEL=0.02		;m of deflection at which helper compresses fully - new for 0.2.2
 ;BODY_A=CHASSIS2                ;CHASSIS by default
 BODY_B=ROCKER                   ;HUB_L by default
 PRELOAD=0.0			;meters
 PRELOAD_FORCE=2400		;N - this can be used in cases where spring length is desired to always be the same at static ride height, regardless of the spring used. In this case, the car is using a pushrod for ride height and it is desired that the dampers stay at "design" length, so preload force is used.
-POS0=0.5, 0.1, 0.5	        ;POS_A and POS_B in 1.80+
-POS1=0.7, 0.1, 0.1
+POS_A=0.5, 0.1, 0.5	        ;POS_A and POS_B in 0.2+
+POS_B=0.7, 0.1, 0.1
 MIN_LENGTH=0.3		        ;minimum length of the damper (where it hits the hard stops and limits suspension travel)
 MAX_LENGTH=0.5		        ;maximum length of the damper
 END_RATE=1000000		;spring rate of hard stops
@@ -163,8 +173,8 @@ RATE=0				;N/m - no spring in this case, only bump stops
 BODY_B=T_BAR
 PRELOAD=0.0			;meters
 PRELOAD_FORCE=0			;N - no preload of any kind shown here as the rest of the suspension is taking care of that (it also wouldn't work as there's no spring on this coilover)
-POS0=0.8, 0.1, 0.1 	        ;chassis (body A)
-POS1=0.8, 0.2, 0.4	        ;t-bar
+POS_A=0.8, 0.1, 0.1 	        ;chassis (body A)
+POS_B=0.8, 0.2, 0.4	        ;t-bar
 MIN_LENGTH=0.2		
 MAX_LENGTH=0.4
 END_RATE=1000000			
@@ -175,7 +185,7 @@ PARITY=0                        ;not mirrored as there's only one heave spring
 ELECT_LOG=HEAVE
 FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the setup menu, see setup.ini entry below for explanation
 ;DAMP_BUMP=5000                 ;N sec/m 
-;DAMP_FAST_BUMP=1000            ;Note: these lines do not work as of v1.79 but will be functional in v1.80+
+;DAMP_FAST_BUMP=1000            ;Note: these lines do not work as of v1.79 but will be functional in v0.2+
 ;DAMP_FAST_BUMPTHRESHOLD=0.05
 ;DAMP_REBOUND=10000
 ;DAMP_FAST_REBOUND=2000
@@ -183,8 +193,8 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 
 ;[REAR_SPRING_0]                ;simple springs can also be added
 ;PULL_FORCE=1                   ;default 0, this works differently to how coilovers work. It pulls from both negative and positive deflection. On coilovers, the sign is simply flipped
-;POS0=0.7, 0.1, 0.1 	        ;chassis (body A)
-;POS1=0.7, 0.2, 0.4	        ;t-bar
+;POS_A=0.7, 0.1, 0.1 	        ;chassis (body A)
+;POS_B=0.7, 0.2, 0.4	        ;t-bar
 ;BODY_A=ROCKER
 ;BODY_B=T_BAR
 ;RATE=1                         ;N/m
@@ -202,8 +212,8 @@ FLIP_PRELOAD=1                  ;this can flip the sign of the preload in the se
 ;DAMP_FAST_REBOUNDTHRESHOLD=0.10
 ;BODY_A=CHASSIS
 ;BODY_B=HUB_L
-;POS0=0.3,0.5,0
-;POS1=0.3,0.0,0
+;POS_A=0.3,0.5,0
+;POS_B=0.3,0.0,0
 ;MIN_LENGTH=0.355
 ;MAX_LENGTH=0.575
 ;END_RATE=1000000
@@ -221,7 +231,7 @@ New headers (**1.79 only**):
 
 [FRONT_0_BLOWOFF]
 ```
-**1.80+**:
+**v0.2+**:
 ```ini
 [FRONT_0] ;for simple dampers
 
@@ -290,6 +300,37 @@ POS_X=0.5
 POS_Y=7
 HELP=NULL
 
+[DJ0_POS_A_SETTING_LR]     ;change the coordinates used for a given joint, currently available for DJ and STEER_JOINT (v0.2+)
+SHOW_CLICKS=0
+TAB=SUSPENSION
+NAME=Front Geometry
+LUT=setup_front_susp.lut ;lut optional, it selects the indices as defined in the suspension.ini entry, so can use MIN/MAX/STEP as well.
+DEFAULT=0                ;change the default loaded suspension geometry
+POS_X=0.5
+POS_Y=3
+HELP=NULL
+
+[STEER_JOINT_0_POS_A_SETTING_LR]
+SHOW_CLICKS=0
+TAB=SUSPENSION
+NAME=Front Geometry
+LUT=setup_front_susp.lut ;lut optional, it selects the indices as defined in the suspension.ini entry, so can use MIN/MAX/STEP as well.
+DEFAULT=0                ;change the default loaded suspension geometry
+POS_X=0.5
+POS_Y=3
+HELP=NULL
+
+[STEER_JOINT_0_LENGTH_OFFSET_LR] ;v0.2+ works for any steer joint. Adjust length via setup, 0 is design length.
+SHOW_CLICKS=0
+TAB=SUSPENSION
+NAME=Tie Rod Length Rear
+MIN=-100 ;0.1mm
+MAX=100  ;0.1mm
+STEP=2   ;0.1mm
+POS_X=0.5
+POS_Y=7
+HELP=NULL
+
 [SPRING_PRELOAD_LR_C1] ; spring gap flipped sign 0.1mm - can use preload inversely to gap a spring, in this case, "preload" actually is being used for the spring gap, hence the flipped value in the suspensions.ini
 SHOW_CLICKS=0
 TAB=SUSPENSION HEAVE
@@ -332,7 +373,7 @@ POS_X=0.5
 POS_Y=5
 HELP=Null
 
-[DAMPER_BUMP_LF_C0] ;1.80+ the index now matches the suspensions ini index instead of the "true" index on the car. e.g. If there's a parity=0 damper at index 1 in the suspensions.ini, LF_1 will exist and RF_1 will not.
+[DAMPER_BUMP_LF_C0] ;v0.2+ the index now matches the suspensions ini index instead of the "true" index on the car. e.g. If there's a parity=0 damper at index 1 in the suspensions.ini, LF_1 will exist and RF_1 will not.
 SHOW_CLICKS=2
 TAB=DAMPERS
 NAME=Bump
@@ -344,7 +385,7 @@ POS_X=0
 POS_Y=0
 HELP=HELP_LF_DAMPER_BUMP
 
-;[DAMPER_BUMP_LF_0] ;1.80+
+;[DAMPER_BUMP_LF_0] ;v0.2+
 ;SHOW_CLICKS=2
 ;TAB=DAMPERS
 ;NAME=Bump
@@ -355,6 +396,68 @@ HELP=HELP_LF_DAMPER_BUMP
 ;POS_X=0
 ;POS_Y=0
 ;HELP=HELP_LF_DAMPER_BUMP
+```
+---
+
+*suspensions.ini working examples*
+
+MacPherson Strut:
+```ini
+[FRONT]
+TYPE=COSMIC
+RIM_OFFSET=0.047	; OEM Spec										
+BASEY=-0.222	
+TRACK=1.565 ; offset added to track with COSMIC (essentially measuring hub to hub), vanilla TRACK=1.471									
+HUB_MASS=52.2		; Front unsprung mass, excluding any unsprung mass added below
+
+BODY_0_NAME=STRUT_HELPER
+BODY_0_MASS=10
+BODY_0_POS=0.215,0.45,-0.0306 ; should be at strut top, this body allows the slider to mount to the chassis with a ball joint
+BODY_0_MIRROR=1
+; steer link
+STEER_JOINT_0=STEER_LINK
+STEER_JOINT_0_POS_A=0.385, -0.078, 0.07
+STEER_JOINT_0_POS_B=0.039, -0.100, 0.129
+DJ0=LCA_REAR
+DJ0_POS_A=0.42,-0.091, -0.34
+DJ0_POS_B=0.0525, -0.122, 0.01
+DJ0_KP=0
+DJ1=LCA_FRONT
+DJ1_POS_A=0.42,-0.091 ,-0.04
+DJ1_POS_B=0.0525, -0.122, 0.01
+; attach strut to the car
+J0=STRUT_TOP
+J0_BODY_B=STRUT_HELPER
+J0_POS=0.215,0.45,-0.0306
+J0_KP=1
+; slider lets the hub move relative to the helper
+SLIDER_0=STRUT_MOTION
+SLIDER_0_BODY_A=STRUT_HELPER
+SLIDER_0_AXIS=-0.108, -0.45, 0.0306 ; axis or positions should both work
+SLIDER_0_POS_A=0.215,0.45,-0.0306    ; positions used if present
+SLIDER_0_POS_B=0.107,0.0,0.0
+
+TOE_OUT=0.00000			 					; Toe-out expressed as the lateral offset of the chassis-side tie rod mount in meters
+STATIC_CAMBER=-0.7							; Static Camber in degrees. Actual camber relative to suspension geometry and movement, check values in game
+
+[FRONT_COILOVER_0]
+RATE=21000
+PRELOAD=0.138
+POS_A=0.215,0.45,-0.0306 ; strut top
+POS_B=0.107,0.0,0.0 ; same as the slider
+MIN_LENGTH=0.40
+MAX_LENGTH=0.54
+BUMPSTOP_GAP=0.033
+
+[FRONT_DAMPER_0] ;uses simple damping rates
+DAMP_BUMP=2750		
+DAMP_FAST_BUMP=1040	
+DAMP_FAST_BUMPTHRESHOLD=0.053		
+DAMP_REBOUND=5850	
+DAMP_FAST_REBOUND=2700	
+DAMP_FAST_REBOUNDTHRESHOLD=0.053	
+POS_A=0.215,0.45,-0.0306 ; same coordinates as the coilover
+POS_B=0.107,0.0,0.0
 ```
 
 ---

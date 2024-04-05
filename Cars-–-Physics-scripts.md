@@ -24,6 +24,19 @@ More functions will be added soon.
 
 ### A few short examples
 
+- Use Extra A switch to toggle between engine power LUTs:
+
+  ```lua
+  local carPh = ac.accessCarPhysics()
+  local powerBase = ac.DataLUT11.carData(car.index, 'power.lut')
+  local powerAlt = ac.DataLUT11.carData(car.index, 'power_alt.lut')
+
+  function script.update(dt)
+    local activeLUT = car.extraA and powerAlt or powerBase
+    ac.overrideEngineTorque(activeLUT:get(carPh.rpm))
+  end
+  ```
+
 - Exploding engine if engine water temperature exceeds 95 degrees:
 
   ```lua

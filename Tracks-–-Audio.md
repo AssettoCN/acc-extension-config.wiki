@@ -64,5 +64,11 @@ LAG = 0.97
 ID = event/path
 INPUT_KEY_0 = some_parameter
 INPUT_VALUE_0 = NIGHT_VOLUME
+
+[EVENT_...]
+; audio event following an animated object:
+ID = event/path
+RELATIVE_TO = node_name  ; or mesh_name
+
 ; and so on
 ```
