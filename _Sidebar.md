@@ -4,6 +4,7 @@
 - [Screenshots Name Format](General-–-Screenshots-name-format)
 - [Configs Format (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
 - [Filtering](General-–-Filtering)
+- [Linear Color Space](General-–-Linear-color-space)
 
 ## Car Physics
 
