@@ -70,7 +70,7 @@ Please avoid editing those, especially material settings, unless you need to rec
 
 ### Guessing
 
-By default, patch would assign ceramic brakes to racing cars and open wheelers no earlier than 1990, and some sporty cars made after 2004–2010.
+By default, patch would assign ceramic brakes to racing cars and open wheelers no earlier than 1990, and some sporty cars made after 2004–2010. [See also](https://github.com/ac-custom-shaders-patch/acc-extension-config/wiki/Cars-%E2%80%93-About-guessed-configs)
 
 ### Features to add later
 
