@@ -18,7 +18,7 @@ For more parameters and detailed documentation open “extension/config/tracks/c
 
 <img src="https://files.acstuff.ru/shared/hpXF/20220611-175637.png" width=380>
 
-For water drains filling with rain use `[Material_WaterDrain]` from the same “extension/config/tracks/common/materials_track.ini”.
+For water drains filling with rain use `[Material_WaterDrain]` from the same “extension/config/tracks/common/materials_track.ini”. See more: https://github.com/ac-custom-shaders-patch/acc-extension-config/blob/28463fa401fc91a0841a5757db431fd3ad9970ec/config/tracks/common/materials_track.ini#L399
 
 ### Caustics
 
