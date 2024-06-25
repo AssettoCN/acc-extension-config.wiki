@@ -40,7 +40,7 @@ BUMP_STOP_LUT = bsf.lut    		; Deflection|Force - must start with 0|0
 					; Legacy implementation. See further down the page for the current implementation.
 [HEAVE_FRONT]
 MOTION_RATIO = motion_ratio_hf.lut
-BUMP_STOP_LU T= bshf.lut
+BUMP_STOP_LUT = bshf.lut
 
 [REAR]
 MOTION_RATIO = motion_ratio_r.lut
