@@ -1,3 +1,5 @@
+**Deprecated; please see Cosmic Suspension for better solution**
+
 Highly experimental option for altering suspension geometry, which might help with some unusual cases. Please be very careful when setting it up and consider disabling FFB first just in case.
 
 All changes are done in “suspensions.ini”, file can be edited live (making things even more unstable: definitely disable FFB before doing that).
