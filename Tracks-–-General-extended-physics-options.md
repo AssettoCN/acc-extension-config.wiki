@@ -19,6 +19,7 @@ RANDOMIZED_CARS_POSITIONING = 0.1, 0.1  ; Slightly randomize car positions and o
                                         ; when positioning. First value in meters randomizes position,
                                         ; second is for orientation.
 
+PIT_ALTITUDE = 0          ; based on pits, set real altitude of a track in meters, see at the end for another method
 ```
 
 Also, enabling custom track physics automatically activates box collider detection for [dynamic physics objects](Tracks-–-Dynamic-physics-objects).
@@ -74,4 +75,11 @@ For goofing around you can change the gravity, although currently that change wo
 ```ini
 [_EXTENSION]
 GRAVITY = -9.8
+```
+
+### Track Altitude
+
+```ini
+[ALTITUDE]
+BASE = 0   ; set real altitude in meter, i think its based on the origin (0,0,0) / just added to that
 ```
