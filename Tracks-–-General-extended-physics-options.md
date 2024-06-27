@@ -81,5 +81,5 @@ GRAVITY = -9.8
 
 ```ini
 [ALTITUDE]
-BASE = 0   ; set real altitude in meter, i think its based on the origin (0,0,0) / just added to that
+BASE = 0   ; set real altitude in meter, also based on pit0 position ~~i think its based on the origin (0,0,0) / just added to that~~
 ```
