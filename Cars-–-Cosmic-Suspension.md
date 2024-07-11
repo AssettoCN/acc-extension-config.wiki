@@ -23,6 +23,9 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 >**0.2.0**
 > * Preload broken on coilovers using spring luts. Fixed for 0.2.1
 > * ENGINE_TORQUE_BODY not working 100% correctly when using TORQUE_MODE_EX=2 (one function still applying torque to the wrong body). Fixed with 0.2.1
+>
+>**Current**
+> * Preload broken on torsion bars, use PRELOAD_TORQUE instead. Will be fixed for 0.2.5
 
 Make sure to read through the entirety of each of the following examples, as they have critical information spread throughout.
 
