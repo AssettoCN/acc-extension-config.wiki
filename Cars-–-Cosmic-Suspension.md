@@ -80,7 +80,7 @@ HJ0_PARITY=-1                       ;-1 means mirrored left and right, 0 means l
 
 ;HJ1=CHASSIS_HINGE              ;you can use hinges to create a rudimentary version of chassis flex by connecting the main chassis and sub chassis bodies with a torsion bar (shown later)
 ;HJ1_BODY_B=CHASSIS2 
-;HJ1_CARPOS_A=0, 0, 1.5
+;HJ1_CARPOS_A=0, 0, 1.5         ;carpos for joints is in the reference frame of BODY_A. A bit poorly named, may add alias in future.
 ;HJ1_CARPOS_B=0, 0, -1.5
 
 DJ0=WB_BOTTOM_FRONT             ;distance joints are what is used by e.g. DWB suspension in AC
