@@ -1,5 +1,9 @@
 CSP adds some new functions for Python apps, and here is the full list of them with argument names and return types. Each time function requires a vector argument, such as vec2, vec3 or vec4, you can pass either a corresponding amount of numbers directly, or pass them packed in a tuple.
 
+See also official and inofficial python docs: https://assettocorsamods.net/threads/doc-python-doc.59/
+Shared memory reference: https://assettocorsamods.net/threads/doc-shared-memory-reference.58/
+A getting started guide: https://assettocorsamods.net/threads/getting-started-with-ac-app-developing.716/#post-2892
+
 ```py
 # Track controls:
 
