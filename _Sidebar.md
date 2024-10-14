@@ -20,6 +20,7 @@
 - [Setup Items Driven By Controllers](Cars-–-Setup-controllers)
 - [Suspension](Cars-–-Suspension)
 - [Cosmic Suspension](Cars-–-Cosmic-Suspension)
+- [Tyre Types](Cars-–-Tyre-Types)
 
 ## Track Physics
 
@@ -29,6 +30,7 @@
 - [Collision Parameters](Tracks-–-Collision-parameters)
 - [Dynamic Physics Objects](Tracks-–-Dynamic-physics-objects)
 - [Geometric colliders](Tracks-–-Geometric-colliders)
+- [Surface Tweaks](Tracks-–-Surface-tweaks)
 
 ## Car & Track Configs
 
@@ -76,6 +78,7 @@
 - [Node Adjustments](Cars-–-Node-adjustments)
 - [Smart Mirror](Cars-–-Smart-Mirror)
 - [Sparks](Cars-–-Sparks)
+- [Tyres FX](Cars-–-Tyres-FX)
 - [Visually Adjustable Wings](Cars-–-Visually-adjustable-wings)
 - [Wheels](Cars-–-Wheels)
 - [Wobbly Bits](Cars-–-Wobbly-bits)
