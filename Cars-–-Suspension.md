@@ -180,7 +180,7 @@ ENABLE = 1 				; 0 to disable
 
 [FRONT]
 BUMP_SLOW_0 = damp_bump_slowf_0.lut	; Format: speed (m/s) | force (Newtons - sign does not matter).
-BUMP_SLOW_4 = damp_bump_slowf_4.lut
+BUMP_SLOW_4 = damp_bump_slowf_4.lut	; Note: SLOW entries do not extrapolate, only FAST do. If using SLOW only, ensure the velocities are high enough for intended use. At least up to 5 m/s is suggested as a baseline.
 BUMP_SLOW_9 = damp_bump_slowf_9.lut	; You must at least have a LUT for your first and final adjustment 
 REBOUND_SLOW_0 = damp_reb_slowf_0.lut	; (if not adjustable, you only need the _0 entry). 
 REBOUND_SLOW_4 = damp_reb_slowf_4.lut	; Linear interpolation between surrounding entries will be done for entries that are not present 
