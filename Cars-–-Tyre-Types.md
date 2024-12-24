@@ -8,7 +8,7 @@ Instead of learning all the guessing rules and tinkering with names, please cons
 - `SLICK`: slick tyres, terrible on anything wet.
 - `SEMISLICK`: semislick tyres, have some difficulties on wet surfaces.
 - `RAIN`: actual rain tyres (if any present, CSP won’t generate rain tyres).
-- `GRAVEL`: tyres for offroading (added in 0.2.4).
+- `GRAVEL`: tyres for offroading (added in 0.2.4-preview1).
   - `TYPE_HINT_MODIFIER = RALLY1`: modern aggressive rally tyres.
 - `ICE`: studded tyres (added in 0.2.5).
   - `TYPE_HINT_MODIFIER = RALLY`: more aggressive studs.
