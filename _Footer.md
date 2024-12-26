@@ -1,1 +1,1 @@
-_If you have any question or suggestions, please feel free to [add a new issue](https://github.com/ac-custom-shaders-patch/acc-extension-config/issues/new)._
+_If you have any questions or suggestions, please feel free to [add a new issue](https://github.com/ac-custom-shaders-patch/acc-extension-config/issues/new)._

@@ -50,6 +50,14 @@ PITS_ORDER = F<TR>                   ; Fuel, Tires, Repair
 
 ; Available since 0.2.3:
 SURFACES_FX = 0                      ; Enable the SurfacesFX module
+
+; Available since 0.2.5:
+DISABLE_AUTOBRAKING = 1              ; Enable the physics experiment to disable the autobrake
+
+AFK_AUTOKICK = 5, OPTION             ; Time in minutes
+                                     ; Available options, pick only one:
+                                     ; SPEED stationary cars will be kicked after time is up
+                                     ; INPUT is tracking car inputs and mouse position
 ```
 
 ### Pit speed limiter settings
@@ -125,21 +133,25 @@ Some basic physics tweaks that don’t require any custom physics stuff.
 
 ```ini
 [CUSTOM_PHYSICS]
-REAL_MASS = 1             ; Set to 1 to set real mass for rigid bodies of remote cars, helps with collisions
-                          ; not working as expected (acts like multiplier for actual mass, could be above 1
-                          ; to get collisions extra bouncy or below 1 to get collisions extra soft)
-EXTRAPOLATE_STATE = 1     ; Experimental option making all cars move smoother, not recommended to use
+REAL_MASS = 1                    ; Set to 1 to set real mass for rigid bodies of remote cars, helps with collisions
+                                 ; not working as expected (acts like multiplier for actual mass, could be above 1
+                                 ; to get collisions extra bouncy or below 1 to get collisions extra soft)
+EXTRAPOLATE_STATE = 1            ; Experimental option making all cars move smoother, not recommended to use
+
+; Available since CSP 0.2.5
+DISABLE_SURFACE_SNAPPING = 0,3,9 ; Comma separated list of pitbox indices (starting with 0)
+                                 ; Disable the auto-snap of a vehicle to the ground. Useful for planes.
 
 ; Available since 0.1.77, servers now can completely redefine collision parameters. All the values are 
 ; optional:
 [CUSTOM_COLLISIONS]
-SOFT_ERP = 0.99           ; Error reduction parameter
-SOFT_CFM = 0.0001         ; Constrain force mixing, the higher it is, the softer is the collision
-BOUNCE = 0.01             ; Bounce parameter
-FRICTION = 0.25           ; Contact friction
-INTENSITY = 1             ; Collision intensity (affects damage, audio and visual effects)
-MAX_DEPTH = 0.2           ; If set and collision depth is above that parameter, collision becomes hard: might 
-                          ; help with performance
+SOFT_ERP = 0.99                  ; Error reduction parameter
+SOFT_CFM = 0.0001                ; Constrain force mixing, the higher it is, the softer is the collision
+BOUNCE = 0.01                    ; Bounce parameter
+FRICTION = 0.25                  ; Contact friction
+INTENSITY = 1                    ; Collision intensity (affects damage, audio and visual effects)
+MAX_DEPTH = 0.2                  ; If set and collision depth is above that parameter, collision becomes hard: might 
+                                 ; help with performance
 ```
 
 ### Files verification

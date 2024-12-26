@@ -228,7 +228,15 @@ DEFAULT_MESHES = …  ; If selected tyres are not TYRES_0, TYRES_1, etc. (within
 
 ### Procedural normal textures
 
-TODO
+```ini
+[TYRES_FX_PATTERN]
+TYRES_REAR = 
+TYRES_FRONT = 
+TYRES_LEFT =  
+TYRES_RIGHT = 
+TYRES = 
+PATTERN_TRIM =
+```
 
 ### Shadowed wheels
 

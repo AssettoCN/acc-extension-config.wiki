@@ -6,7 +6,9 @@ Along with regular surface properties, such as `FRICTION` or `DAMPING`, there ar
   - `GRAVEL`;
   - `KERB`;
   - `OLD`;
-  - `SAND`.
+  - `SAND`;
+  - `ICE` (added in 0.2.5);
+  - `SNOW` (added in 0.2.5).
 - `_EXT_SURFACE_TYPE_MODIFIER`: adjusts SurfacesFX behavior for sand, grass and gravel. Default value is `REGULAR`.
   - `LOOSE`;
   - `REGULAR`;

@@ -3,8 +3,6 @@ Visually deforming walls can be a good thing to set if you’re using [soft wall
 ### Syntax
 
 ```ini
-; data/surfaces.ini:
-
 [DEFORMING_WALLS_...]
 MESHES = mesh0, …                ; List of meshes to deform
 MAX_DEPTH = 1.0                  ; Maximum deformation depth
