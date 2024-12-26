@@ -4,18 +4,15 @@ Look, behavior and lifespan of particles could be adjusted for different collide
 
 Since most settings are collider-specific, you can also set them in data/colliders.ini.
 
-### Syntax for extended config
+### Syntax
 
 ```ini
 [PARTICLES_FX]
-SPARKS_AS = STEEL ; base material tags for all the colliders including collider.kn5
-BODY_SPARKS_AS = CARBON ; material tags for collider.kn5
+SPARKS_AS = STEEL 			; base material tags for all the colliders including collider.kn5
+BODY_SPARKS_AS = CARBON 	; material tags for collider.kn5
 COLLIDER_0_SPARKS_AS = TITANIUM, SKIDPAD ; material tags for COLLIDER_0 in colliders.ini
 COLLIDER_1_SPARKS_AS = IRON ; material tags for COLLIDER_0 in colliders.ini
-
 ```
-
-POST_COMMENT
 
 ### Guessing
 
