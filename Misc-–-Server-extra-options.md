@@ -56,8 +56,8 @@ DISABLE_AUTOBRAKING = 1              ; Enable the physics experiment to disable 
 
 AFK_AUTOKICK = 5, OPTION             ; Time in minutes
                                      ; Available options, pick only one:
-                                     ; SPEED stationary cars will be kicked after time is up
-                                     ; INPUT is tracking car inputs and mouse position
+                                     ; SPEED: Cars travelling less than 0.4km/h on average
+                                     ; INPUT: Monitors car inputs and mouse movements
 ```
 
 ### Pit speed limiter settings
