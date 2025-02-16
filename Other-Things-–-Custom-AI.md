@@ -183,3 +183,6 @@ struct cai_debug_line {
 }
 ```
 
+# Example
+
+[Here is a basic C# program showing how to connect, set some inputs, control sim state and draw debug lines](https://gist.github.com/gro-ove/11489f32b3eb3c9e3df1e7819bb3008e).
