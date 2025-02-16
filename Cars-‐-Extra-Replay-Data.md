@@ -1,6 +1,6 @@
 Car scripts can write extra replay data via controller inputs. This feature was added in the **0.2.3** update. Simply define a schema in the car.ini file, and then use script controller inputs to read/write data that will get stored as replay data. Try and keep the number of replay inputs low.
 
-**car.ini:**
+**`car.ini`:**
 
 ```ini
 [_EXTENSION]
