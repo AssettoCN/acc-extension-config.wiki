@@ -105,6 +105,31 @@ More functions will be added soon.
   end
   ```
 
+- Using custom script setup items 
+
+  ```ini
+  [CUSTOM_SCRIPT_ITEM_0]
+  ID=SOME_ID_0
+  SHOW_CLICKS=0
+  TAB=SOME TAB
+  NAME=Some Setup Item
+  MIN=70
+  MAX=95
+  STEP=1
+  DEFAULT=88
+  POS_X=0.5
+  POS_Y=1
+  HELP=This does something
+  ```
+
+  ```lua
+  ac.setScriptSetupValue(("CUSTOM_SCRIPT_ITEM_0", 72)
+
+  function script.update(dt)
+    ac.debug("Some Setup Item",ac.getScriptSetupValue("CUSTOM_SCRIPT_ITEM_0")()) -- Outputs 72
+  end
+  ```
+
 ### Lua introduction
 
 [Here](https://github.com/ac-custom-shaders-patch/acc-lua-sdk) is an introduction in Lua scripting. Some more examples can be found [here](https://github.com/ac-custom-shaders-patch/acc-lua-examples/tree/main/cars_physics).
