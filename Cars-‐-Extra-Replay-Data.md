@@ -9,9 +9,23 @@ SCRIPT_INPUTS_REPLAY = 100:uint8, 101:unorm8, 102:half
 
 ```ini
 [_EXTENSION]
-SCRIPT_INPUTS_REPLAY = 100:uint8, unorm8, half, unint8 ;INDEX == 100, INDEX == 101, INDEX == 102, INDEX == 103
+SCRIPT_INPUTS_REPLAY = 100:uint8, unorm8, half, uint8 ;INDEX == 100, INDEX == 101, INDEX == 102, INDEX == 103
 ```
 Replay inputs can be added in the form of `<INDEX>:<TYPE>`. You can also define inputs with just `<TYPE>`, and their INDEX will be incremented from the last explicitly defined INDEX value.
+
+Known types:
+- `h`, `half`: 2 bytes, floating point (roughly, from 1/65536 to 65536);
+- `f`, `float`: 4 bytes, floating point;
+- `i8`, `int8`, `char`: 1 byte, from -128 to 127;
+- `u8`, `uint8`, `byte`: 1 byte, from 0 to 255;
+- `i16`, `int16`, `short`: 2 bytes, from -32768 to 32767;
+- `u16`, `uint16`, `ushort`: 2 bytes, from 0 to 65535;
+- `i32`, `int32`, `int`: 4 bytes, can be negative;
+- `u32`, `uint32`, `uint`: 4 bytes, positive integers only;
+- `unorm8`: 1 byte, from 0 to 1;
+- `norm8`: 1 byte, from -1 to 1;
+- `unorm16`: 2 bytes, from 0 to 1;
+- `norm16`: 2 bytes, from -1 to 1;
 
 _If your defined schema ever changes, any replays that were saved with the previous schema, will no longer replay the extra data that was recorded._
 
