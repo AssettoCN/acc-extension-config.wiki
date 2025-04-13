@@ -166,6 +166,19 @@ struct cai_sim_control {
 };
 ```
 
+Since 0.2.8, you can also control simulation time to speed things up with `AcTools.CSP.NewBehaviour.CustomAI.SimState.v1` (“v1” instead of “v0” to keep things compatible):
+
+```cpp
+struct cai_sim_control {
+  bool pause;               /* set to 1 to pause simulation */
+  bool restart_session;     /* set to 1 to restart current session */
+  bool disable_collisions;  /* if set to 1, collisions are disabled */
+  byte extra_sleep_ms;      /* in case your AI in development needs some time to come up with answer,
+                               this option can slow down the simulation */
+  float time_scale;         /* 1 for normal simulation time scale, increase to make time pass faster */
+};
+```
+
 # Drawing debug lines
 
 For debugging purposes you can also draw some debug lines. To do it, create a new file `AcTools.CSP.NewBehaviour.CustomAI.DebugLines.v0` with the size at least 16 KB and write this `cai_debug_lines` structure in it:
