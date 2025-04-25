@@ -17,4 +17,4 @@ Along with regular surface properties, such as `FRICTION` or `DAMPING`, there ar
 - `_EXT_PERLIN_OCTAVES`: number of octaves for perlin noise, from 1 to 10.
 - `_EXT_PERLIN_PERSISTENCE`: perlin noise persistence (amplitude multiplier for following octaves).
 
-Note: if surface type is not set explicitly, SurfacesFX will activate for surfaces with `DIRT_ADDITIVE ≥ 0.7`, or surfaces with `DIRT_ADDITIVE ≥ 0.3` and (`FRICTION < 0.9` or `WAV` set to “grass.wav”, “gravel.wav” or “sand.wav”).
+Note: if surface type is not set explicitly, SurfacesFX gravel (if SurfacesFX module is enabled, or there are any tyres with `TYPE_HINT=GRAVEL` present) will activate for surfaces with `DIRT_ADDITIVE ≥ 0.7`, or surfaces with `DIRT_ADDITIVE ≥ 0.3` and (`FRICTION < 0.9` or `WAV` set to “grass.wav”, “gravel.wav” or “sand.wav”).
