@@ -17,3 +17,5 @@ Instead of learning all the guessing rules and tinkering with names, please cons
     - `_SFX_ICE_DAMP_MULT_K` = 1.4: grip multiplier on snow.
     - `_SFX_ICE_BASE_SIZE` = 1400: load threshold (in kg) on each wheel. Below this threshold, grip increases proportionally to weight.
     - `_SFX_ICE_BASE_STIFF` = 0.0005: how quickly grip stops increasing once the load passes the 'base size' threshold.
+
+Note: types `GRAVEL` and `ICE` activate SurfacesFX for the session. If track doesn’t have surface types set explicitly, CSP will guess surface type based on surface parameters, and also alter the way sand physics functions (before 0.2.8, it’d also alter grass physics).
