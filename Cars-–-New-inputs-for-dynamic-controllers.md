@@ -32,4 +32,6 @@ Also, since 0.1.77 car physics can use Lua script which can access car state, do
 - `SCRIPT_4`;
 - `SCRIPT_5`;
 - `SCRIPT_6`;
-- `SCRIPT_7`.
+- `SCRIPT_7`;
+
+The number of script controllers was increased to 256 (0-255), in CSP version 0.2.1. 
