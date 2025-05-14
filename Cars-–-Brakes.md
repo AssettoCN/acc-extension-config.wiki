@@ -33,7 +33,7 @@ To start, each controller can use the following inputs:
 
 The basic system is a variable-gain PID controller with an additional constant controller (separate controller that is not dependent on the control parameter of the PID controller). It is recommended to research PID tuning before experimenting with the system.
 
-All programming is done in the electronics ini. The controller format is the same as for traction control, so please see the docs for that for 2dlut etc use. Every parameter shown in the controllers below can be used for any of the other controllers (target, gain, p gain, i gain, d gain), they all run the same code internally.
+All programming is done in the electronics ini. **The controller format is the same as for traction control, so please see the docs for that (currently on Trello) for 2dlut etc use.** Every parameter shown in the controllers below can be used for any of the other controllers (target, gain, p gain, i gain, d gain), they all run the same code internally.
 
 electronics.ini
 ```ini
