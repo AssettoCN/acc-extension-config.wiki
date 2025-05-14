@@ -10,8 +10,8 @@
 
 - [Enabling Extended Physics](Cars-–-Enabling-extended-physics)
 - [Aerodynamics](Cars-–-Aerodynamics)
-- [Brakes](Cars-–-Brakes)
 - [Body Flex](Cars-–-Body-flex)
+- [Brakes](Cars-–-Brakes)
 - [Custom Suspension Joints](Cars-–-Custom-suspension-joints)
 - [Driver Weight Shift for Karts](Cars-–-Driver-weight-shift)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
