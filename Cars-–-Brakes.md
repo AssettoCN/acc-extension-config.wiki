@@ -67,7 +67,7 @@ FLIP_RHS=1                ;this will flip the value of the input for the opposit
 LUT=(-1.2=0.9|0=1)
 INPUT=LONG
 COMBINATOR=MULT
-FILTER_TIME_CONSTANT=0.1
+FILTER_TIME_CONSTANT=0.1  ; this filter is applied to the output of the controller. It's a first order transfer function, value is time constant in seconds. Shown here, it is filtering away some of the noise you'd get from using a G force signal directly.
 ENABLED_WHEELS=0,0,1,1    ; this parameter tells the ABS system which wheels the controller is active on (FL, FR, RL, RR). Here it is only enabled for the rear wheels.
 
 
