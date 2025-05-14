@@ -1,4 +1,4 @@
-### **Deprecated; please see Cosmic Suspension for better solution**
+### **Deprecated; please see COSMIC Suspension for better solution**
 
 Highly experimental option for altering suspension geometry, which might help with some unusual cases. Please be very careful when setting it up and consider disabling FFB first just in case.
 
