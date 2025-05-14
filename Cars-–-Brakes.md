@@ -51,6 +51,7 @@ USE_WHEEL_SPEED_SLIP=0         ; not implemented yet. 1 to use ECU wheel speeds 
 RESPONSE_TIME=0.01             ; seconds, 95% response time of first order fxn. Very important parameter for control of system overall. Do not cheat this by making it too low unless you want unrealistic ABS.
 INTEGRAL_ERROR_LIM=-0.01,10000 ; this clamps the integral controller's integral calculation. Without it, you can run into undershoot situations. You can monitor the integral calculation in the debug channels in CSP Logger.
 
+
 [ABS_TARGET_CONTROLLER_0] ;these controllers modify the slip target of the ABS system. The number set by [ABS] CURVE/SLIP_RATIO_LIMIT is the baseline, these modulate on top of that. This specific controller is reducing the allowed longitudinal slip as lateral load is added (as the tire can't do two things at once).
 LUT=(-1.2=0.5|-0.6=0.8|0=1|0.6=0.8|1.2=0.5)
 INPUT=LATG
@@ -84,6 +85,7 @@ COMBINATOR=MULT
 LUT=(0=0.0|50=0.2|100=1)
 INPUT=SPEEDKMH
 COMBINATOR=MULT
+
 
 [ABS_PROPORTIONAL_GAIN_CONTROLLER_0] ; this kind of controller is not used in this system but is essentially quite similar to the result of the constant controllers above. It is a proportional controller with ABS_SLIP_DIFF as its input (meaning output is gain*ABS_SLIP_DIFF)
 LUT=(0=0|1=0)
