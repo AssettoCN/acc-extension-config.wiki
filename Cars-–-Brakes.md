@@ -42,7 +42,7 @@ SLIP_RATIO_LIMIT=0.08
 CURVE=abs_settings.lut
 PRESENT=1
 ACTIVE=1
-RATE_HZ=333  ;this is deprecated for now, but you should use 333 for backwards compatibility once we update it to be functional again.
+RATE_HZ=333  ; this is deprecated for now, but for the moment, you should use 333 for backwards compatibility once we update it to be functional again.
 
 [ABS_EXT]
 ENABLE=1
