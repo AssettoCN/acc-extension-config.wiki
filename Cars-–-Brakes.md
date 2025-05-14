@@ -91,7 +91,7 @@ INPUT=NONE
 COMBINATOR=ADD
 
 
-[ABS_INTEGRAL_GAIN_CONTROLLER_0] ; these are the integral gain controllers. The implementation shown here is extremely simple. Net output for integral controllers is gain*clampedIntegral(ABS_SLIP_DIFF).
+[ABS_INTEGRAL_GAIN_CONTROLLER_0] ; these are the integral gain controllers. The implementation shown here is extremely simple. Net output for integral controllers is gain*clampedIntegral(ABS_SLIP_DIFF). Integral controllers can get rid of the steady state error caused by the other controller types. Generally, the higher the gain, the more overshoot.
 LUT=(0=150|1=150)
 INPUT=NONE
 COMBINATOR=ADD
@@ -102,7 +102,7 @@ INPUT=BRAKE
 COMBINATOR=MULT
 
 
-[ABS_DERIVATIVE_GAIN_CONTROLLER_0] ; these are the derivative gain controllers. The implementation shown here is extremely simple. Net output for integral controllers is gain*derivative(ABS_SLIP_DIFF).
+[ABS_DERIVATIVE_GAIN_CONTROLLER_0] ; these are the derivative gain controllers. The implementation shown here is extremely simple. Net output for integral controllers is gain*derivative(ABS_SLIP_DIFF). Derivative controllers can dampen the response of the system, reducing oscillation. Too high of a gain can cause vibrations and instabilities.
 LUT=(0=0.05|1=0.05)
 INPUT=NONE
 COMBINATOR=ADD
