@@ -18,7 +18,7 @@ MIN_SPEED_KMH=30
 
 [TRACTION_CONTROL_2]
 ACTIVE=1
-INTERVENTION_CURVE = intervention.lut    ; tc_setting | %intervention/100 - higher is less intervention - limits are 0 and 1 - what the traction control cuts the throttle to when it's active
+INTERVENTION_CURVE = intervention.lut    ; tc1_setting | %intervention/100 - higher is less intervention - limits are 0 and 1 - what the traction control cuts the throttle to when it's active. Not required
 TC2_SETTING=0                            ; required for TC2 setting adjustment
 
 [TC_CONTROLLER_0]
@@ -37,7 +37,7 @@ MODIFY_SLIP_INPUT=1
 [TC_CONTROLLER_2]      ; note: one dimensional LUT math operations are completed before two dimensional operations
 MODIFY_SLIP_INPUT=0
 2DLUT=file3.2dlut
-2D_INPUT_X=STEER
+2D_INPUT_X=SETTING_2   ; this is the TC2 setting, not necessary to use.
 2D_INPUT_Y=LONG
 COMBINATOR_2D=MULT
 LUT=file4.lut          ; specifies one dimensional lookup table used by controller
