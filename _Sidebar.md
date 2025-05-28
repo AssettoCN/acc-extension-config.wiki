@@ -21,6 +21,7 @@
 - [Setup Items Driven By Controllers](Cars-–-Setup-controllers)
 - [Suspension](Cars-–-Suspension)
 - [COSMIC Suspension](Cars-–-Cosmic-Suspension)
+- [Traction Control](Cars-–-Traction-Control)
 - [Tyre Types](Cars-–-Tyre-Types)
 
 ## Track Physics
