@@ -6,7 +6,7 @@ Whole thing is in a bit of an experimental stage at the moment and only works fo
 
 To activate custom AI:
 
-- Open “assettocorsa/extension/config/new_behaviour.ini”, find `CUSTOM_AI` section and set `ENABLED` to 1. There are also other options you can use to speed up loading and overall performance if needed.
+- Open “assettocorsa/extension/config/new_behaviour.ini”, find `CUSTOM_AI` section and set `ENABLED` to 1. There are also other options you can use to speed up loading and overall performance if needed. (Also, make sure the entire “New Behavior” module is enabled as well.)
 
 - Open “surfaces.ini” of a track you want to use it on, [activate extended physics](Tracks-–-Enabling-extended-physics) and then add `[_EXTRA_PERMISSIONS] ALLOW_CUSTOM_AI_MANIPULATION=1` to the same file.
 
