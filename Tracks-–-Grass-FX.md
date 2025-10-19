@@ -216,6 +216,8 @@ TEXTURE =  grass_fx/highlands.dds  ; located next to config file; if not found t
 TEXTURE_GRID = 8, 3      ; columns and rows
 ```
 
+Note how some grass blades are bright green. This is how your texture can ask CSP to use surface color: set red and blue channels to black, and it’ll use surface color and green channel as brightness/AO value. If you don’t want grass to take its color from surface, just use a regular color, not bright green one. And also, make sure your color channels don’t stop where it’s fully transparent: separate alpha into its own channel, switch to RGB channels and make sure colors continue, or MIP layers are going to be messed up.
+
 After loading a custom texture, you can define up to four custom texture groups. Each group can contain up to eight custom grass pieces, and those A/B/C/D grass configurations mentioned before, as well as base `[GRASS_FX]` configuration, all can set their own spawning chances for different grass groups.
 
 Here is an example of a group:
@@ -251,7 +253,6 @@ MAP=A
 ```
 
 Important note: custom types of grass only affect third generation pass onwards, so user would still see a lot of regular grass nearby. This way, some complex high grass or bushes won’t disappear after a few meters.
-
 
 ### About semi-transparent grass
 
