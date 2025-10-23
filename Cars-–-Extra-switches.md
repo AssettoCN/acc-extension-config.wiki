@@ -15,4 +15,5 @@ Available switch flags:
 - `HOLD_MODE`: changes default behaviour from acting like a toggle to being active only when button is pressed;
 - `STATIONARY_ONLY`: can be changed only if car is not moving;
 - `NEURAL_GEAR_ONLY`: can be changed only in a neutral gear;
-- `REQUIRES_BRAKE`: can be changed only if brake pedal is pressed.
+- `REQUIRES_BRAKE`: can be changed only if brake pedal is pressed;
+- `KEEP_ON_RESET`: do not switch off when car teleports (added in 0.3.0-preview123).
