@@ -79,6 +79,8 @@
 - [Miscellaneous Options](Cars-–-Miscellaneous-options)
 - [Neck FX](Cars-–-Neck-FX)
 - [Node Adjustments](Cars-–-Node-adjustments)
+- [Optional parts](Cars-–-Optional-parts)
+- [Rain occlusion tweaks](Cars-–-Rain-occlusion-tweaks)
 - [Smart Mirror](Cars-–-Smart-Mirror)
 - [Sparks](Cars-–-Sparks)
 - [Tyres FX](Cars-–-Tyres-FX)
