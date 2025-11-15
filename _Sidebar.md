@@ -12,7 +12,6 @@
 - [Aerodynamics](Cars-–-Aerodynamics)
 - [Body Flex](Cars-–-Body-flex)
 - [Brakes](Cars-–-Brakes)
-- [Custom Suspension Joints](Cars-–-Custom-suspension-joints)
 - [Driver Weight Shift for Karts](Cars-–-Driver-weight-shift)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
 - [More Clutch Damage](Cars-–-More-clutch-damage)
