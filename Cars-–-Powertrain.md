@@ -76,6 +76,7 @@ POS_Y=3
 HELP=NULL
 ```
 ---
+### Extended clutch damage
 
 With 0.1.76 it’s now possible to get additional clutch damage from high torque. New options are set in `drivetrain.ini`, next to existing damage option:
 
