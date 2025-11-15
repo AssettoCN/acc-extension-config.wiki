@@ -22,7 +22,7 @@
 - [Suspension](Cars-–-Suspension)
 - [COSMIC Suspension](Cars-–-Cosmic-Suspension)
 - [Traction Control](Cars-–-Traction-Control)
-- [Tire Physics](Cars-–-Tire-Physics)
+- [Tyre Physics](Cars-–-Tyre-Physics)
 - [Tyre Types](Cars-–-Tyre-Types)
 
 ## Track Physics
