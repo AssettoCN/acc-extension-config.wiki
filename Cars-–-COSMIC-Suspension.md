@@ -492,3 +492,7 @@ POS_B=0.107,0.0,0.0
 - `DISTANCE`: connection ensuring distance between points:
 
   <img src="https://files.acstuff.ru/shared/PbU1/20221025-145918.png" width="200">
+
+- `HINGE`: connection ensuring only 1DoF around provided axis:
+
+  <img src="https://ode.org/pix/hinge.jpg" width="200">
