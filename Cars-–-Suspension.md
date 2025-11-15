@@ -9,9 +9,9 @@ This is a fix for a Kunos bug that caused inaccuracies with anti-effects geometr
 ```ini
 [_EXTENSION]				; Since 0.2.3p211 it is now disabled entirely for axle suspension types
 TORQUE_MODE_EX = 0 			; Options:
-					; 0 is default
+					; 0 is default/vanilla and has incorrect application of forces to hub. Accelerative torques are passed through the hub when in reality that is not the case.
 					; 1 is broken
-					; 2 recommended and should be physically accurate
+					; 2 recommended and should be physically accurate. There have been updates that have changed its behavior over CSP versions, but only in attempts to reduce bugs and improve edge-case behavior.
 ```
 ---
 ### Fix for progressive spring rates 
