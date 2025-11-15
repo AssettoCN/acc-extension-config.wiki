@@ -80,7 +80,8 @@ RACK_TRAVEL_LUT=car_susp_rack_travel.lut ; steering wheel degrees | rack travel 
 
 **Notes:**  
 - The LUT expects values only for positive steering angles — CSP mirrors the table automatically.  
-- Allows accurate simulation of variable-ratio steering racks or custom steering geometries.
+- Allows accurate simulation of variable-ratio steering racks or u-joint nonlinearities.
+- For u-joints, can use this Desmos helper tool: https://www.desmos.com/calculator/hhtnwqoaxv (not for the faint of heart)
 
 ---
 
