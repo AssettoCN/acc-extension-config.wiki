@@ -1,3 +1,11 @@
+Unlike all other features focused on compatibility with original AC, all physics extensions require specifically modified car data: this way, none of existing cars behave any differently and cars utilizing new features won’t work in AC without the patch.
+
+Support for new features can be found on the AC Custom Shaders discord server in the cphys-support-only or mod-talk channels.
+
+Please refer to each of the pages (Aerodynamics, Suspension, etc.) for information on the features and their implementation. Note: all feature lists and example code will be kept up to date as best as possible - there will be no support for deprecated features.
+
+---
+
 To make sure everybody is racing in the same conditions, to use any features of extended car physics, you need to enable extended physics first. For that, open `car.ini`, find `[HEADER]` section and add `extended-` to `VERSION` value as prefix, like so:
 
 ```ini
