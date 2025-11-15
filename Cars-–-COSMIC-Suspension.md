@@ -1,4 +1,4 @@
-### [Beta] CSP v0.1.79+ New "COSMIC" (Comprehensive Suspension with Modular Input of Configurations) suspension type allows for custom definition of suspension not otherwise available in AC
+# New "COSMIC" (Comprehensive Suspension with Modular Input of Configurations) suspension type allows for custom definition of suspension not otherwise available in AC [CSP v0.1.79+]
 
 Fully supported in CSP v0.20+
 
@@ -29,7 +29,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 >**Current**
 > * Preload broken on torsion bars, use PRELOAD_TORQUE instead. Will be fixed for 0.2.5
 
-Make sure to read through the entirety of each of the following examples, as they have critical information spread throughout.
+## Make sure to read through the entirety of each of the following examples, as they have critical information spread throughout.
 
 ---
 
