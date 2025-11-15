@@ -25,6 +25,7 @@
 - [Traction Control](Cars-–-Traction-Control)
 - [Tyre Physics](Cars-–-Tyre-Physics)
 - [Tyre Types](Cars-–-Tyre-Types)
+- [Helper Tools](Cars-–-Helper-Tools)
 
 ## Track Physics
 
