@@ -476,3 +476,17 @@ POS_B=0.107,0.0,0.0
 * If doing geometry that has the spring/damper connecting to one of the control arms (e.g. most DWB designs), the correct approach is to create a rigid body at the CoG of the control arm (a fair approximation is the weighted average of the 3 corner coordinates - weight the hub point as 2 and the chassis points as 1) and then connect that body to the chassis and hub via ball joints. This is only needed if something needs to be attached to the control arm. If not, it can just be made from distance joints.
 
 * Strut suspension can be made with a slider joint, a rigid body, and a ball joint. The ball joint attaches the strut top (body) to the chassis, and the slider joint attaches the hub to the strut top.
+
+#### Joint types
+
+- `BALL`: connection via freely spinning socket ensuring constant distance between objects:
+
+  <img src="https://files.acstuff.ru/shared/hcP7/20221025-145018.png" width="200">
+
+- `SLIDER`: basic slider connection:
+
+  <img src="https://files.acstuff.ru/shared/zZBk/20221025-145332.png" width="200">
+
+- `DISTANCE`: connection ensuring distance between points:
+
+  <img src="https://files.acstuff.ru/shared/PbU1/20221025-145918.png" width="200">
