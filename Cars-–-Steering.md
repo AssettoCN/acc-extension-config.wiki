@@ -1,5 +1,3 @@
-## Steering System Extensions
-
 ## Real-Feel Steering  
 Enables CSP’s *Real-Feel* force-feedback module.  
 This normalizes steering torques to your sim wheel's steering torque (which is specified in CSP settings in CM) such that what you feel is 1:1 with what the simulation is producing.
@@ -66,6 +64,7 @@ POS_Y=6
 HELP="Power Steering Assist - Note: Power steering requires real steering forces to be enabled in CSP settings!"
 ```
 
+---
 ---
 
 ## Rack Travel Lookup Table  
