@@ -1,4 +1,4 @@
-## Steering System Extensions (Real-Feel Steering, Rack Travel, Power Steering Assist)
+## Steering System Extensions
 
 ## Real-Feel Steering  
 Enables CSP’s *Real-Feel* force-feedback module.  
