@@ -14,7 +14,6 @@
 - [Brakes](Cars-–-Brakes)
 - [Driver Weight Shift for Karts](Cars-–-Driver-weight-shift)
 - [Extra Turbo Options](Cars-–-Extra-turbo-options)
-- [More Clutch Damage](Cars-–-More-clutch-damage)
 - [New Inputs for Dynamic Controllers](Cars-–-New-inputs-for-dynamic-controllers)
 - [Physics Scripts](Cars-–-Physics-scripts)
 - [Powertrain](Cars-–-Powertrain)
