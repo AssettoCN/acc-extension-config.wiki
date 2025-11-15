@@ -1,5 +1,6 @@
 # General Engine
-## Effects of altitude modeled for engine power and aerodynamics (enabled by default for extended physics)
+
+## Effects of altitude are modeled for engine power and aerodynamics (enabled by default for extended physics)
 
 ---
 
