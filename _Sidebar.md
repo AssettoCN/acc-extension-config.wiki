@@ -1,3 +1,6 @@
+| [English](Home) | [中文](./locale/主页) | 
+| --- | --- |
+
 ## General Information
 
 - [Troubleshooting](General-–-Troubleshooting)
