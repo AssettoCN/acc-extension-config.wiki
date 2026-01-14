@@ -1,4 +1,4 @@
-| [English](Home) | [中文](./locale/主页) | 
+| [English](Home) | [中文](首页) | 
 | --- | --- |
 
 ## General Information
