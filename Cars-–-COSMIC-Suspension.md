@@ -487,7 +487,7 @@ POS_B=0.107,0.0,0.0
 
 - `SLIDER`: basic slider connection:
 
-  <img src="https://files.acstuff.ru/shared/zZBk/20221025-145332.png" width="200">
+  <img src="https://ode.org/wiki/images/8/89/Slider.jpeg" width="200">
 
 - `DISTANCE`: connection ensuring distance between points:
 
