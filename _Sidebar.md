@@ -72,6 +72,7 @@
 - [Exhaust Smoke](Cars-–-Exhaust-smoke)
 - [Exhaust Flames](Cars-–-Exhaust-flames)
 - [Extra Lights](Extra-Lights)
+- [Lights](Cars-–-Lights)
 - [Extra Replay Data](Cars-–-Extra-Replay-Data)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local Cubemaps](Cars-–-Local-cubemaps)
