@@ -75,7 +75,6 @@
 - [Extra Lights](Extra-Lights)
 - [Extra Replay Data](Cars-–-Extra-Replay-Data)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
-- [Lights](Cars-–-Lights)
 - [Local Cubemaps](Cars-–-Local-cubemaps)
 - [Mesh Splitting](Cars-–-Meshes-splitting)
 - [Miscellaneous Options](Cars-–-Miscellaneous-options)
