@@ -18,8 +18,7 @@ MIN_SPEED_KMH=30
 
 [TRACTION_CONTROL_2]
 ACTIVE=1
-INTERVENTION_CURVE = intervention.lut    ; tc1_setting | %intervention/100 - higher is less intervention - limits are 0 and 1 - what the traction control cuts the throttle to when it's active. Not required
-TC2_SETTING=0                            ; required for TC2 setting adjustment
+TC2_SETTING=0                            ; required for TC2 setting adjustment, default setting for TC2
 
 [TC_CONTROLLER_0]
 2DLUT=file.2dlut       ; specifies 2D lookup table used by controller

@@ -1,6 +1,8 @@
-### [Beta] CSP v0.1.79+ New "COSMIC" (Comprehensive Suspension with Modular Input of Configurations) suspension type allows for custom definition of suspension not otherwise available in AC
+# New "COSMIC" (Comprehensive Suspension with Modular Input of Configurations) suspension type allows for custom definition of suspension not otherwise available in AC [CSP v0.1.79+]
 
 Fully supported in CSP v0.20+
+
+COSMIC allows explicit creation of joints and bodies to produce desired suspension types, versus the preset types in vanilla AC (DWB, STRUT, AXLE, ML), while also avoiding the type-specific bugs in AC's presets (STRUT has many issues, ML hardly works, etc).
 
 Note: only recommended for adept physics developers - cosmic removes many development boundaries, but this means it is quite easy to overstep them (and e.g. cause the game to crash). Additionally, Assetto Corsa's (relatively low) default physics rate means that certain suspension types will not function well. The more complicated and stiff the linkage, the more difficulty the Open Dynamics Engine physics solver will have. Visit the CSP Discord for development support or to make documentation suggestions.
 
@@ -27,7 +29,7 @@ Damage works the same as in vanilla AC (for now), and ARBs can use vanilla or cp
 >**Current**
 > * Preload broken on torsion bars, use PRELOAD_TORQUE instead. Will be fixed for 0.2.5
 
-Make sure to read through the entirety of each of the following examples, as they have critical information spread throughout.
+## Make sure to read through the entirety of each of the following examples, as they have critical information spread throughout.
 
 ---
 
@@ -476,3 +478,21 @@ POS_B=0.107,0.0,0.0
 * If doing geometry that has the spring/damper connecting to one of the control arms (e.g. most DWB designs), the correct approach is to create a rigid body at the CoG of the control arm (a fair approximation is the weighted average of the 3 corner coordinates - weight the hub point as 2 and the chassis points as 1) and then connect that body to the chassis and hub via ball joints. This is only needed if something needs to be attached to the control arm. If not, it can just be made from distance joints.
 
 * Strut suspension can be made with a slider joint, a rigid body, and a ball joint. The ball joint attaches the strut top (body) to the chassis, and the slider joint attaches the hub to the strut top.
+
+#### Joint types
+
+- `BALL`: connection via freely spinning socket ensuring constant distance between objects:
+
+  <img src="https://files.acstuff.ru/shared/hcP7/20221025-145018.png" width="200">
+
+- `SLIDER`: basic slider connection:
+
+  <img src="https://ode.org/wiki/images/8/89/Slider.jpeg" width="200">
+
+- `DISTANCE`: connection ensuring distance between points:
+
+  <img src="https://files.acstuff.ru/shared/PbU1/20221025-145918.png" width="200">
+
+- `HINGE`: connection ensuring only 1DoF around provided axis:
+
+  <img src="https://ode.org/pix/hinge.jpg" width="200">
