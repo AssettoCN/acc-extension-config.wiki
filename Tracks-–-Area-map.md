@@ -19,3 +19,5 @@ COLOR_MESHES=…
 `GEOMETRY_…` ones are used for heightmap and occlusion samping, and `COLOR_…` ones are for coloring smoke, particles and skidmarks, so generally I’d advice to put grass, dirt, sand and such to `COLOR`, and all other meshes cars might possibly be over to `GEOMETRY`. For example, don’t put curbs as `COLOR`, or you might get red smoke going off them (although, CSP will filter out color in an extra step to be safe).
 
 By default, CSP uses bounced light geometry as `GEOMETRY`, and grass and puddles as `COLOR`, and usually it should be working well. Just make sure bounced light geometry is configured correctly, and please don’t just use a `SURFACE_MATERIALS=?` unless your track is extra simple.
+
+Since 0.3.0-preview331, there is a tool available on Objects Inspector you can use to verify those maps.
