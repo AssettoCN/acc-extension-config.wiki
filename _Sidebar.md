@@ -73,6 +73,7 @@
 - [Exhaust Smoke](Cars-–-Exhaust-smoke)
 - [Exhaust Flames](Cars-–-Exhaust-flames)
 - [Extra Lights](Extra-Lights)
+- [Lights](Cars-–-Lights)
 - [Extra Replay Data](Cars-–-Extra-Replay-Data)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local Cubemaps](Cars-–-Local-cubemaps)
@@ -94,6 +95,7 @@
 
 - [General Options](Tracks-–-General-options)
 - [Animated Objects](Tracks-–-Animated-objects)
+- [Area Map](Tracks-–-Area-map)
 - [Audio](Tracks-–-Audio)
 - [Bounced Light](Tracks-–-Bounced-light)
 - [Conditions](Tracks-–-Conditions)
