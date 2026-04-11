@@ -4,7 +4,7 @@ Originally, AC has `lights.ini` allowing you to make things glow depending on co
 
 ```ini
 [EMISSIVE_REVERSE_0]
-NAME = _ext_REVERSE_LIGHTS  ; name (one or more) of a mesh to glow
+NAME = _ext_REVERSE_LIGHTS  ; name (or names) of a mesh to glow (MESHES also works as an alternative key)
 COLOR = 25, 25, 25          ; glowing color if condition is met
 OFF_COLOR = 0, 0, 0         ; glowing color otherwise, default value is 0
 LAG = 0.8                   ; with zero, turns on and off immediately
