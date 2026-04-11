@@ -90,6 +90,21 @@ Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGH
 
 With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a single mesh to act as turning signal, brakes light and parking (rear) light. Or, with `FALLBACK_BRAKES_COLOR` and `FALLBACK_BRAKES_COLOR_HIGHER`, you can set a mesh to act as reverse light, but once brake pedal is pressed, reverse light would turn red.
 
+### Fallback color evaluation order
+
+For reference, the full fallback evaluation order (top to bottom, first match wins):
+
+1. Main `COLOR` (if emissive is on and `FALLBACK_BRAKES_COLOR_HIGHER` is not set)
+2. `FALLBACK_BRAKES_COLOR` (if brakes are on and emissive is off)
+3. Main `COLOR` with `FALLBACK_BRAKES_COLOR_HIGHER = 1` (brakes override even when on)
+4. `FALLBACK_HIGHBEAM_COLOR` (if high beams are on)
+5. `FALLBACK_LOWBEAM_COLOR` (if low beams are on)
+6. `FALLBACK_HEADLIGHTS_COLOR` (if headlights are on)
+7. `FALLBACK_DRL_COLOR` (if daytime running lights are on)
+8. `FALLBACK_IDLE_COLOR` (if engine is running / not stalled)
+9. `FALLBACK_BASE_COLOR` (always, when headlights are off)
+10. `OFF_COLOR` (final fallback)
+
 ### Blinking, option A
 
 It so happened that now, there are two ways to make emissive blink. Should’ve named the second (B) option differently… First one is good to use with turn signals or indicators: unless some opposite input is triggered, it would finish blinking loop with given amount of times (in most cases, 1). Second option would just shut down emissive without finishing the sequence.
