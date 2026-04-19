@@ -55,6 +55,7 @@
 
 - [General Options](Cars-–-Instruments-options)
 - [Analog Instruments](Cars-–-Analog-instruments)
+- [Analog Odometers](Cars-–-Analog-odometers)
 - [Animations](Cars-–-Animations)
 - [Digital Instruments](Cars-–-Digital-instruments)
 - [Emissive Objects](Cars-–-Emissive-objects)
