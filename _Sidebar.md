@@ -84,6 +84,7 @@
 - [Node Adjustments](Cars-–-Node-adjustments)
 - [Optional parts](Cars-–-Optional-parts)
 - [Rain occlusion tweaks](Cars-–-Rain-occlusion-tweaks)
+- [Refracting Headlights](Cars-–-Refracting-headlights)
 - [Smart Mirror](Cars-–-Smart-Mirror)
 - [Sparks](Cars-–-Sparks)
 - [Tyres FX](Cars-–-Tyres-FX)
