@@ -6,6 +6,27 @@ REQUIRED_VERSION = 2000  ; Track can be set to require a certain version of CSP.
                          ; on a certain CSP feature that was added in one of later builds.
 ```
 
+### Timezone and coordinates
+
+For Weather FX to function correctly, it’s always a huge help if track coordinates and timezone are set in “surfaces.ini”. Otherwise, CSP will try to guess, but sometimes it’s simply impossible, and it could lead to time of day online getting out of sync.
+
+```ini
+[WEATHER_FX]
+LATITUDE = 36.25            ; Latitude in degrees, use a number (so 36° 15' becomes 36.25)
+LONGITUDE = 121.5           ; Longitude in degrees, also use a number
+
+; Use either name of the timezone:
+TIMEZONE_ID = Europe/Paris  ; Timezone ID (TZ database name). If set like that, DST would be computed
+                            ; automatically based on the current date, taking into account possible future updates.
+
+; Or, explicit offset of the timezone:
+TIMEZONE = 0                ; Offset from UTC in seconds; if DST is needed, add it here. For a track, setting ID is
+                            ; a better option.
+```
+
+These settings, set in “surfaces.ini”, will override settings in track config, or any settings that might be shipped with CSP, and are a great way
+to make things more robust overall. And unlike other options mentioned, this one doesn’t require to enable extended physics at all.
+
 ### Defaults
 
 These options are enabled by default, but can be disabled if needed:
