@@ -12,10 +12,10 @@ NOTE: This model is very much still a work in progress and **will** change, plea
 ```ini
 [TEMPLATE: _EXTENSION_TIRE]
 USE_NEW_VKM=1
-PRACTICAL_TEMP_RATIO=1  ;currently deprecated.
-USE_TREAD_COVER=1       ;possible this is deprecated now, but good to include regardless.
-LATERAL_RAYS=3		;per side, some amount required for thermal distribution calculations
-LONGITUDINAL_RAYS=4	;per side, some amount required for thermal distribution calculations
+PRACTICAL_TEMP_RATIO=1              ; currently deprecated.
+USE_TREAD_COVER=1                   ; possible this is deprecated now, but good to include regardless.
+LATERAL_RAYS=3		            ; per side, some amount required for thermal distribution calculations
+LONGITUDINAL_RAYS=4                 ; per side, some amount required for thermal distribution calculations
 
 [THERMAL_MODEL]  
 VERSION=4
