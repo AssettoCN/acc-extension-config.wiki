@@ -32,42 +32,6 @@ SIDEWALL_K_MULT_X=2.0 ; multiplier of vertical rate for longitudinal stiffness
 
 ---
 
-## Thermal Model Extension  
-Revamps AC’s tire thermal model by adding carcass temperatures and improved heat-transfer modeling.  
-*Parameters become more realistic but more difficult to tune.*
-
-### Example Implementation (`tyres.ini`)  
-*Only extension-relevant parameters shown. All Kunos parameters are still required.*
-
-```ini
-[THERMAL_MODEL]
-VERSION = 1 ; version of thermal model. Current versions: 1, 2. V2 works with extended rays to dynamically calculate side to side temperature distribution, plus changes some calculations.
-
-
-[THERMAL_FRONT] ; Kunos parameters (some repurposed)
-SURFACE_TRANSFER=0.93          ; cooling rate from track to tire surface
-PATCH_TRANSFER=0.002           ; lateral heat distribution on the tread
-CORE_TRANSFER=0                ; obsolete
-INTERNAL_CORE_TRANSFER=0       ; obsolete
-FRICTION_K=0.0127              ; friction-generated heat
-ROLLING_K=0                    ; obsolete
-PERFORMANCE_CURVE=tcurve_1.lut ; celsius | grip_multiplier
-COOL_FACTOR=8                  ; speed²-scaled multiplier for SURFACE_TO_AMBIENT
-SURFACE_ROLLING_K=0.001        ; heat from internal tread resistance
-
-
-[THERMAL2_FRONT] ; new CSP parameters
-CARCASS_ROLLING_K=0.15         ; rolling resistance → carcass heat
-BRAKE_TO_CORE=0.0006           ; brake heat → internal air
-SURFACE_TO_AMBIENT=0.076       ; surface → air
-SURFACE_TO_CARCASS=0.023       ; surface → carcass
-CARCASS_TO_SURFACE=0.61        ; carcass → surface
-CARCASS_TO_CORE=0.025          ; carcass → internal air
-CORE_TO_CARCASS=0.0005         ; core → carcass
-CORE_TO_AMBIENT=0.002          ; core → ambient (via rim)
-```
-
----
 
 ## Temperature-Dependent Slip Dropoff Curves  
 Lookup tables for falloff vs. temperature.  
