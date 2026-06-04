@@ -12,6 +12,14 @@ DISABLE_RAY_DOUBLING=0    ;set to 1 to disable low speed ray doubling (good for 
 
 ---
 
+## Maxwell hysteresis damping (new in 0.3.0)
+```ini
+[FRONT]
+SIDEWALL_LOSS_FACTOR_Z=0.1  ; is additive to Kunos viscous damping, recommend using 0 for KS damping to start.
+```
+
+---
+
 ## Load Sensitivity Smoothing
 ```ini
 [_EXTENSION]
