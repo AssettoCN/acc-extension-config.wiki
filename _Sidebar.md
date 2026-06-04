@@ -22,6 +22,7 @@
 - [COSMIC Suspension](Cars-–-Cosmic-Suspension)
 - [Traction Control](Cars-–-Traction-Control)
 - [Tyre Physics](Cars-–-Tyre-Physics)
+- [Tyre Thermal Models](Cars-–-Tyre-Thermal-Models)
 - [Tyre Types](Cars-–-Tyre-Types)
 - [Helper Tools](Cars-–-Helper-Tools)
 
