@@ -35,8 +35,8 @@ SIDEWALL_K_MULT_X=2.0               ; longitudinal sidewall stiffness as a ratio
 
 [THERMAL_FRONT]
 OPTIMAL_TEMP_OFFSET=0               ; can be used to quickly offset friction luts for different compounds
-PERFORMANCE_CURVE=tcurve.lut       ; grip mult vs temperature lookup table
-;PERFORMANCE_MAP=tmap.2dlut          ; grip mult vs temperature (x) and sliding velocity (y) 2d lookup table. If you don't have data, not recommended.
+PERFORMANCE_CURVE=tcurve.lut        ; grip mult vs temperature lookup table
+;PERFORMANCE_MAP=tmap.2dlut         ; grip mult vs temperature (x) and sliding velocity (y) 2d lookup table. If you don't have data, not recommended.
 
 BULK_THICKNESS=0.015                ; thickness of entire bulk section, meters
 SIDEWALL_THICKNESS=0.005            ; thickness of entire sidewall section (per side), m
