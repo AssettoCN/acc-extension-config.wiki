@@ -26,13 +26,16 @@ DEBUG=0                             ; adds thermal powers to CSP Logger. Large n
 CAMBER_TEMP_SPREAD_K=1              ; controls lateral spread of tire temperature. Formula is subject to change.
 
 [FRONT]
-WIDTH=0.300                         ; tread width of tire, used for thermal calculations
-RADIUS=0.350                        ; unloaded radius of tire, used for thermal calculations
-TREAD_DEPTH=0.01                    ; tread section depth in meters
-TREAD_COVER=0.3                     ; ratio (%/100) of valleys in tread, now used for surface convection calculations
+WIDTH=0.300                         ; tread width of tire, used for volume/mass calculations in thermal model
+RADIUS=0.350                        ; unloaded radius of tire, used for volume/mass calculations in thermal model
+TREAD_DEPTH=0.01                    ; tread section depth in meters, do not include line for slick tires
+TREAD_COVER=0.3                     ; ratio (%/100) of valleys in tread, now used for surface convection calculations, do not include line for slick tires
 WEAR_RATE=0.03                      ; physical wear rate (mainly based on work energy), necessary for temperature loss due to material removal
 SIDEWALL_K_MULT=1.0                 ; lateral sidewall stiffness as a ratio of vertical stiffness
 SIDEWALL_K_MULT_X=2.0               ; longitudinal sidewall stiffness as a ratio of vertical stiffness
+ROLLING_RESISTANCE_0=12             ; now more important than ever, rolling resistance directly controls energy generation within the tire
+ROLLING_RESISTANCE_1=0.0001         ; speed proportional component influences net RR and thus net energy input
+ROLLING_RESISTANCE_SLIP=1000        ; "slip" proportional component influences additional RR (and thus internal heat generation) from cornering
 
 [THERMAL_FRONT]
 OPTIMAL_TEMP_OFFSET=0               ; can be used to quickly offset friction luts for different compounds
