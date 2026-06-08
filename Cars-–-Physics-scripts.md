@@ -130,6 +130,17 @@ More functions will be added soon.
   end
   ```
 
+- Forcing more air into the engine when turbo is spinning (requires 0.3.0-preview445 or newer for `carPh.turboBoost` to work, older builds, if necessary, can use a value from `car`):
+
+
+  ```lua
+  local carPh = ac.accessCarPhysics()
+
+  function script.update()
+    ac.overrideGasInput(carPh.turboBoost > 0 and math.lerp(carPh.gas, 1, math.min(1, carPh.turboBoost)) or math.huge)
+  end
+  ```
+
 ### Lua introduction
 
 [Here](https://github.com/ac-custom-shaders-patch/acc-lua-sdk) is an introduction in Lua scripting. Some more examples can be found [here](https://github.com/ac-custom-shaders-patch/acc-lua-examples/tree/main/cars_physics).
