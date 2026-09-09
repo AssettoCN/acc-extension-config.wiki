@@ -135,7 +135,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `BRAKE`: brake pedal status, from 0 to 1;
 - `CLUTCH`: clutch pedal status, from 0 to 1;
 - `FUEL`: remaining fuel, in liters;
-- `WATER_TEMPERATURE`: water temperature, in °C;
+- `WATER_TEMPERATURE` (alias: `WATER_TEMP`): water temperature, in °C;
 - `TURBO`: turbo boost;
 - `GEAR`: current gear, with —1 for reverse and 0 for neutral (doesn’t go through neutral when shifting on sequential gearbox), default format is `GEAR` (see “Format” section below);
 - `PERF_METER`: performance meter comparing this lap with best, seconds;
@@ -153,6 +153,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `TYRE_DIRT`: dirt levels for tyres, four values, from 0 to 1;
 - `TYRE_SLIP`: tyres slip values, four values;
 - `TYRE_SLIP_ANGLE`: tyres slip angles, four values;
+- `TYRE_SLIP_RATIO`: tyres slip ratio, four values;
 - `ENGINE_LIFE` (alias: `ENGINE_DAMAGE`): remaining engine life points, from 0.0 to 1000.0 (alias has inversed threshold by default);
 - `SUSP_DAMAGE`: suspension damage, four values, from 0 to 1;
 - `GEARBOX_DAMAGE`: gearbox damage, from 0 to 1;
@@ -163,6 +164,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
   - Right: `INPUT_SELECTOR = 3`, `W` or `FOURTH`;
 - `SUSP_TRAVEL`: suspension travel, four values, meters;
 - `RIDE_HEIGHT`: ride height, four values, meters;
+- `BLIND_SPOT`: blind spot detection, four values;
 - `SLIP_RATIO`: slip ratio for wheels, four values;
 - `G_FORCE`: current G-force, 3D vector, G;
   - LATERAL: `INPUT_SELECTOR = 0`, `X` or `FIRST`;
@@ -179,6 +181,7 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 ##### From emissives set
 
 - `LIGHT` (alias: `HEADLIGHTS`, flag): are headlights on?
+- `LIGHT_SUGGESTION`: AI headlights suggestion value;
 - `BRAKE` (alias: `BRAKE_LIGHTS`, flag): are brake lights on?
 - `REVERSE` (alias: `REVERSE_LIGHTS`, flag): are reverse lights on?
 - `HAZARD` (flag): are hazards on (with blinking for emissives by default)?
@@ -190,6 +193,21 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `EXTRA_D` (flag): is Extra D thing on?
 - `EXTRA_E` (flag): is Extra E thing on?
 - `EXTRA_F` (flag): is Extra F thing on?
+- `EXTRA_G` (flag): is Extra G thing on?
+- `EXTRA_H` (flag): is Extra H thing on?
+- `EXTRA_I` (flag): is Extra I thing on?
+- `EXTRA_J` (flag): is Extra J thing on?
+- `EXTRA_K` (flag): is Extra K thing on?
+- `EXTRA_L` (flag): is Extra L thing on?
+- `EXTRA_M` (flag): is Extra M thing on?
+- `EXTRA_N` (flag): is Extra N thing on?
+- `EXTRA_O` (flag): is Extra O thing on?
+- `EXTRA_P` (flag): is Extra P thing on?
+- `EXTRA_Q` (flag): is Extra Q thing on?
+- `EXTRA_R` (flag): is Extra R thing on?
+- `EXTRA_S` (flag): is Extra S thing on?
+- `EXTRA_T` (flag): is Extra T thing on?
+- `DRL` (flag): are daytime running lights on?
 - `TURNSIGNAL_LEFT` (flag): are left turning signals on?
 - `TURNSIGNAL_RIGHT` (flag): are right turning signals on?
 - `TURNSIGNAL_NOHAZARD_LEFT` (flag): are left turning signals on (but not because of hazards)?
@@ -225,8 +243,8 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `SPEEDLIMITER_INACTION` (flag): is speed limiter currently stopping a car (with blinking for emissives by default)?
 - `TYRE_COMPOUND_INDEX`: index of currently tyres set;
 - `DIFF_PRELOAD`: differential preload value;
-- `TRACTIONCONTROL`: traction control mode, integer;
-- `TRACTIONCONTROL_INACTION` (flag): is traction control working now (with blinking for emissives by default)?
+- `TRACTIONCONTROL` (alias: `TC`): traction control mode, integer;
+- `TRACTIONCONTROL_INACTION` (alias: `TC_INACTION`, flag): is traction control working now (with blinking for emissives by default)?
 - `AWD_FRONT_SHARE_PERC`: amount of torque applied to front axis right now, from 0 to 1;
 - `AWD_FRONT_SHARE_NM`: amount of torque applied to front axis right now, N×m;
 - `TYRE_PRESSURE` (alias: `TYRES`): tyre pressure, four values;
@@ -241,6 +259,8 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `KERS_CHARGING` (flag): is KERS charging?
 - `TURBO_BOOST`: turbo boost (could be negative for [extended turbos with `EXT_SPIN_DELAY`](Cars-–-Extra-turbo-options)), has value for each turbo (allowing to set needles bound to specific turbos);
 - `TURBO_WASTEGATE`: current turbo wastegate, has value for each turbo (allowing to set needles bound to specific turbos);
+- `AUTO_SHIFTING` (flag): is automatic shifting active?
+- `MANUAL_SPEED_LIMITER` (flag): is manual speed limiter (externally forced) active?
 
 ##### Extended physics
 
@@ -263,9 +283,9 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 - `DRIVEN_SESSION`: odometer within current session, value in km;
 - `STALLED` (flag): is engine stalled (for now, that means very low RPM for some time)?
 - `BATTERY`: estimated battery voltage;
-- `OIL_PRESSURE`: estimated oil pressure;
-- `OIL_TEMPERATURE`: estimated oil temperature;
-- `EXHAUST_TEMPERATURE`: estimated exhaust temperature;
+- `OIL_PRESSURE` (alias: `OIL`): estimated oil pressure;
+- `OIL_TEMPERATURE` (alias: `OIL_TEMP`): estimated oil temperature;
+- `EXHAUST_TEMPERATURE` (alias: `EXHAUST_TEMP`): estimated exhaust temperature;
 
 ##### Wipers
 
@@ -313,12 +333,17 @@ Mark “flag” labels inputs which return 1.0 or 0.0 depending on condition (wh
 
 ##### Not related to car
 
-- `AMBIENT_TEMPERATURE`: ambient (air) temperature, °C;
-- `ROAD_TEMPERATURE`: road temperature, °C;
+- `ONE`: constant value of 1.0;
+- `ZERO`: constant value of 0.0;
+- `FPS`: current frames per second;
+- `FRAME_TIME_MS`: current frame time, milliseconds;
+- `AMBIENT_TEMPERATURE` (alias: `AMBIENT_TEMP`): ambient (air) temperature, °C;
+- `ROAD_TEMPERATURE` (alias: `ROAD_TEMP`): road temperature, °C;
 - `WIND_SPEED`: wind speed, km/h;
 - `WIND_VELOCITY`: wind vector in world space, 3D vector, m/s;
 - `WIND_DIR`: wind direction in degress, default format is `COMPASS`;
 - `TIME`: number of seconds from 00:00, default format is `TIME`;
+- `DATE`: current date as timestamp, default format is `DATE`;
 - `TIME_HOURS`: numbers of hours, with `INPUT_MOD = 24` by default;
 - `TIME_MINUTES`: numbers of minutes, with `INPUT_MOD = 60` by default;
 - `TIME_SECONDS`: numbers of seconds, with `INPUT_MOD = 60` by default.

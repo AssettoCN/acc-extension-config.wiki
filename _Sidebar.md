@@ -25,6 +25,7 @@
 - [COSMIC Suspension](Cars-–-Cosmic-Suspension)
 - [Traction Control](Cars-–-Traction-Control)
 - [Tyre Physics](Cars-–-Tyre-Physics)
+- [Tyre Thermal Models](Cars-–-Tyre-Thermal-Models)
 - [Tyre Types](Cars-–-Tyre-Types)
 - [Helper Tools](Cars-–-Helper-Tools)
 
@@ -58,6 +59,7 @@
 
 - [General Options](Cars-–-Instruments-options)
 - [Analog Instruments](Cars-–-Analog-instruments)
+- [Analog Odometers](Cars-–-Analog-odometers)
 - [Animations](Cars-–-Animations)
 - [Digital Instruments](Cars-–-Digital-instruments)
 - [Emissive Objects](Cars-–-Emissive-objects)
@@ -76,6 +78,7 @@
 - [Exhaust Smoke](Cars-–-Exhaust-smoke)
 - [Exhaust Flames](Cars-–-Exhaust-flames)
 - [Extra Lights](Extra-Lights)
+- [Lights](Cars-–-Lights)
 - [Extra Replay Data](Cars-–-Extra-Replay-Data)
 - [Fake Shadows FX](Cars-–-Fake-Shadows-FX)
 - [Local Cubemaps](Cars-–-Local-cubemaps)
@@ -85,6 +88,7 @@
 - [Node Adjustments](Cars-–-Node-adjustments)
 - [Optional parts](Cars-–-Optional-parts)
 - [Rain occlusion tweaks](Cars-–-Rain-occlusion-tweaks)
+- [Refracting Headlights](Cars-–-Refracting-headlights)
 - [Smart Mirror](Cars-–-Smart-Mirror)
 - [Sparks](Cars-–-Sparks)
 - [Tyres FX](Cars-–-Tyres-FX)
@@ -97,6 +101,7 @@
 
 - [General Options](Tracks-–-General-options)
 - [Animated Objects](Tracks-–-Animated-objects)
+- [Area Map](Tracks-–-Area-map)
 - [Audio](Tracks-–-Audio)
 - [Bounced Light](Tracks-–-Bounced-light)
 - [Conditions](Tracks-–-Conditions)

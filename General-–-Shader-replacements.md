@@ -24,10 +24,19 @@ SHADER = ksTree_ppshadows
 SHADER_OVERRIDE_0 = ksTree, ksGrass  ; if original is ksTree, use ksGrass instead
 SHADER_OVERRIDE_... = ksPerPixelAT?, ksTree ; if original starts with "ksPerPixelAT", use ksTree
 
+LEAVE_FUNCTIONAL_SHADERS = 1  ; keeps CSP-specific functional shaders unchanged when
+                              ; replacing shader for everything else
+
 ; Material properties:
 PROP_0 = ksAmbient, 0.4
 PROP_1 = ksDiffuse, 0.5
 PROP_... = ksEmissive, 1, 0, 0 ; as usual, you can use "..." to fill indices automatically
+
+; Alternative KEY/VALUE way to set material properties:
+KEY_0 = ksAmbient
+VALUE_0 = 0.4
+KEY_... = ksDiffuse   ; supports up to KEY_99/VALUE_99
+VALUE_... = 0.5
 
 ; Textures, set with one of this ways (here, it’s better not to use "..." to make sure key 
 ; would be paired with its value):
@@ -45,20 +54,29 @@ RESOURCE_FILE_3 = custom.dds ; FILE refers to a texture on a disk, next to the c
 
 FILL_MISSING_TEXTURES = 1 ; this option would automatically create missing textures, such 
                           ; as txNormal (flat) or txMaps (white), to ensure non-broken look
-FORCE_POINT_SAMPLER = 1   ; forces pixel texture sampler, if you have tiny texture and you
-                          ; want to make it sharp and pixelated, not blurry
+FORCE_POINT_SAMPLER = 1       ; forces pixel texture sampler, if you have tiny texture and you
+                              ; want to make it sharp and pixelated, not blurry
+FORCE_MINUS_TWO_LOD_BIAS = 1  ; forces texture sampler with -2 LOD bias for sharper textures
 
 ; Material parameters (for details, scroll to "Different modes" section):
 BLEND_MODE = ALPHA_BLEND   ; OPAQUE, ALPHA_TEST, ALPHA_BLEND, TRANSPARENT_AS_BLACK, ADD or ALPHA_ADD, MULTIPLY or ALPHA_MULTIPLY
 CULL_MODE = OFF            ; DOUBLESIDED, FRONT_NO_MS, WIREFRAME, WIREFRAME_AA, FRONT_BIASED, SHADOWS_DOUBLE, SHADOWS_FRONT
 DEPTH_MODE = NORMAL_FORCED ; NOWRITE, OFF, LESSEQUAL, LESSEQUAL_NOWRITE, NORMAL_FORCED
+LINEAR_ALPHA_FIX = 1       ; fixes alpha blending in linear colorspace, values 0–3 (use only if things are bad)
 
 ; Shadow parameters:
 CAST_SHADOWS = 1  ;* sets if mesh should cast shadows, either 0, 1 or TERRAIN:
                   ; 1 enables them constantly, TERRAIN only when the sun is low, to speed it up
 
-SEMITRANSPARENT_SHADOWS = 1  ; for semi-transparent shadows, either 0, 1 or TEXTURE:
-                             ; 1 for solid semi-transparency, TEXTURE would consider texture
+CAST_DYNAMIC_SHADOWS = 1  ;* sets if mesh should cast dynamic shadows
+
+DISTANT_SHADOWS = 1       ;* sets if mesh should cast distant (fourth cascade) shadows,
+                          ; either 0, 1 or TERRAIN
+
+SEMITRANSPARENT_SHADOWS = 1  ; for semi-transparent shadows, either 0, 1, TEXTURE or NORMALS:
+                             ; 1 for solid semi-transparency, TEXTURE would consider texture,
+                             ; NORMALS uses normals-based semi-transparency (with optional
+                             ; extra parameters, e.g. "NORMALS, 1, 0")
 
 ; Double face shadows (although it might make shadows rendering a bit slower,
 ; I recommend to try it, it seems to improve shadows quite a lot by getting rid of lots of
@@ -68,22 +86,69 @@ DOUBLE_FACE_SHADOW_BIASED = 1  ; but this one is biased, so it would work nicely
 
 ; Masking pass (with it, mesh is rendered twice, first, with multiply blending mode and 
 ; a custom type of shader to extract solid texture color, thus colorizing stuff behind it
-; for proper colored glass look):
+; for proper colored glass look). Instead of setting values directly, consider using “materials_glass.ini”:
 EXTRA_MASK_PASS = 1              ;* enables masking pass
 EXTRA_MASK_PASS_COLOR = 0, 0, 0  ;* optional color offset, RGB, can be either positive or negative values
 EXTRA_MASK_PASS_OPACITY = 2      ;* optional opacity adjustment for that colored glass pass
+EXTRA_MASK_PASS_COLOR_MULT = 1, 1, 1  ;* optional color multiplier for masking pass
+EXTRA_MASK_PASS_OPACITY_CLIP = 0      ;* optional opacity cutout threshold for masking pass
+
+; Colorful shadowing (creates colored shadow for semitransparent surfaces, like stained glass). Works for car
+; interior geometry. Instead of setting values directly, consider using banner material from “materials_glass.ini”:
+COLORFUL_SHADOWING = 1                   ;* enables colorful shadowing, value sets intensity
+COLORFUL_SHADOWING_COLOR = 0, 0, 0       ;* optional color offset
+COLORFUL_SHADOWING_COLOR_MULT = 1, 1, 1  ;* optional color multiplier
+COLORFUL_SHADOWING_OPACITY_CLIP = 0      ;* optional opacity cutout threshold
 
 ; Other parameters:
 FIXED_EMISSIVE = 1  ; Weather FX can alter emissiveness to better simulate eye adaptation; use this 
                     ; flag to disable that behaviour for given mesh (use only in very special cases
                     ; like with BLEND_MODE=MULTIPLY or mirrors; although mirrors get this flag automatically)
 IS_TRANSPARENT = 1  ;* for that IsTransparent flag, to make sure mesh would be rendered last
+IS_VISIBLE = 1      ;* sets mesh visibility, set to 0 to hide mesh
+IS_EXTRA_PASS_TRANSPARENT = 1  ;* marks mesh as transparent in extra rendering pass
+RENDER_LAST = 1     ;* renders mesh after other meshes in the same group
 LAYER = 0           ;* mesh layer, which is also a minimum detail level mesh would be rendered at
 LOD_IN = 0          ;* LOD in distance (mesh will be hidden if distance is lower), in meters
 LOD_OUT = 500       ;* LOD out distance (mesh will be hidden if distance is bigger), in meters
 
 DISABLE_FAR_PLANE_CLIPPING = 1  ;* when checking visibility against camera frustum, skip far plane, required
                                 ; for distant geometry (with its custom shader) to work
+INCLUDE_IN_CUBEMAP = 0          ;* set to 0 to exclude mesh from cubemap rendering
+INCLUDE_IN_SECONDARY_VIEWS = 0  ;* set to 0 to exclude mesh from secondary views (mirrors, etc.)
+FUR_LAYERS = 4      ;* number of fur layers, from 0 to 32
+
+; Extra FX parameters (for Extra FX post-processing, require v0.3.0-preview356 or newer):
+EFX_SKIP_GBUFFER = 0    ;* controls gbuffer rendering pass
+EFX_MASK_GBUFFER = 0    ;* controls gbuffer masking
+EFX_BLEND_GBUFFER = 0   ;* controls gbuffer blending
+EFX_DELAYED_RENDER = 0  ;* controls delayed rendering
+
+; Moving meshes in rendering order relative to other meshes:
+MOVE_MESH_IN_FRONT_OF = some_mesh  ;* places mesh before specified target in rendering order
+MOVE_MESH_BEHIND = other_mesh      ;* places mesh after specified target in rendering order
+
+; Material sharing behaviour:
+SHARED_MATERIALS = 0  ; set to 1 to apply to all meshes sharing the same material,
+                      ; or FORCE to apply even for non-unique materials
+
+; Material flags:
+MATERIAL_FLAG_0 = 1          ; custom material shader flag 0
+MATERIAL_FLAG_1 = 1          ; custom material shader flag 1
+MATERIAL_FLAG_2 = 1          ; custom material shader flag 2
+VRS_FIX = 1                  ; applies Variable Rate Shading fix
+DIM_EMISSIVE_IN_CUBEMAP = 1  ; dims emissive in cubemap rendering
+LINK_KS_VALUES = 1           ; links ks values
+
+; Z-buffer tweaks:
+DISTANT_FIX = 1    ; reduce Z-fighting for for distant geometry
+STICKERS_FIX = 1   ; shift geometry a bit closer to camera, great for stickers and such
+
+; Alternative emissive modes (only one can be used at a time):
+ADAPTIVE_EMISSIVE = 1              ; adaptive emissive mode (distant for tracks, nearby for cars)
+ADAPTIVE_DISTANT_EMISSIVE = 1      ; adaptive distant emissive mode
+ADAPTIVE_NEARBY_EMISSIVE = 1       ; adaptive nearby emissive mode
+WHITE_REFERENCE_POINT_EMISSIVE = 1 ; emissive based on white reference point
 
 ; * — per-object tweaks, those will not create new materials if you’re using MESHES and nothing but them.
 ```

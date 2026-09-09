@@ -4,7 +4,7 @@ Originally, AC has `lights.ini` allowing you to make things glow depending on co
 
 ```ini
 [EMISSIVE_REVERSE_0]
-NAME = _ext_REVERSE_LIGHTS  ; name (one or more) of a mesh to glow
+NAME = _ext_REVERSE_LIGHTS  ; name (or names) of a mesh to glow (MESHES also works as an alternative key)
 COLOR = 25, 25, 25          ; glowing color if condition is met
 OFF_COLOR = 0, 0, 0         ; glowing color otherwise, default value is 0
 LAG = 0.8                   ; with zero, turns on and off immediately
@@ -53,11 +53,19 @@ Emissives support custom inputs. You can find more information [here](Cars-–-I
 
 ```ini
 [EMISSIVE_...]
-INPUT = BODY_DAMAGE
+INPUT = BODY_DAMAGE          ; BIND_TO also works as an alternative key
 INPUT_THRESHOLD = 20
 NAME = _ext_DAMAGE_LIGHT
 COLOR = 25, 0, 0
 ```
+
+You can also force an emissive off with a separate input:
+
+```ini
+FORCE_OFF_INPUT = HAZARD     ; FORCE_OFF_BIND_TO also works as an alternative key
+```
+
+With `FORCE_OFF_INPUT`, all `FORCE_OFF_`-prefixed input parameters apply (such as `FORCE_OFF_LUT`, etc.).
 
 Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGHT_N` syntax for now, until I rewrite guesser to work with new emissive types. That part is such a mess at the moment.
 
@@ -66,6 +74,7 @@ Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGH
 - `TOGGLE_VISIBILITY = 0`: set to 1 and mesh would disappear if inactive;
   - `TOGGLE_VISIBILITY_INVERSE = 0`: set to 1 to inverse behavior of `TOGGLE_VISIBILITY`;
 - `USE_SMOOTH_TRANSITION = 0`: use numerical output of INPUT instead of a flag comparing it with `INPUT_THRESHOLD`;
+- `ONLY_WITH_HEADLIGHTS = 0`: if set to 1, emissive only activates when headlights are on (default depends on type);
 - `CAST_LIGHT = 1`: for specific types of lights, patch can try and guess dynamic lights, same as with `lights.ini` (set this parameter to 0 to disable it if needed);
 - `CLUSTER_THRESHOLD = 0.5`: how to guess dynamic lights based on model;
 - `BIND_AS = LICENSE_PLATE`: set this glowing mesh to control brightness of license plate dynamic light (which is guessed and set separately, that’s why it needs to be bound like that);
@@ -74,14 +83,27 @@ Although for exterior indicators, I would recommend to keep using `EMISSIVE_LIGH
 - `FALLBACK_LOWBEAM_COLOR = 5, 5, 5`: and this one is after `FALLBACK_HEADLIGHTS_COLOR`, but before `FALLBACK_HEADLIGHTS_COLOR`;
 - `FALLBACK_BRAKES_COLOR = 15, 0, 0`: emissive color used if condition is not met and brake lights are active, works before `FALLBACK_HEADLIGHTS_COLOR`;
 - `FALLBACK_BRAKES_COLOR_HIGHER = 1`: with this parameter set to 1, `FALLBACK_BRAKES_COLOR` will be used before main `COLOR`.
-
-edit 28.01.2021:
-- `FALLBACK_BASE_COLOR= 0, 0, 0 `: emissive color used when headlights are off, 0 by default
-- `FALLBACK_IDLE_COLOR= 0, 0, 0 `: emissive color used engine is in idle, 0 by default
-***
+- `FALLBACK_BASE_COLOR = 0, 0, 0 `: emissive color used when headlights are off, 0 by default
+- `FALLBACK_IDLE_COLOR = 0, 0, 0 `: emissive color used engine is in idle, 0 by default
+- `FALLBACK_DRL_COLOR = 0, 0, 0 `: emissive color with DRL lights
 
 
 With `FALLBACK_HEADLIGHTS_COLOR` and `FALLBACK_BRAKES_COLOR`, you can bind a single mesh to act as turning signal, brakes light and parking (rear) light. Or, with `FALLBACK_BRAKES_COLOR` and `FALLBACK_BRAKES_COLOR_HIGHER`, you can set a mesh to act as reverse light, but once brake pedal is pressed, reverse light would turn red.
+
+### Fallback color evaluation order
+
+For reference, the full fallback evaluation order (top to bottom, first match wins):
+
+1. Main `COLOR` (if emissive is on and `FALLBACK_BRAKES_COLOR_HIGHER` is not set)
+2. `FALLBACK_BRAKES_COLOR` (if brakes are on and emissive is off)
+3. Main `COLOR` with `FALLBACK_BRAKES_COLOR_HIGHER = 1` (brakes override even when on)
+4. `FALLBACK_HIGHBEAM_COLOR` (if high beams are on)
+5. `FALLBACK_LOWBEAM_COLOR` (if low beams are on)
+6. `FALLBACK_HEADLIGHTS_COLOR` (if headlights are on)
+7. `FALLBACK_DRL_COLOR` (if daytime running lights are on)
+8. `FALLBACK_IDLE_COLOR` (if engine is running / not stalled)
+9. `FALLBACK_BASE_COLOR` (always, when headlights are off)
+10. `OFF_COLOR` (final fallback)
 
 ### Blinking, option A
 
