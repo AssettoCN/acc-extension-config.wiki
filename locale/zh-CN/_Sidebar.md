@@ -5,7 +5,6 @@
 
 ## 通用信息
 
-- [CSP 功能](通用-–-CSP-功能)
 - [故障排除](通用-–-故障排除)
 - [截图名称格式](通用-–-截图名称格式)
 - [配置格式 (INIpp)](https://github.com/ac-custom-shaders-patch/inipp)
