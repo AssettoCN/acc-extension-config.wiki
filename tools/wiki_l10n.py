@@ -240,20 +240,26 @@ def check(pages, ens):
 
 
 def check_sidebar(ens, mapped_zh_names):
-    """根 _Sidebar.md 的 wiki 内链逐个可达。"""
+    """根与 locale/zh-CN 两组 _Sidebar.md 的 wiki 内链逐个可达（双侧栏制，见规范第 3 节）。"""
     broken = []
-    text = open('_Sidebar.md', encoding='utf-8').read()
-    for m in re.finditer(r'\[[^\]]+\]\(((?:[^()]|\([^()]*\))+)\)', text):
-        t = m.group(1).strip()
-        if not t or t.startswith(('#', 'http', 'mailto:')):
+    targets = ['_Sidebar.md', os.path.join(ZH_DIR, '_Sidebar.md')]
+    for sb in targets:
+        if not os.path.isfile(sb):
+            if sb.endswith('zh-CN' + os.sep + '_Sidebar.md'):
+                broken.append('(缺少 locale/zh-CN/_Sidebar.md)')
             continue
-        page = t.split('#')[0]
-        if not page:
-            continue
-        if not (os.path.isfile(page + '.md')
-                or page in mapped_zh_names
-                or os.path.isfile(os.path.join(ZH_DIR, page + '.md'))):
-            broken.append(page)
+        text = open(sb, encoding='utf-8').read()
+        for m in re.finditer(r'\[[^\]]+\]\(((?:[^()]|\([^()]*\))+)\)', text):
+            t = m.group(1).strip()
+            if not t or t.startswith(('#', 'http', 'mailto:')):
+                continue
+            page = t.split('#')[0]
+            if not page:
+                continue
+            if not (os.path.isfile(page + '.md')
+                    or page in mapped_zh_names
+                    or os.path.isfile(os.path.join(ZH_DIR, page + '.md'))):
+                broken.append('%s: %s' % (sb, page))
     return broken
 
 
