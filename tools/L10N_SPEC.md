@@ -35,7 +35,8 @@ origin/master → master（同步上游，不直改）
 2. 分隔符沿用上游 en dash：`–`（U+2013），与英文页 `Cars-–-Lights` 中的破折号一致
 3. **禁止**在 `locale/zh-CN/` 下创建 `_Sidebar.md`、`_Footer.md`——与根文件拍平后同名冲突，根文件胜出，中文副本永不生效（死文件，见 [ASS-73]）
 4. 根 `_Sidebar.md` 为唯一侧栏；语言切换行固定为顶部首行：`| [English](Home) | [中文](首页) |`
-5. 非 `.md` 文件（工具、本规范）放 `tools/`，wiki UI 不渲染
+5. 上游同步合并 `_Sidebar.md` 时的策略：保留上游全部新增行，语言切换行始终置顶；根 `_Footer.md` 保持「英文一行 + · 中文反馈链接」双语格式（中文链接指向 AssettoCN 仓库）
+6. 非 `.md` 文件（工具、本规范）放 `tools/`，wiki UI 不渲染
 
 ## 4. 元数据头 v1.0
 

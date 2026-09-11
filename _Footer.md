@@ -1,1 +1,1 @@
-_If you have any questions or suggestions, please feel free to [add a new issue](https://github.com/ac-custom-shaders-patch/acc-extension-config/issues/new)._
+_If you have any questions or suggestions, please feel free to [add a new issue](https://github.com/ac-custom-shaders-patch/acc-extension-config/issues/new) · 中文反馈请移步 [AssettoCN 仓库](https://github.com/AssettoCN/acc-extension-config/issues/new)._
